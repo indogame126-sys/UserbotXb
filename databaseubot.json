@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-06T16:21:11.557Z"
+    "updatedAt": "2026-12-06T16:21:22.756Z"
   },
   "tables": {
     "users": {
@@ -237,7 +237,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:xSfru+z0hGe5n/PlY7rvZne8ayA4WWpVyBxJPVUS1erkf8yd46xAAo1F4O3AygSk1I+kqkznIYy5PL83mVv14bsieBvFmROdrHIVZ8Pz8y4/1E/HBwV+KHefo+qxfT5DjV76GoHOrbGZDymhl2bNcNE0gDZRpZmgGJ8ri35hjpfLUrBC+W7qjnqg8AGQ6g1EYCJYogCDPKhjSeSfzsNzSnO/1swWbYgEKHM7vHHm/R5ZjP/V7/Z1DNUCHByldcsFXvMdf3OO2kQBeBYuCXzBqHya9CE43K3IGXWuMOHLMVI1QSCXq09zbTgOgSETJYiyH78SWSSE5UNzBdQJfhNAdHKPpKVYqliAmp4Mo8w6rNAO5cCpOCzDDqUmKad7jjVqvMu9eWuxot5SsPeea7woybnDMgLkPkZPU0lj18rICvDbHXIxK3Xu2nseDxKXIATdrpqs0oFXrC4OH/flujcduyGqIpQWuNVEIgecufyn1CnqD6e6WCWPHwgIsRVcZrbcDPqfCiKhew4ojDUqVQ==",
+          "session_string": "enc:v1:/EVQCpevHmyfiXjuxAOouEtivp2GR5r/XgLz7N/gY/KdRf/JQ5OADhy0o4DOd4QxTVbEf27JFvtXHoRjSo2LlSttTvJJMhJlAzZOiSTrM/rEkQFMbTMHwL+IPgieARFebdtkP1ko9prLba597xKNwWWnDrph4iWJBB/oPZy/PSebtEPklnK/33MIW9KOC70DeV2tI3/JyNpePJhUMLC/jl/RwMBcaSuLvpqBwXBdioYw/V+It5LSAKG/ZmVfGPAWrwHVoYZwkD85TueED65MI3h8yFZj6vDsEAbNNqeYRdnR9NiO1jALY2PdsZgDosiYdjTa7ADh9U0WFFUmy95XD4dUcik3LGDUqJzZfwK2F0rgpzkomcUHSSE6XQTs5YdETC4IJ/qwOhU9ZKAbk7XgWsaT/+WlezVXf6eoiVMs9MAh5ShQrkh1mtph3GadutLqeRTzwKfiQzTyw1/wR3JUUjsNyYtWaY8a/YnI+B17RTM8agZAFi6Lxp1BBpen0cXXyQkoYW4IUEwS98B8Zg==",
           "status": "AKTIF",
           "created_at": 1796572793,
           "expired": 1799164793,
@@ -502,8 +502,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 4,
-      "pkSeq": 4,
+      "ridSeq": 8,
+      "pkSeq": 8,
       "rows": [
         {
           "id": 1,
@@ -540,6 +540,42 @@
           "reason": "via .addbl",
           "added_at": 1796574071,
           "$rid": 4
+        },
+        {
+          "id": 5,
+          "owner_id": "9263536600",
+          "group_id": "-1004461728803",
+          "group_title": "Partner Function XB-FAMILY",
+          "reason": "via .addbl",
+          "added_at": 1796574080,
+          "$rid": 5
+        },
+        {
+          "id": 6,
+          "owner_id": "9263536600",
+          "group_id": "-1004459241140",
+          "group_title": "PT FUNCTION MELON MANIS [ CB 1$ ]",
+          "reason": "via .addbl",
+          "added_at": 1796574081,
+          "$rid": 6
+        },
+        {
+          "id": 7,
+          "owner_id": "9263536600",
+          "group_id": "-1003560945822",
+          "group_title": "PARTNER - ZRILL OFFICIAL",
+          "reason": "via .addbl",
+          "added_at": 1796574081,
+          "$rid": 7
+        },
+        {
+          "id": 8,
+          "owner_id": "9263536600",
+          "group_id": "-1003896754185",
+          "group_title": "𝗤𝘅𝗭 – 𝗙𝗮𝗺𝗶𝗹𝘆",
+          "reason": "via .addbl",
+          "added_at": 1796574082,
+          "$rid": 8
         }
       ]
     },
