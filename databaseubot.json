@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-06T16:39:46.156Z"
+    "updatedAt": "2026-12-06T16:41:33.880Z"
   },
   "tables": {
     "users": {
@@ -237,7 +237,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:e51yDyPAShP0XBwp4OiuXricqAfy14Z8m1RRtKPXP/c2o8DcKk/9apYVrTSe2oT97LdwgTMvq3OvG5KqOg7dSYHfqrBcUfG48fqqCcq8KskWrZ7iQ0gd4RkYxo2CduNkeHteiNHGPG408e0KRJ2LLU+raLfAlNI3HAIjAR/dKWXa+zpS/aF72Hrt3nsrEYdAvIEqrUNeGi+Gt/98Molnxic1vSUw/HUjZZxEGGS4BXnNdAaVXkbSxfHe7sLl8nRn3jWv6tjjt9MlCRE6NbWw9PFu941y+u46kZgpT2YFFzjQHOE8HwqNrcRveig1Kvt+IWLYEzQbVQRizo9Y4KAjyY/lr246KYfiQyUT9sybzEERK/ZSOBviwHendqBPsrooNOes9vmO3OfUTNMwMl0g+MMS0hZdtjxdfbEA3GJ6ktSPQvXVPOasOSOyM5nqKujyfn/ohIfbA0AbT97tYOYP3NeOX3KiOYxdTS3Rq4gaOg0I0fAJayf88q/JSHJSHagLsFvMZ+udokwYFrH8iw==",
+          "session_string": "enc:v1:NHgnFOQ7ES0xpF3GjXVfkzxPXEPzIZjOYeUoESgYY8IS4XqjKfeSl5lhQxj6oHPz5CigK1mnjvi/FYm4CKJaZ6n6REGWm8Ja8FRBMNmijchhrmVkITt5r2Wa4XM2xiDIsZXDpjf6Id0liD2elYtVWuKB9VXji3ums8GmBwU3eflQqzl7UHgRDvb0oQxilD1riiFSSI4ZApTo6g7c1fmz6qkE1YivbDw34o58RN7o6Jk1qhK18qq/oE8yBo20lUNB0PGtDkTQHpDmWgt3pfgzw/Gr44xa//rYsKpk41lI7ig3ZSwHi7ApyoHyj6szqhj6AMugS/EnTbDITFekKhK40MoZw7Oyd0e5vTKM20iCqIFZqcCxvKq+9QxK3V/RNCbkVuwLri0RMCcgPl78IhzjbfLHJcc2IL7/J4c4LmD/6icQVznVdO4pKo6dljDr7alkUnUWTc38SmJgpjYrD4qDuKdah5K0pvZ3/VF0Rdog6Y9Fn9Z5fruCK3RT/neaYKCVh5CzD7ESumv/rZdWmw==",
           "status": "AKTIF",
           "created_at": 1796572793,
           "expired": 1799164793,
@@ -502,8 +502,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 17,
-      "pkSeq": 17,
+      "ridSeq": 18,
+      "pkSeq": 18,
       "rows": [
         {
           "id": 1,
@@ -657,6 +657,15 @@
           "reason": "via .addbl",
           "added_at": 1796574152,
           "$rid": 17
+        },
+        {
+          "id": 18,
+          "owner_id": "9263536600",
+          "group_id": "-1005661114614",
+          "group_title": "Deobfuscate Premium",
+          "reason": "via .addbl",
+          "added_at": 1796575293,
+          "$rid": 18
         }
       ]
     },
