@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-06T15:58:46.538Z"
+    "updatedAt": "2026-12-06T15:59:53.153Z"
   },
   "tables": {
     "users": {
@@ -215,15 +215,38 @@
           "dflt": 0,
           "pk": false,
           "autoinc": false
+        },
+        {
+          "name": "session_key",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
         }
       ],
       "pk": [
         "ubot_id"
       ],
       "uniques": [],
-      "ridSeq": 0,
+      "ridSeq": 1,
       "pkSeq": 0,
-      "rows": []
+      "rows": [
+        {
+          "ubot_id": "9263536600",
+          "owner_id": "9263536600",
+          "phone": "+628881370078",
+          "session_string": "enc:v1:5R0FquTIeyutjv3tJYgVPpJvF9nXg3snoig8RtpDTgdOqf7GdieLpwYxSDhhMnsXHbnAPbvVudjQw4vU0DB5JaN/9nQO6ybuXZIIT0SKntQ6+tF2+kFRRNsuD7dj54peask1Ew6a5ESdjv5am+e893Wx0MfHFhdTsrmGxWkhfaPnfO5FNyFzJHCTTVY4gKdjB0s9L5691J0SdNUPJqPxqTt6hlx9kRy+LO/YBLyRtBQifhLJUqMx8fcPWxY2lBLuXeSMJJfkbgSlmec+t9CP8rSpSIPZ9UAckuKkRM8NAWrPuOc3EBDPFcZD92Y7tT7Dvew250H7ZVub7M1v4xtwtmesBbNX8AeJZ7j9OTIZk/EN3FGjJrSVdQi7Bf7M2wkObll0ocOybfK4N0aRTTNe0cUu0d0ZISJVIgE4tWJacwalM0vBNXFcCGDGIywggx+GUgcHUVLGwyfDNA72SnQlXmkZV3ZhVMcxP4O7kXgiGZmkossxU+qoT/YlKJCgiJzfNRrEIAGx8ZA86AvdLQ==",
+          "status": "AKTIF",
+          "created_at": 1796572793,
+          "expired": 1799164793,
+          "last_active": null,
+          "total_sent": 0,
+          "$rid": 1,
+          "session_key": "cd58b2408cf1d2c866c66f263722c5d040e6fcc1995ad370a321cd2917eb69a8"
+        }
+      ]
     },
     "messages": {
       "name": "messages",
