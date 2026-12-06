@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-06T15:55:59.394Z"
+    "updatedAt": "2026-12-06T15:56:06.308Z"
   },
   "tables": {
     "users": {
@@ -2025,6 +2025,63 @@
       ],
       "pk": [
         "tx_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "custom_bots": {
+      "name": "custom_bots",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "token",
+          "type": "TEXT",
+          "notnull": true,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "bot_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "username",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "created_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id"
       ],
       "uniques": [],
       "ridSeq": 0,
