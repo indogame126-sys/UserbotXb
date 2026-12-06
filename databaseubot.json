@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-06T16:46:29.130Z"
+    "updatedAt": "2026-12-06T16:46:45.272Z"
   },
   "tables": {
     "users": {
@@ -251,7 +251,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:6p3+e15vnPNDNp9aXvx/jNuanQdghJPjyY8GOgh1MA4LStOCDpFWw5Azk7CUR2H5BJDR2HQRnbcfjWfk853dBySoSGJluTRXi8PvEwfUpOE+AuMzKdQfbWP+XOxL/Mr16sGtEWVB9ULLloy/emDpKI0893NS6qCzI+j7j9BQy6iSUg3CFqUauJON/Wf472vo5SzHCXBZapfRUoZFU8oDJQfpKCxhlWPvGJUu6bYmLfnSsGUt4Pv4cOoBCxuyH2tm+jW3EOKyZuR4WCDVF+DT+ozQ5x1nhi9hvYuyHKpPi/Q6IjTtxaASZd8y+eTh0vjH+Hg8dJ2G83iiHE0u/LJ953NmmTsYyUJ7+52xbvH0HC0YztyuW4bRgBjSOsVj8mRvKoSUJeVVDvkUAR9y4dsUa91lI8zqfuopTTL7ypenm64gYFePUp8+4LYuLGdXZ4n9O8U//jvGJV3fGoruI9D2yPQKIylxwzrK/ptAIrc7X8amTBV4P/xt1vXXZKBjqtS5AIOIu94xdr19iRjEbw==",
+          "session_string": "enc:v1:JDPfi4TtH6oGJxfcJK4NIDQjcz3/rZoWut8hDvD8MIWIlexBQ9bY6bYtzkJ3dwpwIhVyHqxLSAbGoQ9kJrY07GDIjcf9rt3dkstP5MiuAIVXWYYEPh1s2OvY4RFdWO+gPnzCazBf79l0rikky+nk3nK1t2WlmUC9xOhuI59/KRvo96qyDwgB8HvBHdw5WiW29YhSNPPWmvAjQlDpylJ21PdsFUPYcdFyBXIP848MR4850TVO5JuzxPyEIqpejcvhE1gZm4wvKHaLaetnQEBQGI8rkoUM2jrtIhAxYGkj7e+f5myrxtGq98oaVCjpjEqLLrfPFGXDWyqqQW6ZsFZbOD4LMQYIkNfu+fBP6TummsQG3Ff6alj/p3JSQmIGILggIk+B8qtqUpdNElieFjQPvcOQUuVdpSKljUQBW9LskUSiwXMPHAcBpfPMK/BieeXDqe2m2XTKvt6cxTzojwLGx+mWDF35XPnMZwx7CEFIDvSsW4x7yZQ3XwXGL8+1CA6Cyxj14GM4Bm2Hf46xoQ==",
           "status": "AKTIF",
           "created_at": 1796572793,
           "expired": 1799164793,
@@ -4475,6 +4475,117 @@
       ],
       "pk": [
         "user_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "registrations": {
+      "name": "registrations",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": true
+        },
+        {
+          "name": "user_id",
+          "type": "TEXT",
+          "notnull": true,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "username",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "full_name",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "phone",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "status",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": "pending_approval",
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "plan",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "expired",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "owner_msg_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "created_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "decided_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "id"
       ],
       "uniques": [],
       "ridSeq": 0,
