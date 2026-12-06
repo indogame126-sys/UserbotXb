@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-06T16:00:02.901Z"
+    "updatedAt": "2026-12-06T16:00:28.951Z"
   },
   "tables": {
     "users": {
@@ -237,7 +237,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:/kZ+ggQSSq1dWIOUy8cpP3IfA93QQAzUVuzFM36kKl2GXct1++TzgaE2oCoVY7o9NMoUt3geBSmxUafj8Hm40CLCBSuSCChmOQdZpRpEvz/Wi8zow+IVlyYzhUH+bUB38v0rm9aeRtp8FngHppM/AXiQDzOJcDNO+1gvF86XW1KlC8JCOZXBoxUlTs22u/q9iB2ztNo9xzEDK9r2eejpNscKpSoaQMXvvy7DiKh35ePkmExeJ1txAq+R7LAkEw6xWN9zwtWgJqUYK+8glRN8G+gcMDNZ9c7+TFUOR3yQmSqBZTCY+d673TuwJ6T5g4Xc3nSxJ1ux+MgTi2az+YQ01Qx3XtffUInU0p4QaOOZ3GGNOBa5AfCRf4UBaAhtqh8UlklU72aGZzuA6vR/sWfhtscFm/UFeovELLYaV78v/Ip8XZeXD0uNP8gHFJf0XXvqikTPAfdy1RnlESLLzyMLnKSDROY1MmcvH1XcXlii0cx9PobYt1A4OxbxSxeu39E85M8Mw2UP59Xgtg3EhA==",
+          "session_string": "enc:v1:mvo9IKgw/Jci6drD9Gnmc17ecrmX1DtELfNXIKJDTSDIhmmuHICcFy7IHor+O2s8uC5JBb8S0M74ejlr/bY+CP2tykTUJc1LLNPlIBYECD7Ak8YP1lOeiWJUHtav+qya9jKdIdtNnqMYPNlXQgbGw892PYjF++7xbzMLMWqZd+ew1J0nXLTKJagy9tBNjUj55PRh1vg/SI6GK17fcYu6HZj4pyqk7Ffn6inISHpiLlFLkKNW/+NuXJd7Lwqk6pJqdwQ5kYoJ613tLMhyO10erzvV3uvRmMmtkZU1g7pvhR0HF7DlA5IbLtzawmHqsdARhPaZ8e2i1hvQEdqNavMv+2dKZ4gkOWGFcW62aNMoKGNSBmJGV4zSJS++c0pe2Xg8H/c9CjSME0pRmmMPoWVjofCT2FC+6bxiqA4xkhiUP5hcPNAqDYEyrusQFwrr98AzE3Tv/330ow9GZKnJpBZpAHYzEnnw4BB8oicwJ51y2c6b/zFAx7Ow3NvUT1TBun3QFQjs+0wUtRBUzpJmaw==",
           "status": "AKTIF",
           "created_at": 1796572793,
           "expired": 1799164793,
@@ -1260,9 +1260,22 @@
         "token"
       ],
       "uniques": [],
-      "ridSeq": 0,
+      "ridSeq": 1,
       "pkSeq": 0,
-      "rows": []
+      "rows": [
+        {
+          "token": "Kzx-f1c5cafad47afc2d",
+          "owner_id": "9263536600",
+          "ubot_id": "9263536600",
+          "role": "PREMIUM_WM",
+          "created_at": 1796572825,
+          "expired_at": 1799164793,
+          "used": 0,
+          "used_by": null,
+          "used_at": null,
+          "$rid": 1
+        }
+      ]
     },
     "autoreply_triggers": {
       "name": "autoreply_triggers",
@@ -1741,9 +1754,18 @@
         "id"
       ],
       "uniques": [],
-      "ridSeq": 0,
-      "pkSeq": 0,
-      "rows": []
+      "ridSeq": 1,
+      "pkSeq": 1,
+      "rows": [
+        {
+          "id": 1,
+          "user_id": "9263536600",
+          "action": "USERBOT_ACTIVATED",
+          "details": "Userbot: 9263536600",
+          "timestamp": 1796572828,
+          "$rid": 1
+        }
+      ]
     },
     "bot_config": {
       "name": "bot_config",
