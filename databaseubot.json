@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-06T15:59:53.153Z"
+    "updatedAt": "2026-12-06T15:59:55.056Z"
   },
   "tables": {
     "users": {
@@ -120,9 +120,9 @@
           "user_id": "9263536600",
           "username": "@Bawzh",
           "full_name": "Env.Bawzhhh",
-          "role": "FREE",
-          "expired": null,
-          "has_userbot": 0,
+          "role": "PREMIUM_WM",
+          "expired": 1799164793,
+          "has_userbot": 1,
           "phone": null,
           "created_at": 1796572726,
           "last_active": 1796572726,
@@ -237,7 +237,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:5R0FquTIeyutjv3tJYgVPpJvF9nXg3snoig8RtpDTgdOqf7GdieLpwYxSDhhMnsXHbnAPbvVudjQw4vU0DB5JaN/9nQO6ybuXZIIT0SKntQ6+tF2+kFRRNsuD7dj54peask1Ew6a5ESdjv5am+e893Wx0MfHFhdTsrmGxWkhfaPnfO5FNyFzJHCTTVY4gKdjB0s9L5691J0SdNUPJqPxqTt6hlx9kRy+LO/YBLyRtBQifhLJUqMx8fcPWxY2lBLuXeSMJJfkbgSlmec+t9CP8rSpSIPZ9UAckuKkRM8NAWrPuOc3EBDPFcZD92Y7tT7Dvew250H7ZVub7M1v4xtwtmesBbNX8AeJZ7j9OTIZk/EN3FGjJrSVdQi7Bf7M2wkObll0ocOybfK4N0aRTTNe0cUu0d0ZISJVIgE4tWJacwalM0vBNXFcCGDGIywggx+GUgcHUVLGwyfDNA72SnQlXmkZV3ZhVMcxP4O7kXgiGZmkossxU+qoT/YlKJCgiJzfNRrEIAGx8ZA86AvdLQ==",
+          "session_string": "enc:v1:OayAu05+9cfWMMffz8ql9jS730HtIt4ACN8a3hSOWe2h/e1I7fMiYYC21sl7kctyKTa5vkWVlz7v+mP2cRjyy65Zakk6dyiNewqf7HNb7kVYbxFgN0CQmo1kror/C3+oxNcz+rDIu0AhS7QMOx/kbQzj2wTl+qD8kgJnXeH263felW3gRsWv+SZwRC2trD4XTXXlGBVpgHrEU/S/uHYqLFRP9kauimE+xXEPYyNR4vbdAmjWmkNWMvBXEKEpZQTvGxiX6WsStYGB0KVizwtjAg9U59wlRipMwHIy3oHEgfCX+ZedksmgoT+QUfmrml+4GHOD3SQrr1z21YLQEhJngxLdxe+P5zy8ughxAASbRr4JlveuIB0TKQ5c+quAaGj9joYsRIxfaLkyz0C8wQm4GLvyWoTXoSXxuyNYhZKCuLP7lzm8fnB/EVXWrmhCnGWh9WDUGM45qBavbGCzTcPBV7UIbE7DOQ0Vzu2NqRRFUiaY8h35hFTWNlU5Et97+1mi6b7RimZuRTr1F3icHg==",
           "status": "AKTIF",
           "created_at": 1796572793,
           "expired": 1799164793,
@@ -933,9 +933,28 @@
         "owner_id"
       ],
       "uniques": [],
-      "ridSeq": 0,
+      "ridSeq": 1,
       "pkSeq": 0,
-      "rows": []
+      "rows": [
+        {
+          "owner_id": "9263536600",
+          "delay": 300,
+          "jeda": 20,
+          "promosi_status": "OFF",
+          "timer_status": "OFF",
+          "timer_start": "08:00",
+          "timer_end": "22:00",
+          "watermark": "",
+          "watermark_status": "OFF",
+          "selected_message_id": null,
+          "safemode": 1,
+          "notifikasi": "all",
+          "total_rounds": 0,
+          "promosi_active": 0,
+          "promosi_round_data": null,
+          "$rid": 1
+        }
+      ]
     },
     "premium_wm": {
       "name": "premium_wm",
@@ -2378,6 +2397,1806 @@
       ],
       "pk": [
         "code"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "feature_prefix_mode": {
+      "name": "feature_prefix_mode",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "prefix",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": ".",
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "mode",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": "default",
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "reminders": {
+      "name": "reminders",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": true
+        },
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "chat_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "text",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "fire_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "afk_state": {
+      "name": "afk_state",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "reason",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "since",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "private_filters": {
+      "name": "private_filters",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "keyword",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "reply_text",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "created_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "keyword"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "private_filter_state": {
+      "name": "private_filter_state",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "enabled",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "feature_notes": {
+      "name": "feature_notes",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "name",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "content",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "created_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "name"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "group_welcome": {
+      "name": "group_welcome",
+      "columns": [
+        {
+          "name": "chat_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "text",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "updated_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "chat_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "command_stats": {
+      "name": "command_stats",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "cmd",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "count",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "cmd"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "group_antigcast": {
+      "name": "group_antigcast",
+      "columns": [
+        {
+          "name": "chat_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "enabled",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "chat_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "game_economy": {
+      "name": "game_economy",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "user_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "balance",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "last_action",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "user_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "group_aigb": {
+      "name": "group_aigb",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "chat_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "enabled",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "removed",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "chat_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "gar_rules": {
+      "name": "gar_rules",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": true
+        },
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": true,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "keywords",
+          "type": "TEXT",
+          "notnull": true,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "response_text",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": "",
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "entities",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": "[]",
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "src_chat",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "src_msg",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "created_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "gar_settings": {
+      "name": "gar_settings",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "enabled",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "delay_sec",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 30,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "autodel_groups": {
+      "name": "autodel_groups",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "chat_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "enabled",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "added_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "chat_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "autodel_words": {
+      "name": "autodel_words",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "chat_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "word",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "chat_id",
+        "word"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "autodel_skip": {
+      "name": "autodel_skip",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "chat_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "user_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "chat_id",
+        "user_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "autopm_settings": {
+      "name": "autopm_settings",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "key",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "value",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "key"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "autopm_welcomed": {
+      "name": "autopm_welcomed",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "user_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "user_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "autopm_filters": {
+      "name": "autopm_filters",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "keyword",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "reply_text",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "src_chat",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "src_msg",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "created_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "keyword"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "autoread_settings": {
+      "name": "autoread_settings",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "query",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "enabled",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "query"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "ubot_cfd_config": {
+      "name": "ubot_cfd_config",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "src_chat",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "src_ids",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "src_kind",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "src_preview",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "quote_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "quote_msg",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "quote_title",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "quote_link",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "quote_text",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "delay_sec",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 3,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "interval_min",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 5,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "auto",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "status_chat",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "last_run",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "rounds",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "auto_mode",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "fail_list",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "clone_backup": {
+      "name": "clone_backup",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "first_name",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "last_name",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "about",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "photo_ids",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": "",
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "created_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "fake_actions": {
+      "name": "fake_actions",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "scope",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "action",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "scope"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "game_profiles": {
+      "name": "game_profiles",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "user_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "theme",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "name",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "exp",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "rp",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "win",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "lose",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "last_train",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "last_match",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "last_daily",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": "",
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "data",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": "{}",
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "user_id",
+        "theme"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "gban_list": {
+      "name": "gban_list",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "user_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "created_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "user_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "group_filters": {
+      "name": "group_filters",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "chat_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "keyword",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "reply_text",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "chat_id",
+        "keyword"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "group_protect": {
+      "name": "group_protect",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "chat_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "feat",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "on_",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "removed",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "chat_id",
+        "feat"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "group_guard": {
+      "name": "group_guard",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "chat_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "fwd",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "inl",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "fwd_removed",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "inl_removed",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "chat_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "feature_text_mode": {
+      "name": "feature_text_mode",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "mode",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": "rich",
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "ubot_broadcast_config": {
+      "name": "ubot_broadcast_config",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "interval_min",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "last_message",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "last_type",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "last_run",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "enabled",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "pmg_settings": {
+      "name": "pmg_settings",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "enabled",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "limit_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 5,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "pmg_whitelist": {
+      "name": "pmg_whitelist",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "user_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "created_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "user_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "stream_channels": {
+      "name": "stream_channels",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "channel",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "vps_tokens": {
+      "name": "vps_tokens",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "token",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "updated_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id"
       ],
       "uniques": [],
       "ridSeq": 0,
