@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-06T16:21:01.746Z"
+    "updatedAt": "2026-12-06T16:21:11.557Z"
   },
   "tables": {
     "users": {
@@ -237,7 +237,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:X7Vm+W3QvDWyqrv6lYqp58/fbVEpsmS2td4rDnt32h7annUD796OYqkDMNPPfzwGx17uX0fQPgPU8WGLfUtbZpCpKNth5zxxsnl4A4IdG63kRsXf5szBmoxY/DGXvJ/IC4gHptlLczQfDgr1m33x33GgMsB0gR9fs6tozpFWf5om6bhdhwwPLvze0Un5xfwND2h+IbcNdS0cry6x03NoOJXC8G/i/fp0ckOgr5Ie1JFtPWLpd/D2ysj1HzetWwvposEI6MwGXzH9/e7bh0rNp7STX4KErWs6R/YWTAYklI6JZdYmTQ9ycrWz2vvHLrCh3wMkQSsYDrU3RYsrmNk2l9cMt8EwaCKbLqF/CQvQ+Pn1sduQHxbFjHPiGxRqbK8mjdGSR3D9f0+OUQ+z+NLAglOR6LahImVnfLBSFOQOqpF9Y2sxJik5aQCmQ6abP40ai57I4y0aHDWyAV5XO6w3RG/A+RCGlpaFFIKyMZgAnfer0U14Qtpc53InV9VQl/glImNdI3Y1qp+T15C8FA==",
+          "session_string": "enc:v1:xSfru+z0hGe5n/PlY7rvZne8ayA4WWpVyBxJPVUS1erkf8yd46xAAo1F4O3AygSk1I+kqkznIYy5PL83mVv14bsieBvFmROdrHIVZ8Pz8y4/1E/HBwV+KHefo+qxfT5DjV76GoHOrbGZDymhl2bNcNE0gDZRpZmgGJ8ri35hjpfLUrBC+W7qjnqg8AGQ6g1EYCJYogCDPKhjSeSfzsNzSnO/1swWbYgEKHM7vHHm/R5ZjP/V7/Z1DNUCHByldcsFXvMdf3OO2kQBeBYuCXzBqHya9CE43K3IGXWuMOHLMVI1QSCXq09zbTgOgSETJYiyH78SWSSE5UNzBdQJfhNAdHKPpKVYqliAmp4Mo8w6rNAO5cCpOCzDDqUmKad7jjVqvMu9eWuxot5SsPeea7woybnDMgLkPkZPU0lj18rICvDbHXIxK3Xu2nseDxKXIATdrpqs0oFXrC4OH/flujcduyGqIpQWuNVEIgecufyn1CnqD6e6WCWPHwgIsRVcZrbcDPqfCiKhew4ojDUqVQ==",
           "status": "AKTIF",
           "created_at": 1796572793,
           "expired": 1799164793,
@@ -502,8 +502,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 3,
-      "pkSeq": 3,
+      "ridSeq": 4,
+      "pkSeq": 4,
       "rows": [
         {
           "id": 1,
@@ -531,6 +531,15 @@
           "reason": "via .addbl",
           "added_at": 1796574061,
           "$rid": 3
+        },
+        {
+          "id": 4,
+          "owner_id": "9263536600",
+          "group_id": "-1005809340783",
+          "group_title": "GXION – NEW ERA",
+          "reason": "via .addbl",
+          "added_at": 1796574071,
+          "$rid": 4
         }
       ]
     },
