@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-06T16:50:45.410Z"
+    "updatedAt": "2026-12-06T16:50:48.057Z"
   },
   "tables": {
     "users": {
@@ -134,9 +134,9 @@
           "user_id": "1339031742",
           "username": "@ikyymaunikah",
           "full_name": "￴𝒊𝒍𝒚𝒔𝒎 ¡𝒎 #𝐢𝐤𝐲𝐲𝐣𝐞𝐞",
-          "role": "RESELLER",
-          "expired": null,
-          "has_userbot": 0,
+          "role": "PREMIUM_WM",
+          "expired": 1799167845,
+          "has_userbot": 1,
           "phone": "+6282175831171",
           "created_at": 1796575588,
           "last_active": 1796575794,
@@ -251,7 +251,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:/lvVglLdkXlds39Q3yGUpc9sy523f1ZSgY4RbhDCdl14wHNK5+ceEiRxAkhULSAKEVGMWYl4BXHyhVIAeVaCVM5gqEx2vCFuLcj7gbFNSM3HIXUnfORfaClbZMQYJ6vkmNOO10K6bTK3YuTkqA5ZZraWSUvemcldiscQlLzsVPxx2bDLM2C5NOsTY5Gd+nWhd0w6cg5g8bSN3xRe3Hqq+2u0DQPu/e8UbtHRh6l+pBxA5prhn59+dc5oyZmNuZvEA5teiqE3XuiJkojEm9gZcjDvh7w8mgABq0yD/A8/0hEU8FVPzcY7OxpcZ9hvVBaIZNUlCNXrU3iYfzGN0cfHPjirEGz8KSHx68oJmfS1VdNmuuuijUit4TaLF0YOVwdPgkSVxAN4l3B8CB+O0RmwzmgMSD7A/UdvjYGcxwInRKyO0bP5Iy/ARzsgJiOQHucckXW0mmT4foOkYrQIS9Jl2v760xouxikpf2zGb/guupRRlMpjL47wlO4OsYfich76nd+Xcleq59VF0riUMg==",
+          "session_string": "enc:v1:epVi1gmos8fiTCHSQOxOJP5WRyBBAejaHh7SnW3q+vL7l3P0+FTtAJSAuk91jsRZFq0JAQ1IOnt0kKlJu9QJa/IWCfR9pSIimEh57zLmBdjdbAz9GPtsDd9fxmk+BNz7fSfkQyvzQVR1858bLK2e6PVxLTa/rQYjBTidVKT8n/A+IX817P/FxfG+Q1bgNmiQtR4k7FPjQZSBLEoocfBxXH7cs9ADJDvzJZDV4oYpACa8fzJYNHU5Y/vonv12xS7TDLtbrm3CGPpL7lbxVe4KsCHPjK8YBnlNP9m6T9NZi1USf9b+R+3Nv9uW68aRx/leYVKtTVlYwRmRYXP+QglPnWanPmLGR+rvkizEGa10OuSd1rx5aIuwBUK1X10So/TsJ/mKieXojXwdtEqQF6qrhez/2xxk5LykW/LFWJ6NuFu1CoWCvUfr72gp3+jSP1/ZSD18dBvKvrymGWa+UcmKDAPKP7aHiXIJVzu80pmfx/equrStMsXSG91eNVaDBgbNGzEPbtbiGhh817y+FA==",
           "status": "AKTIF",
           "created_at": 1796572793,
           "expired": 1799164793,
@@ -264,7 +264,7 @@
           "ubot_id": "1339031742",
           "owner_id": "1339031742",
           "phone": "+6282175831171",
-          "session_string": "enc:v1:Rl3AedSlWy/E+sbRDcXJDnT8QerWrVcnFDQeSbU7UmolJR6ntsk0lvK6Pk/YFMEkCGtHKTi5554F/ttO1bRHj7zWmD2mtmMrTbquetS/B0KEBkztYCjMufWtA/o9YM1suXHQfqO/JxEZz/tqz+X4xSv7GabC3mSlz9YlMCxyQCAzosFvM3u25FkCGpUhHU/2aEXSKyyOKw8VLVb7o1iCuzgN+e7GMD0DFIhZeFXAVoaFfB9/qSX6boXLKj3Xg+V8lzRSipqb6OL3E+dte9sp3bTLn92cHaK1VA+Qb8Ys2rvcwaIKe2bfSTL7d2wlF+E2JrFzFN3Qzxj5nGUnKByUnSIi9LgQKl7oCL1QKwWtQJTV967Mdkes3J1nq/rICVZ1FeABYaqR6qAEyR85qWZ5/0CywfcZlMB0JL7GeX+U8NAruzequilRK8nsqy9OMIJ+UK0ShsixY5AL4AAzxLVDW6e0z1AIIQKJgRaTE71MvGxPN5HSG6s2Q2Ws2LnQFdyO3ZMQ5de7J+YQLk56Ow==",
+          "session_string": "enc:v1:h0xjF2AIW9lXr7Ddo94ZtPSZYpX5FoqHHIj2ycHAPb9DZjllgpNi+oXkcks46kxZhQHyMjj8AQrFFlzFkjND7vAD/I1mRbrUuKpSIBTyUNJMmY4CP8BrcpnHJO7phfC7kWkLqNeiZxhgxDqpPEqT32oCxQt1+ar2H3CqJ8znPo9dwuc0jrd4Ed6p7eVCzZjupuUZhw4Vp3Seps62u0yugF9J3xjXtQz+gZxyRFU/zHqsRfz+HF5gc5InW1I6jm4uccwmkGr9rDZB26MijY6uD2ZgZZtlzgvV/A5QEBzygHq29P9WBfrLldkegR2mCGNvsMVFvGAddPwfIeyadkivDwToZxXujKJzJAy2K5Y+sDAfVVM1a7dZI8fsJFg+DSc6hqTxUgJbeMbcZ4D0hFr0YYw/EniLlOR3ppmcyZHpEXaEIJLtH3ae4bYOFk5GPfZxHcGEPb4TbZC3a5wRKoN5hxkyT5pE5+CNucHcFqALyyGZkwB3PjpydXn7rEL7OKCGIiEy1iFYsNhI0bdqgw==",
           "status": "AKTIF",
           "created_at": 1796575845,
           "expired": 1799167845,
@@ -1123,7 +1123,7 @@
         "owner_id"
       ],
       "uniques": [],
-      "ridSeq": 1,
+      "ridSeq": 2,
       "pkSeq": 0,
       "rows": [
         {
@@ -1143,6 +1143,24 @@
           "promosi_active": 0,
           "promosi_round_data": null,
           "$rid": 1
+        },
+        {
+          "owner_id": "1339031742",
+          "delay": 300,
+          "jeda": 20,
+          "promosi_status": "OFF",
+          "timer_status": "OFF",
+          "timer_start": "08:00",
+          "timer_end": "22:00",
+          "watermark": "",
+          "watermark_status": "OFF",
+          "selected_message_id": null,
+          "safemode": 1,
+          "notifikasi": "all",
+          "total_rounds": 0,
+          "promosi_active": 0,
+          "promosi_round_data": null,
+          "$rid": 2
         }
       ]
     },
