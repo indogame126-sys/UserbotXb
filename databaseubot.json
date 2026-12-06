@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-06T15:56:06.308Z"
+    "updatedAt": "2026-12-06T15:56:13.311Z"
   },
   "tables": {
     "users": {
@@ -630,6 +630,15 @@
         {
           "name": "qr_string",
           "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "msg_id",
+          "type": "INTEGER",
           "notnull": false,
           "hasDefault": false,
           "dflt": null,
