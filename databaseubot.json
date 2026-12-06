@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-06T15:59:55.056Z"
+    "updatedAt": "2026-12-06T16:00:02.901Z"
   },
   "tables": {
     "users": {
@@ -237,7 +237,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:OayAu05+9cfWMMffz8ql9jS730HtIt4ACN8a3hSOWe2h/e1I7fMiYYC21sl7kctyKTa5vkWVlz7v+mP2cRjyy65Zakk6dyiNewqf7HNb7kVYbxFgN0CQmo1kror/C3+oxNcz+rDIu0AhS7QMOx/kbQzj2wTl+qD8kgJnXeH263felW3gRsWv+SZwRC2trD4XTXXlGBVpgHrEU/S/uHYqLFRP9kauimE+xXEPYyNR4vbdAmjWmkNWMvBXEKEpZQTvGxiX6WsStYGB0KVizwtjAg9U59wlRipMwHIy3oHEgfCX+ZedksmgoT+QUfmrml+4GHOD3SQrr1z21YLQEhJngxLdxe+P5zy8ughxAASbRr4JlveuIB0TKQ5c+quAaGj9joYsRIxfaLkyz0C8wQm4GLvyWoTXoSXxuyNYhZKCuLP7lzm8fnB/EVXWrmhCnGWh9WDUGM45qBavbGCzTcPBV7UIbE7DOQ0Vzu2NqRRFUiaY8h35hFTWNlU5Et97+1mi6b7RimZuRTr1F3icHg==",
+          "session_string": "enc:v1:/kZ+ggQSSq1dWIOUy8cpP3IfA93QQAzUVuzFM36kKl2GXct1++TzgaE2oCoVY7o9NMoUt3geBSmxUafj8Hm40CLCBSuSCChmOQdZpRpEvz/Wi8zow+IVlyYzhUH+bUB38v0rm9aeRtp8FngHppM/AXiQDzOJcDNO+1gvF86XW1KlC8JCOZXBoxUlTs22u/q9iB2ztNo9xzEDK9r2eejpNscKpSoaQMXvvy7DiKh35ePkmExeJ1txAq+R7LAkEw6xWN9zwtWgJqUYK+8glRN8G+gcMDNZ9c7+TFUOR3yQmSqBZTCY+d673TuwJ6T5g4Xc3nSxJ1ux+MgTi2az+YQ01Qx3XtffUInU0p4QaOOZ3GGNOBa5AfCRf4UBaAhtqh8UlklU72aGZzuA6vR/sWfhtscFm/UFeovELLYaV78v/Ip8XZeXD0uNP8gHFJf0XXvqikTPAfdy1RnlESLLzyMLnKSDROY1MmcvH1XcXlii0cx9PobYt1A4OxbxSxeu39E85M8Mw2UP59Xgtg3EhA==",
           "status": "AKTIF",
           "created_at": 1796572793,
           "expired": 1799164793,
@@ -4197,6 +4197,36 @@
       ],
       "pk": [
         "owner_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "user_lang": {
+      "name": "user_lang",
+      "columns": [
+        {
+          "name": "user_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "lang",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": "id",
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "user_id"
       ],
       "uniques": [],
       "ridSeq": 0,
