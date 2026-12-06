@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-06T16:47:02.372Z"
+    "updatedAt": "2026-12-06T16:47:53.573Z"
   },
   "tables": {
     "users": {
@@ -134,10 +134,10 @@
           "user_id": "1339031742",
           "username": "@ikyymaunikah",
           "full_name": "￴𝒊𝒍𝒚𝒔𝒎 ¡𝒎 #𝐢𝐤𝐲𝐲𝐣𝐞𝐞",
-          "role": "FREE",
+          "role": "RESELLER",
           "expired": null,
           "has_userbot": 0,
-          "phone": null,
+          "phone": "+6282175831171",
           "created_at": 1796575588,
           "last_active": 1796575588,
           "trial_used": 0,
@@ -251,7 +251,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:yw0bpmXxA1dHH1XQtlU8ka7/btQkEGPzJjH4DZcyJEN0wYBO19jM4nMq03IdklpJOUqQ3NGMYI9RodNM/U/lKlsBYGzKwgQd7ovaa21JgoTdnbARvlRvY1tSSufMFQDojyez9niTYrdWSk2sWF/lPZOEn9e3yTLc04VQBijdNKoJBNe5zEZFoZbfuAOG4r3xPoai6ZcyDaZcuEwDKWuAjrpMr6XtOQ3KIT4ZDhZ5VpAsXpk8oCn4OE3OHw6WwwHb49YzLpbTcG+/fgtvxmMX73xNsC+8Thbx8EXMPwZN069phvARbMos2BEQ2uwDvp5KsCaq+USqV/OYuziMzqNP/BKzVySJqM4Ea7biE/GxQ0w8CR2L+dMXnBZX2UvRg8LS0CIqxZhjJPrzSR/q2kn1iCVD+/mx965ID0TcRafqQT7jv7+lbeXVfLQazdlAZRFx5fae171aEDQew9Fhw8CpA8aKCjsJPnqYFG8WV72iyv6lDiAsq/8tpTsqx1X2clQGVmok5pJ1YE1r/EhnHg==",
+          "session_string": "enc:v1:m8liFaT+AERZpwDhbj/jTu46I6ZeTUnlg6Uyecqvud76VqFIm57balF7arN+NaDn/0orDlABBxKzBxFVHu7s8AuKsKgVt5K3JcC3ZxxPWwrO/IO2D5cwiZ3DVblX47RZK04lQchrYaCb+Uorn0MEXQyPrgRGdwYH+k2jlXEgSWsRXLJg5ves2WUIrzrHZWsPz7l5WrLA3Y9M2/t0PcezEQVUlMwmoLgkK4ttels1LYT+/JykPc9gqNRrtSNPSz/e2SCYZIgNs7Y8uZNfDjvZy3OwZtBp2eOF+gw7rE5rRj1VLv5BK+pH9fnQ1E5RkvB4Sl8If+/YbA7MqLc+RUBbLOrQGzYuWtAwPGQ0YYy3/1eIHFslwIeGaciQCuwlmMYckGSX3hmukmMEmv6KddWnnStzceC5C7/RuptdKwtWTXOGbNf2ExpYwCSv4kBkKoDs4u8wn/MiBUE41AaATah7AnxeoC+N072v23L4ohr46lp73lfd2lrbxvT7NYxTUSfEB8c0Ae/G12W7R0xEoQ==",
           "status": "AKTIF",
           "created_at": 1796572793,
           "expired": 1799164793,
@@ -1273,9 +1273,17 @@
         "user_id"
       ],
       "uniques": [],
-      "ridSeq": 0,
+      "ridSeq": 1,
       "pkSeq": 0,
-      "rows": []
+      "rows": [
+        {
+          "user_id": "1339031742",
+          "added_by": "9263536600",
+          "added_at": 1796575673,
+          "expired": null,
+          "$rid": 1
+        }
+      ]
     },
     "reseller_added": {
       "name": "reseller_added",
@@ -4597,12 +4605,12 @@
           "username": "ikyymaunikah",
           "full_name": "￴𝒊𝒍𝒚𝒔𝒎 ¡𝒎 #𝐢𝐤𝐲𝐲𝐣𝐞𝐞",
           "phone": "+6282175831171",
-          "status": "pending_approval",
-          "plan": null,
+          "status": "approved",
+          "plan": "reseller",
           "expired": null,
           "owner_msg_id": 434,
           "created_at": 1796575618,
-          "decided_at": null,
+          "decided_at": 1796575673,
           "$rid": 1
         }
       ]
