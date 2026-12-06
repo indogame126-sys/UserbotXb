@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-06T16:54:13.125Z"
+    "updatedAt": "2026-12-06T16:54:38.177Z"
   },
   "tables": {
     "users": {
@@ -134,9 +134,9 @@
           "user_id": "1339031742",
           "username": "@ikyymaunikah",
           "full_name": "￴𝒊𝒍𝒚𝒔𝒎 ¡𝒎 #𝐢𝐤𝐲𝐲𝐣𝐞𝐞",
-          "role": "PREMIUM_WM",
-          "expired": 1799167845,
-          "has_userbot": 1,
+          "role": "FREE",
+          "expired": null,
+          "has_userbot": 0,
           "phone": "+6282175831171",
           "created_at": 1796575588,
           "last_active": 1796576052,
@@ -251,7 +251,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:BbTVRcvvSHUhXKueTEU6dWPKoe5WFYSV3Alr1KTwj2rPyd/Zw6TyIZQwTPs/zoDoi2iaBEroeMhA9EUcVB1pMPzaKdJy/Uo9MFDlBSqxjAUrsERzY8xFyURmhuqeNMXgAlhsCb6vEYCm8l1ec5zgF5RyuMO60xuTb8h6dCNs7Ms7oI6x2+6Wz7MLMI5k2vKMqdrOyhoE0W2Hp5+G6xG1Xxbrkr3SjeTIHMyMa4iuAEOdCevWJ+ODWXp+iKYYxrLqnhiYgxmhrDvEr1ateC61iFK4KMqCDl6MzAW79gI2e4UjhKVq783OoR8p5kMEzJLpM+ppcDJNbAXLsSF2awvtPQhewN0Ph42UssqkluC9AJz85IbN797RHgkVpmIVZJdExVdG5HugSOL+S6na2RWlkbi5vpjSevE2Dw+VdgyaH+H/A992QiOns+KHv7LgmOiO8M25Usu6FH17nu7hlW9KsVYb7OHTFaq4EHLD5m+Jv39bVBN2FFidPD4Gb9kgtNElTG/lEsfaLGvZIOxMgA==",
+          "session_string": "enc:v1:0R41iBzEhQGYKSsp5UhQob8a8bBnG+3qzowSotCDlGzfz27wpWClFAmkoERmEGP9Bb9COou81IivqpRNmwwKUaSRly0MwtqnKshu0yToNKJyfI7WDGVIhN/M/n3qbRtv98awZHUubnDcsr4ULdN4iCPin2myDE5XShLfMf3bZ4GANFJ4kwfAw3Y87Xvr0KIyQQNe01103OJPZxQv9wwRZ6xWh4S53gTvR6LcjJZP9JqzAEmhEbYY3DL4ufdwY3gasruD1HjbIJ8Y5RLM7eOhqSWA0sy0pCv4IznG/eqgwsA7+nrXyJuLbXFTUiQnGfeSDWFavjAtgGttvS1UL4P/Ze0YX47RChbMfGKyZUYrdYQEIX0F227ADgyaBdYN3ZvFlB/o516OCqnK1LJOkj0Y4kIKgKCeKXo9CEs91b/K4ySnAkrao62H18C/ITaBPjo6BP7WRBfSB9xlTPMcsMvEj1elmwHOo86luBSZi3oLWEzv2KiCfdMJuRXYQtG04/AWwODquBnNLohUsoqT9g==",
           "status": "AKTIF",
           "created_at": 1796572793,
           "expired": 1799164793,
@@ -259,19 +259,6 @@
           "total_sent": 0,
           "$rid": 1,
           "session_key": "cd58b2408cf1d2c866c66f263722c5d040e6fcc1995ad370a321cd2917eb69a8"
-        },
-        {
-          "ubot_id": "1339031742",
-          "owner_id": "1339031742",
-          "phone": "+6282175831171",
-          "session_string": "enc:v1:VOs3p6mgPR+AdiTN8gE1N10PwS78pQ8OHx/y5VF3B+aR6kBWQYxsDUvEFCZoButM7Jvyv7SVamsgJ63qRsgiH1ng7M9LB7qZmkbJxsMepcZ2mz2IzGd/ubEULFSYgEGEBhq2sbLK4SY5t0hyvj+AsmSJR9aSmcxwkm2jERDMM9sAafc7ttdkYQ6Xk6LEz7QixgwdMi03ngbQNMCk7tCeNPWJQ3Vueh7pGUqcyIw7ZSao1VMMhUDMdHzif0/El0boigVFEJhjGRasIsTCyXvIw4A3o9RuzNtd3ozQlV/clUPW9fF8stqhI0tGpRzeH89sx+QZkBVfOGcqOrjPsGgB/0qSVI/XVmF305lQhBJGqXC7KfpBToMop4c0M7LDo9I6QvcUfClcaaYd0XPpnb6ehkW8ZyL3TzxIvJLYGw9GxvRFYLxzQ8MHGVK44PmCYikLaf+rdtQwRudLBDStN5R3R+vyFWRSsKvXWph82HA0tj6vo8mjMKCAOxsAlNDfede12zCydAA9FIahzCwlYQ==",
-          "status": "AKTIF",
-          "created_at": 1796575845,
-          "expired": 1799167845,
-          "last_active": null,
-          "total_sent": 0,
-          "session_key": "69ba8e90961a218032c2ca544093f015708dba112fe9dc0f341762139d3dfd20",
-          "$rid": 2
         }
       ]
     },
@@ -1143,24 +1130,6 @@
           "promosi_active": 0,
           "promosi_round_data": null,
           "$rid": 1
-        },
-        {
-          "owner_id": "1339031742",
-          "delay": 300,
-          "jeda": 20,
-          "promosi_status": "OFF",
-          "timer_status": "OFF",
-          "timer_start": "08:00",
-          "timer_end": "22:00",
-          "watermark": "",
-          "watermark_status": "OFF",
-          "selected_message_id": null,
-          "safemode": 1,
-          "notifikasi": "all",
-          "total_rounds": 0,
-          "promosi_active": 0,
-          "promosi_round_data": null,
-          "$rid": 2
         }
       ]
     },
@@ -1306,15 +1275,7 @@
       "uniques": [],
       "ridSeq": 1,
       "pkSeq": 0,
-      "rows": [
-        {
-          "user_id": "1339031742",
-          "added_by": "9263536600",
-          "added_at": 1796575673,
-          "expired": null,
-          "$rid": 1
-        }
-      ]
+      "rows": []
     },
     "reseller_added": {
       "name": "reseller_added",
@@ -1490,18 +1451,6 @@
           "used_by": null,
           "used_at": null,
           "$rid": 1
-        },
-        {
-          "token": "Kzx-980507e1ff4ea200",
-          "owner_id": "1339031742",
-          "ubot_id": "1339031742",
-          "role": "PREMIUM_WM",
-          "created_at": 1796575878,
-          "expired_at": 1799167845,
-          "used": 0,
-          "used_by": null,
-          "used_at": null,
-          "$rid": 2
         }
       ]
     },
@@ -1982,8 +1931,8 @@
         "id"
       ],
       "uniques": [],
-      "ridSeq": 2,
-      "pkSeq": 2,
+      "ridSeq": 3,
+      "pkSeq": 3,
       "rows": [
         {
           "id": 1,
@@ -2000,6 +1949,14 @@
           "details": "Userbot: 1339031742",
           "timestamp": 1796575882,
           "$rid": 2
+        },
+        {
+          "id": 3,
+          "user_id": "1339031742",
+          "action": "CLEANUP",
+          "details": "Userbot dihapus karena: logout | ID Userbot: 1339031742",
+          "timestamp": 1796576077,
+          "$rid": 3
         }
       ]
     },
