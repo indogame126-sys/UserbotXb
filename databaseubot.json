@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-06T16:17:35.972Z"
+    "updatedAt": "2026-12-06T16:19:37.527Z"
   },
   "tables": {
     "users": {
@@ -237,7 +237,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:dV84lO4TS0fbrR9g8wIkfPEeIsZqCvTap5TeqAWV0Zkmp/b83bv809uhIZKBdhZyMKm/FcNBtt/A+WMhJBB5mbG4ZpIxCIkof8HGWtRCYBEHZL2fL8HyRpC0SHPa+CC/z2HapGpgdbLrrpWVOGzcjrpCylmM18INgUcAEgYtPG8Crrb6BPqKDTX30EYP6lniKcFNcJ+FUdCHyLCiXUpeozNd4Cd8W3D1W6eZEUhF9RoFt0XHfeHKbdOzPCJVN9O+iS/SvMVvniR2XcRnTc1vG2hT+H9vSVOOltaCRZKLqdvZTit6epb86NhwHgOUv+KPAd5VIFj69hhYd0XLcmwa25dga3iZCJ38EDJsqMf17QgIE8CJQAVoDYRf6gMjr+mkkfMUSTzxBPB6rhTS4MLIl4+xhX12AK0LHLq48CDRKFL9rJeeZ2TRrGU1rtmbcjnBVl5M69PPUwBbeA0OFuWUqFN/MtywzUBoMnVP+FYDbs3TRnAeNFVlOoJEr4YHw9Rxfp5hiZlhW/aUe6EkSA==",
+          "session_string": "enc:v1:OSKIqEEjjbh+1MfcIX4fW+KBujpEvvDxpZLkXNmU7fAyhTenfTw0u4g3H733jOgY+Jmk6ao7Cx5yGHC/3MfkiKKbYfIIXUqZz6fncWlFJuF20ucDnm5JGFNGlOctpQJMFxkU/jJ4ynjK4Gm4KCK41TmNPgVjiQqxmX+qG0418q8WgCsLvAuLXQUzOtXgBg7wKcu1pKr+y7HdiSxDztEg2YHZanI+hpTp8Ox3/LEvB8cOrQLQCp4V6lscAjbzHZRQCCoFhxPxv3AN2gXkBzvEG4nT0UHI0tTb3/CmHBJSe6xho66YUQWJ51DxuhD0/3GSEa2yg5Mu9mm+H06m66kXerMmnXfkkaf3zIYWzq06AOaJodYi7OVUBOKpJM/o5+oICL2SijkW9GUnvRIqzTQ8ZYCa1dHKo8c/QECFTNl0vEqzuVA4FRNeXVi1L3SH+xHITA8uf8wg7s0lxZEp7G2nWH419aYKmB4nXnO9UMhdaihFf1LBYO11nGEPmz//Lfcg0+ROP9+hLo7UuBxL/A==",
           "status": "AKTIF",
           "created_at": 1796572793,
           "expired": 1799164793,
@@ -502,9 +502,19 @@
           "group_id"
         ]
       ],
-      "ridSeq": 0,
-      "pkSeq": 0,
-      "rows": []
+      "ridSeq": 1,
+      "pkSeq": 1,
+      "rows": [
+        {
+          "id": 1,
+          "owner_id": "9263536600",
+          "group_id": "-1006025194186",
+          "group_title": "SmoothCam | Discuss🇮🇩",
+          "reason": "via .addbl",
+          "added_at": 1796573977,
+          "$rid": 1
+        }
+      ]
     },
     "blacklist_users": {
       "name": "blacklist_users",
