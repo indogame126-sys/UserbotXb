@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-06T15:56:13.311Z"
+    "updatedAt": "2026-12-06T15:58:46.538Z"
   },
   "tables": {
     "users": {
@@ -113,9 +113,24 @@
         "user_id"
       ],
       "uniques": [],
-      "ridSeq": 0,
+      "ridSeq": 1,
       "pkSeq": 0,
-      "rows": []
+      "rows": [
+        {
+          "user_id": "9263536600",
+          "username": "@Bawzh",
+          "full_name": "Env.Bawzhhh",
+          "role": "FREE",
+          "expired": null,
+          "has_userbot": 0,
+          "phone": null,
+          "created_at": 1796572726,
+          "last_active": 1796572726,
+          "trial_used": 0,
+          "added_by": null,
+          "$rid": 1
+        }
+      ]
     },
     "userbots": {
       "name": "userbots",
@@ -2091,6 +2106,255 @@
       ],
       "pk": [
         "owner_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "fj_config": {
+      "name": "fj_config",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "chat",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "enabled",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 1,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "updated_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "fj_prompt": {
+      "name": "fj_prompt",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "from_chat",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "msg_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "updated_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "fj_after": {
+      "name": "fj_after",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "from_chat",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "msg_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "updated_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "fj_tpl": {
+      "name": "fj_tpl",
+      "columns": [
+        {
+          "name": "kind",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "body",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "updated_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "kind"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "rich_payloads": {
+      "name": "rich_payloads",
+      "columns": [
+        {
+          "name": "code",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "user_id",
+          "type": "TEXT",
+          "notnull": true,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "payload",
+          "type": "TEXT",
+          "notnull": true,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "created_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "used_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "code"
       ],
       "uniques": [],
       "ridSeq": 0,
