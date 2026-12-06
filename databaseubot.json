@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-06T16:20:54.653Z"
+    "updatedAt": "2026-12-06T16:21:01.746Z"
   },
   "tables": {
     "users": {
@@ -237,7 +237,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:gCfRUqGGoEn5oCFe2q+57wY0gn6xuWK8RJwT8AEOdP9sWFCnY4BgirNFc/Q6zcvTwmooXPxsP/QGTrhp775Y174wWira9NLfp1dDENmvSLxFTAuwcvc6bha2Jt8qDkvtyyfLZqFT4owTTCfm7ljWY0PgjuEUkbnkwOTcD/ucNQzT9DHfgWBYROnMBUvK++QAvoB77z2BPGy3FPutXaBe3j+lIRKaDpVRI02nCMjoBm4DD2U80sdlcEfvm5UOcFwq3L+atG6fMjN7lemqlCEEhIN9tQgwmKuyaYcoM7982XdvHQ19v3SfuSv9I+CEqz72rWZL2xyXB+jdw6qQokYJOY6msMwkof9oc/jWQ61bCAcW6dAsYNg0HIWVnpy9vB+GxCp1hU2P5eP/UozjQlCb+FJu7bFCnMvY8K5YMGaKpQX+d4QA91dsOnvlaIVK/XTk71foHR3JV7JEf5u119yc5ckWpcFWpBtRC57h0SISHWCvKf1sJ76bk5rvuM8IhcgbKDZXF48IfZQScuDmLw==",
+          "session_string": "enc:v1:X7Vm+W3QvDWyqrv6lYqp58/fbVEpsmS2td4rDnt32h7annUD796OYqkDMNPPfzwGx17uX0fQPgPU8WGLfUtbZpCpKNth5zxxsnl4A4IdG63kRsXf5szBmoxY/DGXvJ/IC4gHptlLczQfDgr1m33x33GgMsB0gR9fs6tozpFWf5om6bhdhwwPLvze0Un5xfwND2h+IbcNdS0cry6x03NoOJXC8G/i/fp0ckOgr5Ie1JFtPWLpd/D2ysj1HzetWwvposEI6MwGXzH9/e7bh0rNp7STX4KErWs6R/YWTAYklI6JZdYmTQ9ycrWz2vvHLrCh3wMkQSsYDrU3RYsrmNk2l9cMt8EwaCKbLqF/CQvQ+Pn1sduQHxbFjHPiGxRqbK8mjdGSR3D9f0+OUQ+z+NLAglOR6LahImVnfLBSFOQOqpF9Y2sxJik5aQCmQ6abP40ai57I4y0aHDWyAV5XO6w3RG/A+RCGlpaFFIKyMZgAnfer0U14Qtpc53InV9VQl/glImNdI3Y1qp+T15C8FA==",
           "status": "AKTIF",
           "created_at": 1796572793,
           "expired": 1799164793,
@@ -502,8 +502,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 2,
-      "pkSeq": 2,
+      "ridSeq": 3,
+      "pkSeq": 3,
       "rows": [
         {
           "id": 1,
@@ -522,6 +522,15 @@
           "reason": "via .addbl",
           "added_at": 1796574054,
           "$rid": 2
+        },
+        {
+          "id": 3,
+          "owner_id": "9263536600",
+          "group_id": "-1003739791557",
+          "group_title": "AVOID X-TIME",
+          "reason": "via .addbl",
+          "added_at": 1796574061,
+          "$rid": 3
         }
       ]
     },
