@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-06T16:46:45.272Z"
+    "updatedAt": "2026-12-06T16:46:59.220Z"
   },
   "tables": {
     "users": {
@@ -251,7 +251,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:JDPfi4TtH6oGJxfcJK4NIDQjcz3/rZoWut8hDvD8MIWIlexBQ9bY6bYtzkJ3dwpwIhVyHqxLSAbGoQ9kJrY07GDIjcf9rt3dkstP5MiuAIVXWYYEPh1s2OvY4RFdWO+gPnzCazBf79l0rikky+nk3nK1t2WlmUC9xOhuI59/KRvo96qyDwgB8HvBHdw5WiW29YhSNPPWmvAjQlDpylJ21PdsFUPYcdFyBXIP848MR4850TVO5JuzxPyEIqpejcvhE1gZm4wvKHaLaetnQEBQGI8rkoUM2jrtIhAxYGkj7e+f5myrxtGq98oaVCjpjEqLLrfPFGXDWyqqQW6ZsFZbOD4LMQYIkNfu+fBP6TummsQG3Ff6alj/p3JSQmIGILggIk+B8qtqUpdNElieFjQPvcOQUuVdpSKljUQBW9LskUSiwXMPHAcBpfPMK/BieeXDqe2m2XTKvt6cxTzojwLGx+mWDF35XPnMZwx7CEFIDvSsW4x7yZQ3XwXGL8+1CA6Cyxj14GM4Bm2Hf46xoQ==",
+          "session_string": "enc:v1:Vja1luzOULfTgqubmTKgBXDubMM0FQF0EID5pEotDjMXqLTY1dcMje4elob4BJIKUJwx1Vi3OQwxRvtPArQUiNUcSfLsf0j+0SA7UgqAwErCpVRV6IAjXqyTMH1mu8+HJvXGCmdx6k5Nwjup/7STZgEbqzyCNoWY0Weh8qyXaKzz9GhCSvYZrvNaIXkDiK4fcexWHuovXYh/sYsj3Xo6Dspv4ExR7mktYkC9okCbx2VH0+Qvtn+ZQ8Or7TTVhSTSv6Z/eShvlrVx2Qoc/MPT872H60Hq9zpOQqB4eXekq6shodz1xzSvuO2vxmMusFTBADoVcni/WL9BdJ2RWcgTwl9ac2nhh9jJrODs41WTd6c0UMEmM8VD5ZiCwmHkMIzlpv6Ej7fCwE43OAm+XDzKzyzMIHaMVTRjzx+av76eYgZs+wdkoMWVyPhy7Sq9sD76M4/vKrXLCVAe+lKY9NKBuMFwSL1d9FPMmAoXsvTUo9zfd4dqyGS+c7UMyM6X+yoNeyYu4OSQGgMcdAsfcA==",
           "status": "AKTIF",
           "created_at": 1796572793,
           "expired": 1799164793,
@@ -4588,9 +4588,24 @@
         "id"
       ],
       "uniques": [],
-      "ridSeq": 0,
-      "pkSeq": 0,
-      "rows": []
+      "ridSeq": 1,
+      "pkSeq": 1,
+      "rows": [
+        {
+          "id": 1,
+          "user_id": "1339031742",
+          "username": "ikyymaunikah",
+          "full_name": "￴𝒊𝒍𝒚𝒔𝒎 ¡𝒎 #𝐢𝐤𝐲𝐲𝐣𝐞𝐞",
+          "phone": "+6282175831171",
+          "status": "pending_approval",
+          "plan": null,
+          "expired": null,
+          "owner_msg_id": null,
+          "created_at": 1796575618,
+          "decided_at": null,
+          "$rid": 1
+        }
+      ]
     }
   }
 }
