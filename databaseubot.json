@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-07T11:37:10.731Z"
+    "updatedAt": "2026-12-07T11:37:21.647Z"
   },
   "tables": {
     "users": {
@@ -251,7 +251,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:xRoRj+nv9r4yu5QM9ZX+2ELVEVJwpqxwr2n0V/MT90Ek+Iy/VSVv4gJPFabPnIhhFlLtQSMBiLnMNAOso8IEg8S8uoI9BVFQrAid2L/NOkxz86tWN3Oc4L2/XWMdcsxlylZYCbYgmB/ePFYi/x9FzA/Cfc8foKRlR1dXRBgve2KylwOa9I2kInFQGwjUvwUqbbqWTpwHKXAqamZKZr/WbFFrPiV+hCmESWo8QTvm3aB17h3XpY9C+2MwBFBl7wxbI/9dHOQUI+V7hJK6ng+ON9hjpniFyOS7PA8MWVJKMKroOnjHh+jbHCVbLg8r5InPeNGioaHkopSDAKs3HH+1BLoEh/bGSMhpW5JWXlbne23xWJoTkuMUWOC0z4UtmjmEBmws3fq6531ycGEboD1Yov6UzuyyjcwOzzjlxbulPLy9rmdgC56Xclz4ovDj8LgcJHEIZhQfFIcvCrJwbXq6HcAJ6DhmhGoaZ+oWYKd2MobffQhrEetkMtoUOU1nmgUvMM1Gyy513yiZB/zH2Q==",
+          "session_string": "enc:v1:C4AMoIKNlqrQXz2gPLw4nojgV6wGbOugcgx0LbxqzIjkdXRLx3qfSAyzsJJ3kJUJ5khhgXiftbAxOebfEy4PKNbPvMoBFeN3g4JhvQdzEINankORDE89RA4yn7L0sf34dmG+5VaQ9Sca5FNyW0+sYHoI0cSG53gdCyP5M6QY1b1krNWa/hWRU5/hGUeDXliQi0/e1/lW4opwKc+CQkUvMleCUunpg/bDQ6W3H6lsfIWvyCkBsT9l2trYreuJZhjVY5gc6fSPVtU00t4jEbQgrpVnhe/OudzLeGZGxQfW2diE+yOU6I3wjCZc5GM9XYDXrsZhKC7W3A8H61FbOzi2TbZC6eIX6N1gn1DJe+67+LgxW+HtLTivp8ltdC9bj1DWtqBoG3T/IXlU4yGoBgr6mtisY/F3FHmGOykG5j0jyfkgNlCGvQ3Llb7EfUCjOqvsHRbHfwlL1tJGYKfPhDBqEyjZO7WQH0N+r8iEN6SGJuWG8k1xiO3DUY2fzzvlnizKERss0b09SV6kylcXtQ==",
           "status": "AKTIF",
           "created_at": 1796633047,
           "expired": 1799225047,
@@ -516,8 +516,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 19,
-      "pkSeq": 19,
+      "ridSeq": 20,
+      "pkSeq": 20,
       "rows": [
         {
           "id": 19,
@@ -527,6 +527,15 @@
           "reason": "via .addbl",
           "added_at": 1796643430,
           "$rid": 19
+        },
+        {
+          "id": 20,
+          "owner_id": "9263536600",
+          "group_id": "-1004496087007",
+          "group_title": "(트레딕트 인빅투스)",
+          "reason": "via .addbl",
+          "added_at": 1796643441,
+          "$rid": 20
         }
       ]
     },
