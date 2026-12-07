@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-07T08:41:01.346Z"
+    "updatedAt": "2026-12-07T08:44:07.393Z"
   },
   "tables": {
     "users": {
@@ -244,9 +244,23 @@
         "ubot_id"
       ],
       "uniques": [],
-      "ridSeq": 2,
+      "ridSeq": 3,
       "pkSeq": 0,
-      "rows": []
+      "rows": [
+        {
+          "ubot_id": "9263536600",
+          "owner_id": "9263536600",
+          "phone": "+628881370078",
+          "session_string": "enc:v1:xmwldsiK9EhL2rw41FWwJlOgeOtOHD47DuDXZ4oZNBuSUrmOpBBtGC2uVWye9uFUGKBm3EAXoTGRSbBRzRSG/21qIf6imsxSOWvwGxfhYvKkLZ+54QmA2+DFWYoH4feTvE1+tuxyadiO0aFNviiUck8eLqN/p9U7Y1qsWfrX4QG3uelhAb0GmR0vKhAv//+69x2ukvJEG6Yg1jo9zzE0qFe9eBHvRA7ra12gdxmA1Z9Jw8clk+oIPlTOUwg1SuJO0cv0RhBd68e/+QLqZAP9kXRFTDuc/wIK+xgBM5oh4SCb3KFcO8wAUqTEghXzjQn3Wa+pHtnPnPkNqzzEOBa8/8XueDSWW7ZgtlvQYv2tlA/4BKjroW5dXDTErrkEMRtkz+O8axGiBswudsjBWm3y8/ObI1oPYxTbDX2//I8SywtqlIl0f47nf66LggkvAtFNbzOu3bAV97vv8v2/F3U9x5Xuw5FRopB62Ljp+PXHQ9n10/N767eduOYTDBXErH4KHLapFfN6Dxc/FaUO9w==",
+          "status": "AKTIF",
+          "created_at": 1796633047,
+          "expired": 1799225047,
+          "last_active": null,
+          "total_sent": 0,
+          "session_key": "cd58b2408cf1d2c866c66f263722c5d040e6fcc1995ad370a321cd2917eb69a8",
+          "$rid": 3
+        }
+      ]
     },
     "messages": {
       "name": "messages",
