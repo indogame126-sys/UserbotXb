@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-07T07:02:08.716Z"
+    "updatedAt": "2026-12-07T08:40:44.748Z"
   },
   "tables": {
     "users": {
@@ -120,9 +120,9 @@
           "user_id": "9263536600",
           "username": "@Bawzh",
           "full_name": "Env.Bawzhhh",
-          "role": "PREMIUM_WM",
-          "expired": 1799164793,
-          "has_userbot": 1,
+          "role": "FREE",
+          "expired": null,
+          "has_userbot": 0,
           "phone": null,
           "created_at": 1796572726,
           "last_active": 1796572726,
@@ -246,21 +246,7 @@
       "uniques": [],
       "ridSeq": 2,
       "pkSeq": 0,
-      "rows": [
-        {
-          "ubot_id": "9263536600",
-          "owner_id": "9263536600",
-          "phone": "+628881370078",
-          "session_string": "enc:v1:uYGxBa36rJ7U1czrvK7ZfdGIYGesBcnNAr5etaT7AtpJFpKIQa2Q5XWjN5XfpRSOqpHPDbOdtwenpbxVIElQqtE2ubm88U8LtAfXHkDpD+jg6oqX6imgnDnCPE8cTRzoQB/hqdXPVxgLUVkPyOXjpflB9cR16a4z9iUcEhlNSHJldlSk+7MfWWr9zLT/16+l97zxWj+DlLthb3Lp1VkQ2rdrqTUokEwooBJHpWA2jtGgZvRRgqXr7x6pUlDBX2YpCvyDoFRSdVfxYl9o2GG230f3xpv9PD++xwImF+9O4VD/b+dkNl38W8fyQPCEIH0CXdFO9xyZaPHnD5LaxKXsr/9v6OXdQFJXI3Q9w2iR3nf7+/PX0+doIMCdMKbu+UYvbx4hs0jHP5KEpXkw1MzsIHjo7GpOtSfDMiy4YI7nhuj7t3Tl/4P+URCcO6LD4d82rVEah8ac6l8XlBRTCOTVbTy6MPJCmP8YJ2qlz+PD5+9BN4aGBdYYwXn2S+lMz9L44MAsPwmojcSzGxBBZQ==",
-          "status": "AKTIF",
-          "created_at": 1796572793,
-          "expired": 1799164793,
-          "last_active": null,
-          "total_sent": 0,
-          "$rid": 1,
-          "session_key": "cd58b2408cf1d2c866c66f263722c5d040e6fcc1995ad370a321cd2917eb69a8"
-        }
-      ]
+      "rows": []
     },
     "messages": {
       "name": "messages",
@@ -518,170 +504,7 @@
       ],
       "ridSeq": 18,
       "pkSeq": 18,
-      "rows": [
-        {
-          "id": 1,
-          "owner_id": "9263536600",
-          "group_id": "-1006025194186",
-          "group_title": "SmoothCam | Discuss🇮🇩",
-          "reason": "via .addbl",
-          "added_at": 1796573977,
-          "$rid": 1
-        },
-        {
-          "id": 2,
-          "owner_id": "9263536600",
-          "group_id": "-1003352214529",
-          "group_title": "𝗥𝗘𝗦𝗘𝗟𝗟𝗘𝗥 𝗣𝗔𝗡𝗘𝗟",
-          "reason": "via .addbl",
-          "added_at": 1796574054,
-          "$rid": 2
-        },
-        {
-          "id": 3,
-          "owner_id": "9263536600",
-          "group_id": "-1003739791557",
-          "group_title": "AVOID X-TIME",
-          "reason": "via .addbl",
-          "added_at": 1796574061,
-          "$rid": 3
-        },
-        {
-          "id": 4,
-          "owner_id": "9263536600",
-          "group_id": "-1005809340783",
-          "group_title": "GXION – NEW ERA",
-          "reason": "via .addbl",
-          "added_at": 1796574071,
-          "$rid": 4
-        },
-        {
-          "id": 5,
-          "owner_id": "9263536600",
-          "group_id": "-1004461728803",
-          "group_title": "Partner Function XB-FAMILY",
-          "reason": "via .addbl",
-          "added_at": 1796574080,
-          "$rid": 5
-        },
-        {
-          "id": 6,
-          "owner_id": "9263536600",
-          "group_id": "-1004459241140",
-          "group_title": "PT FUNCTION MELON MANIS [ CB 1$ ]",
-          "reason": "via .addbl",
-          "added_at": 1796574081,
-          "$rid": 6
-        },
-        {
-          "id": 7,
-          "owner_id": "9263536600",
-          "group_id": "-1003560945822",
-          "group_title": "PARTNER - ZRILL OFFICIAL",
-          "reason": "via .addbl",
-          "added_at": 1796574081,
-          "$rid": 7
-        },
-        {
-          "id": 8,
-          "owner_id": "9263536600",
-          "group_id": "-1003896754185",
-          "group_title": "𝗤𝘅𝗭 – 𝗙𝗮𝗺𝗶𝗹𝘆",
-          "reason": "via .addbl",
-          "added_at": 1796574082,
-          "$rid": 8
-        },
-        {
-          "id": 9,
-          "owner_id": "9263536600",
-          "group_id": "-1003975926016",
-          "group_title": "𝐄𝐕𝐄𝐑𝐋𝐄𝐈𝐆𝐇 [ 𝐔𝐓𝐀𝐌𝐀 ]",
-          "reason": "via .addbl",
-          "added_at": 1796574145,
-          "$rid": 9
-        },
-        {
-          "id": 10,
-          "owner_id": "9263536600",
-          "group_id": "-1004392342584",
-          "group_title": "CREATOR AVOID",
-          "reason": "via .addbl",
-          "added_at": 1796574147,
-          "$rid": 10
-        },
-        {
-          "id": 11,
-          "owner_id": "9263536600",
-          "group_id": "-1003479688966",
-          "group_title": "αʅʅ ραɾƚɳҽɾʂ υɳɠƙҽ",
-          "reason": "via .addbl",
-          "added_at": 1796574148,
-          "$rid": 11
-        },
-        {
-          "id": 12,
-          "owner_id": "9263536600",
-          "group_id": "-1003174518414",
-          "group_title": "ALL BUYER OVALIUM GHOST",
-          "reason": "via .addbl",
-          "added_at": 1796574148,
-          "$rid": 12
-        },
-        {
-          "id": 13,
-          "owner_id": "9263536600",
-          "group_id": "-1003982884889",
-          "group_title": "GB BASE FULL UP AND RESELLER BASE BY GWH",
-          "reason": "via .addbl",
-          "added_at": 1796574149,
-          "$rid": 13
-        },
-        {
-          "id": 14,
-          "owner_id": "9263536600",
-          "group_id": "-1005650532939",
-          "group_title": "FULL UPDATE SCRIPT USERBOT PREM",
-          "reason": "via .addbl",
-          "added_at": 1796574150,
-          "$rid": 14
-        },
-        {
-          "id": 15,
-          "owner_id": "9263536600",
-          "group_id": "-1004465992854",
-          "group_title": "𝐀𝐋𝐋 𝐏𝐀𝐑𝐓𝐍𝐄𝐑 𝐗𝐀𝐓𝐀𝐍𝐈𝐂𝐀𝐋",
-          "reason": "via .addbl",
-          "added_at": 1796574151,
-          "$rid": 15
-        },
-        {
-          "id": 16,
-          "owner_id": "9263536600",
-          "group_id": "-1004458461590",
-          "group_title": "Private Function Immune TSY",
-          "reason": "via .addbl",
-          "added_at": 1796574152,
-          "$rid": 16
-        },
-        {
-          "id": 17,
-          "owner_id": "9263536600",
-          "group_id": "-1003258798535",
-          "group_title": "𝐌𝐔𝐑𝐁𝐔𝐆 𝐏𝐑𝐈𝐕𝐀𝐓𝐄 CIKIDAW",
-          "reason": "via .addbl",
-          "added_at": 1796574152,
-          "$rid": 17
-        },
-        {
-          "id": 18,
-          "owner_id": "9263536600",
-          "group_id": "-1005661114614",
-          "group_title": "Deobfuscate Premium",
-          "reason": "via .addbl",
-          "added_at": 1796575293,
-          "$rid": 18
-        }
-      ]
+      "rows": []
     },
     "blacklist_users": {
       "name": "blacklist_users",
@@ -935,7 +758,7 @@
         "type"
       ],
       "uniques": [],
-      "ridSeq": 48,
+      "ridSeq": 51,
       "pkSeq": 0,
       "rows": [
         {
@@ -945,7 +768,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 46
+          "$rid": 49
         },
         {
           "type": "nowm",
@@ -954,7 +777,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 47
+          "$rid": 50
         },
         {
           "type": "reseller",
@@ -963,7 +786,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 48
+          "$rid": 51
         }
       ]
     },
@@ -1112,26 +935,7 @@
       "uniques": [],
       "ridSeq": 2,
       "pkSeq": 0,
-      "rows": [
-        {
-          "owner_id": "9263536600",
-          "delay": 300,
-          "jeda": 20,
-          "promosi_status": "OFF",
-          "timer_status": "OFF",
-          "timer_start": "08:00",
-          "timer_end": "22:00",
-          "watermark": "",
-          "watermark_status": "OFF",
-          "selected_message_id": null,
-          "safemode": 1,
-          "notifikasi": "all",
-          "total_rounds": 0,
-          "promosi_active": 0,
-          "promosi_round_data": null,
-          "$rid": 1
-        }
-      ]
+      "rows": []
     },
     "premium_wm": {
       "name": "premium_wm",
@@ -1439,20 +1243,7 @@
       "uniques": [],
       "ridSeq": 2,
       "pkSeq": 0,
-      "rows": [
-        {
-          "token": "Kzx-f1c5cafad47afc2d",
-          "owner_id": "9263536600",
-          "ubot_id": "9263536600",
-          "role": "PREMIUM_WM",
-          "created_at": 1796572825,
-          "expired_at": 1799164793,
-          "used": 0,
-          "used_by": null,
-          "used_at": null,
-          "$rid": 1
-        }
-      ]
+      "rows": []
     },
     "autoreply_triggers": {
       "name": "autoreply_triggers",
@@ -1931,8 +1722,8 @@
         "id"
       ],
       "uniques": [],
-      "ridSeq": 3,
-      "pkSeq": 3,
+      "ridSeq": 4,
+      "pkSeq": 4,
       "rows": [
         {
           "id": 1,
@@ -1957,6 +1748,14 @@
           "details": "Userbot dihapus karena: logout | ID Userbot: 1339031742",
           "timestamp": 1796576077,
           "$rid": 3
+        },
+        {
+          "id": 4,
+          "user_id": "9263536600",
+          "action": "CLEANUP",
+          "details": "Userbot dihapus karena: invalid_session | ID Userbot: 9263536600",
+          "timestamp": 1796632844,
+          "$rid": 4
         }
       ]
     },
@@ -3748,29 +3547,7 @@
       "uniques": [],
       "ridSeq": 1,
       "pkSeq": 0,
-      "rows": [
-        {
-          "owner_id": "9263536600",
-          "src_chat": null,
-          "src_ids": null,
-          "src_kind": null,
-          "src_preview": null,
-          "quote_ref": null,
-          "quote_msg": null,
-          "quote_title": null,
-          "quote_link": null,
-          "quote_text": null,
-          "delay_sec": 3,
-          "interval_min": 5,
-          "auto": 0,
-          "status_chat": null,
-          "last_run": 1796575325,
-          "rounds": 1,
-          "auto_mode": null,
-          "fail_list": "[]",
-          "$rid": 1
-        }
-      ]
+      "rows": []
     },
     "clone_backup": {
       "name": "clone_backup",
