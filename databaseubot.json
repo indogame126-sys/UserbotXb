@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-07T10:15:46.602Z"
+    "updatedAt": "2026-12-07T10:16:22.525Z"
   },
   "tables": {
     "users": {
@@ -251,7 +251,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:atHOiKssiron/vZo7w2ylg+7sF0CIjRakPVdgqys8ktI79YdqNqTCk3I+7t9BR8Rd3nLbi/muyyKUs4YcuOdQIR4Zn7J5YtAwsuPOFMsbbgFYu+W1dZwTy9QpgKiVS9MlnxrjyuY/6nKBnXus72SprAQ2XZwe5QFJkJ/YmPhp9W85ASLW90Zk+YBdVST7vEl/bcEdV1pXIYrGY6FWgJcfibuFLBEPXMbrSskO0XngvfXo9O2J16GjKYvvWXOLyJc5QOsNK96ujFPPxnNe+cO75RGz3qcLR7Hk5VELvvsdx00BnIbHhXOF/DqsEMSYIgK0FqNrNtdAL4vMJHEOgUKa+g/crguzyNGqhVeN8vfjjO7RC4pO5nqCO3Of+GPu9qigMhaNqkUTmU8DZrHW7rwtpEgAKYQC0GUnrnnbBvHKrq8BsdsBQvOhlIXPBEAOjgKrGnvG6I0xWpt8N2tXp5V4ujCY/+Z8Bxm2xelJRtohpeCJKkb+rc7sylTZgfpzJYClHM15aT2uAOzXy0kbA==",
+          "session_string": "enc:v1:3S7P4OUi4/q+yZ1m42Pz/zd/Z3KlXCJg2cBbShrFrcLJAvHzX0/lR+EWaqCmXAHFk5EBb550sxCMFHUxzSeiOsPK035DmUGBdIKyC52CDsjqJC3xV3F7U8kW3DMt1JgQ3DJW4LVLPJ38JuumrQRG+znKbJxzgMw2wGIUgpCVRtZ59Pe42//+WVVZp4UdEpG/W+pmepGetndJ4C2RbNkOXJaqzlDWkiuiVM1nILKTJbOMcf3V3jTqySMeGi0BXJLhXYAkKtX7afT8SOCBLTeCDmpmQ3pi/BRcRK/B8rO5/e5sOc5bysdmwmzXLlPu5wKBOy7CIgwUx4GXBAaRLPkR8FeBSC0dzYqZuz4+5vs/h3eZiOAOuhn/xpWTFdkNTh1LYwkqICDN65YUTIh7q9qs+8i/LvlwkdvXslpLB5PGSDU/Wv19CYHWaCMjFPYtvenuHQc1Ak0LdAC6ZnGKzjqKkEsbRuRpp/1g0bvc4XH0VRw1Mos9CG5RnY2v1U+X+vKJot77YLKDcwnwQSMEOQ==",
           "status": "AKTIF",
           "created_at": 1796633047,
           "expired": 1799225047,
@@ -4463,6 +4463,74 @@
           "$rid": 1
         }
       ]
+    },
+    "agent_warns": {
+      "name": "agent_warns",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "chat_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "user_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "count",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "reasons",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": "",
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "updated_at",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "chat_id",
+        "user_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
     }
   }
 }
