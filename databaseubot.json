@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-07T08:44:46.647Z"
+    "updatedAt": "2026-12-07T08:46:26.559Z"
   },
   "tables": {
     "users": {
@@ -251,7 +251,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:ek1jRPzW7Q4mldBd/dUXYt6RW90qFi51VtgN6sgIwNVdeYCLQyMWi081rPZuw4N5JDRVXlULHRpakpHn80cjAWVS1bVdoqU3yhehCZO6tOQeP2OcivuS9oBIFBNKZOqSzrWg9Xuyo//xQhKaEiYFWxpW7WloonJrPB3GQQRbY+55fBKygp/ybGjPLWimr7weBzuy7sVlFA2faCYaR/9ExhnpPC83AUaU2ziEO8jGSvGRcfJu5GCpNxxzroNR7E1RTrvi3yS5gBS69EpIok3Ep3H2IbU6KzdtPhWBpsscAFIvbcC76ZreFHm3eKIjg0aIHBxajP1qelPKMVkjzvw8kSCkxL8B9C0/A3qWjDPDjYyMm/7Ee3QJmLUVfE+IKQLI/6WwgshgalpWdSQUJ/5Wq40C153loFcATtlZSaeT3YA5aWM+VeONyslJUXipzoFShROPB8TqSNU7KjRp/I7XjFz1jP4yjWieOgX+nmhMrcFM/5pWqMJDsGcdH/NurBEJLCXQSPFfGB2cFKnHNQ==",
+          "session_string": "enc:v1:NOwFHJMIvWe3CTzzUyRUtK7qXKwpbp0Z2FPrIPbfHtFd60weRTnt/oMRFeoLR21aofu8LehnzonoPZsXk7OSIF9p0YVF/vWzqKrNLz7Mg0sSEX+mwo1sjXrJQVS83Rxu2e9MvlAUaE0imUm608GsYHcmpr+rP+EOIG97b3yutG7zIs5KZsrFg/grEen4L/chZdk/a6huhb7GoE22qsYwUxJh3LBycmXi0CWEyZShc+sDfIxHhg8ZMzySMGQaABM2HYTP3zbBXjcYMhspc9du3RUVzwLVW9ihHIOBbB/OkQglwk8DT3ZB1dKNJhEMyzvrOtFpew24OltOw8RBIA2Ds1Jgea1NLIFLx4hH1TWt78AmYsZh6YKf0EZfmtV/H5F1VGEDM+7uK5yQqd88HJ9V0rnStzLwOF4hLK/vcusr6XgcunbhHtsiW/Z/YbMXtVSETXTs2sr+vdBgVbVSqVy7ApFZ1mtQCpmJA80esmm4xXpUs87TAJdZ9cH9/RepFaMEhvnrCgqC69yJdbk6mQ==",
           "status": "AKTIF",
           "created_at": 1796633047,
           "expired": 1799225047,
@@ -2602,14 +2602,14 @@
         "owner_id"
       ],
       "uniques": [],
-      "ridSeq": 2,
+      "ridSeq": 3,
       "pkSeq": 0,
       "rows": [
         {
           "owner_id": "9263536600",
-          "reason": "Iky Kontolo",
-          "since": 1796574367,
-          "$rid": 2
+          "reason": "wet gi di luar",
+          "since": 1796633186,
+          "$rid": 3
         }
       ]
     },
