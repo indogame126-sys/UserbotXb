@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-08T15:23:57.498Z"
+    "updatedAt": "2026-12-08T15:24:04.903Z"
   },
   "tables": {
     "users": {
@@ -113,7 +113,7 @@
         "user_id"
       ],
       "uniques": [],
-      "ridSeq": 2,
+      "ridSeq": 3,
       "pkSeq": 0,
       "rows": [
         {
@@ -143,6 +143,20 @@
           "trial_used": 0,
           "added_by": null,
           "$rid": 2
+        },
+        {
+          "user_id": "7701561151",
+          "username": "@PLER7Z",
+          "full_name": "𝒙𝒗𝒂𝒏̌𝒆𝒔𝒄𝒕 𝒄𝒐𝒛𝒛𝒚",
+          "role": "FREE",
+          "expired": null,
+          "has_userbot": 0,
+          "phone": null,
+          "created_at": 1796743444,
+          "last_active": 1796743444,
+          "trial_used": 0,
+          "added_by": null,
+          "$rid": 3
         }
       ]
     },
@@ -251,7 +265,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:5D+wXxUDoKy7jYj8NuItxMF325YIJ1i7l5jGCCjaa0ruqe2WwGymtOtwzJw/gEmVxkubbr7LMxLXMxYbRTcPTlJPK8CB7eZcY1h8XmsKhMDs4891V1SwQnPcgq74AypIkNY+nht4wqzpy1WvRqZ/x6eAiBicTob/Rs52gc45RgdUt2BebJTf7ofZdhln5thG+ibNHIQxPLVCNZZ/gqQCOIeMwj5c94ya5McahmBMSBR4z/ICz6Rc9pt/Kdorc9Nh9/e+2CotYDDRicY2XPnZ0/wEU6oD1WdEDmUACoNX7uCr9zXSb+J2gFSXcXsmHHPMK3nEEKglSz8QsQA1/R8ZORWkD8S5+Opb5mUWxsglyF6DfzKH9IPOJRFS25f3GEYwyw/Zx0WGoGA34WnaJ3NdRu+xWh+1ZDR+6QyrzmVzpnAUt5azkQJ6/fa4hDizd/rOpyPEbzEtGR5Z+YPDMP0QRbB0/64H4ScItx3ob/kTTYmTTUNUuWtOd1C4E5kJgUs9W5dnhwwyxFkS9KMNkA==",
+          "session_string": "enc:v1:tDpu+c4KmdoeXxbhMDX1jKmZRp8G4dkSqvuvdbJu2WLVBGbdDQf9Nc5xP1tXs2ZBYiTee7zsvUZHpCifEch5Mn9X+Q3iT3Hn7KEdTtYPN6zUYR8BPgeFKA+MvwUSmsZ+yKTSUhjy2us9On2tJm2LPtyXT6P1ypchd0Zb/58S42edsMY3oVFYpqRpboMX9bcaDBZiKWRpRlzYMz3k/buHiFiVJk7uHHeZIYvLcifYuPkFQsOeAgNttSQc3LGVbi6CjraiHd8K2fvN/lLG5DgGi108fwqJ+24xmLenNxHjja9ehwf7x2BAB3z/I193Nm974BfyDXjyySxNTBepvRNWEHHogc1UyFfG9z2LcZzgINvmmQ3XvcKnwVxUOIVe5TGYLtwugbKLHC4AUf2fjLwpX/EfKOznLGarfrXxEnzoVQIKS4/+5mgv0eVnMBedb+IQ+X4yCmyPMK2Vm6hpgtwCs9y6Xi9hJr8xCaGFnWQZasjOqtmecaliu6KGPqUxw4LkbwZIKZgKJN+K5hZGbg==",
           "status": "AKTIF",
           "created_at": 1796730436,
           "expired": 1799322436,
