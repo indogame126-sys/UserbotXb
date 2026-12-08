@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-08T07:08:54.488Z"
+    "updatedAt": "2026-12-08T07:42:15.037Z"
   },
   "tables": {
     "users": {
@@ -251,7 +251,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:DxP8dl8WAfgvI+bYrptDYqTXLscNYmoCg1GufGOdhKjfwaNDdP1AgagozW7ZViyqWShiRhwBgHiihQy0oaa8WddWzv8ZqLEao1K0Aot+I7yxBuj4OtRT6tQhhLSJUJnFbnYKNt3z15RUImQR5Wj8d6fIfXlwiLrXgyiHvr5WJlF0PcVBgnjm5iRhBYPmCKAfbIQxuT1r6SufvA5kwHmgrp4cH6IWulJfAEkJ23ZPq1cXZW8e+PF8QRy9i8LZU30V34SYbJONQjZgwS4rMpn/leiMjXL5wHl/vAA0K3WT9iizTCV9EShIHwgKZmvbXAH/JOl4rFhz/XspKrCeugCigbwmHwvMM0ZPdTRmIazeKiyGPGNGPZ/WAhQEkw8UsP36mcOkWajAj8WHlaI2GeRFRUIPZv5zX3ippGJ+cAInDV6GTuUqnWOmDrGqd5qNRyoTAtlnG+AdOS8pwT65KkUJhQTP9vTrGYq8mYJEp58MMXNmC9KbIz4HgN/bvWM0jQ287SxUluOq0Hwu8YaRHg==",
+          "session_string": "enc:v1:7j916wcOQ8iGCIXCCN9+VopvT7Kz/5cd4BcK1cELOa1dr8mlk4xPcb8R1YujtnoiyqJ5XsVD60JI6VTnSqPxAnzuShCOX/Yo/pr/n5dYP+O2eFg4vb8fKEPe53gSoZ/wB/G4P3QzosGaBHdYESBkb28VAAiKqwddQb38l3Tu3WExKtLa7fFOLLN7IonAUB0Ee6m8nFG6SLZcMv2YW6FVVdUJyrGLSnQN9RwlrSuB3uv2E1jcbn62QoUdOutMbT0g6o6Ow7Fk6IqVdJDrhi/bqP9v2x34D0VopvHZC+hujTa71kNTWC5mjvdzz0IVcXpG9hsyy+vCRGrlbhzG4P1y93/LrvGcEG+J0CMepg8e+N2G8URsmOggMP9YrXEPvV85q+h4B4OCnQ7RvtMZjk1k8qiprtWufrPS5nJmToPY86XQscOLSOYl8gVjRltvtextP7oDNBpW0XJr2QsZVBUBj4UZSg90oT0j6UEKZVQ9r37SQMa/TE1JW4ZcAsB6j8mxviWh/ttLvKsot8vqzA==",
           "status": "AKTIF",
           "created_at": 1796633047,
           "expired": 1799225047,
@@ -516,8 +516,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 20,
-      "pkSeq": 20,
+      "ridSeq": 21,
+      "pkSeq": 21,
       "rows": [
         {
           "id": 19,
@@ -536,6 +536,15 @@
           "reason": "via .addbl",
           "added_at": 1796643441,
           "$rid": 20
+        },
+        {
+          "id": 21,
+          "owner_id": "9263536600",
+          "group_id": "-1003975926016",
+          "group_title": "𝐄𝐕𝐄𝐑𝐋𝐄𝐈𝐆𝐇 [ 𝐔𝐓𝐀𝐌𝐀 ]",
+          "reason": "via .addbl",
+          "added_at": 1796715734,
+          "$rid": 21
         }
       ]
     },
