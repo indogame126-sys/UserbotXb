@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-08T15:23:45.049Z"
+    "updatedAt": "2026-12-08T15:23:57.498Z"
   },
   "tables": {
     "users": {
@@ -251,7 +251,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:k4gqqce0VVvLgEeSe6YvVASCbU2hLU3PkpV0At3OERV0M/clllDJzcQItAy6yajOnrmgDAEWU0aDmIKe0PpXhFdjXscgqx4H30cwrD408Jl+DL38yZbiuAXczk8RbJOhxBcvYQULeb2iApTuVixtx2svSTY2DhoCZ96j/dyn8KGhCToQxOGMCiRiJuAUcwhZ0CqwUK/wS2Mg8WC4fYZ/YCSJUwUkrqpUXIc2NB0Vmx3yWVXV+aOT8FWZ/NaIDKWNpkWLvzOBWDKEiydb1dzHqU/3KWgMlHsk/YljArqGbWAnfSqXMO5WWPvRiVSix6ReFfo35KrCYmjcB4/+94ae2HtbJUY26oEYHHQ5EjidxXR5F+VXnCZ6PZvUtHcWW0LNCLTZt4pa0FISaoJkKYBIclDhJTVhdNyGFjSXIrTMXc87rnLZdy6KQzmsz9foJOZKMA5/d8yAq6Z+BYTE+l6B0AN3CkGgj/t6cEhGFIU9KgtFRdFtw/RPek5lfj7icEpwPBqfFMvzZKPKxCp7Fw==",
+          "session_string": "enc:v1:5D+wXxUDoKy7jYj8NuItxMF325YIJ1i7l5jGCCjaa0ruqe2WwGymtOtwzJw/gEmVxkubbr7LMxLXMxYbRTcPTlJPK8CB7eZcY1h8XmsKhMDs4891V1SwQnPcgq74AypIkNY+nht4wqzpy1WvRqZ/x6eAiBicTob/Rs52gc45RgdUt2BebJTf7ofZdhln5thG+ibNHIQxPLVCNZZ/gqQCOIeMwj5c94ya5McahmBMSBR4z/ICz6Rc9pt/Kdorc9Nh9/e+2CotYDDRicY2XPnZ0/wEU6oD1WdEDmUACoNX7uCr9zXSb+J2gFSXcXsmHHPMK3nEEKglSz8QsQA1/R8ZORWkD8S5+Opb5mUWxsglyF6DfzKH9IPOJRFS25f3GEYwyw/Zx0WGoGA34WnaJ3NdRu+xWh+1ZDR+6QyrzmVzpnAUt5azkQJ6/fa4hDizd/rOpyPEbzEtGR5Z+YPDMP0QRbB0/64H4ScItx3ob/kTTYmTTUNUuWtOd1C4E5kJgUs9W5dnhwwyxFkS9KMNkA==",
           "status": "AKTIF",
           "created_at": 1796730436,
           "expired": 1799322436,
@@ -516,8 +516,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 25,
-      "pkSeq": 25,
+      "ridSeq": 26,
+      "pkSeq": 26,
       "rows": [
         {
           "id": 22,
@@ -554,6 +554,15 @@
           "reason": "via .addbl",
           "added_at": 1796743424,
           "$rid": 25
+        },
+        {
+          "id": 26,
+          "owner_id": "9263536600",
+          "group_id": "-1003107771863",
+          "group_title": "𝙋𝙩𝙚𝙧𝙤𝙙𝙖𝙘𝙩𝙮𝙡𝙚 𝐋𝐞𝐠𝐚𝐥 𝙍𝙮𝙪𝙪𝙪𝙏𝙯𝙮𝙮 [ 𝟏𝟑𝟎 𝐂𝐥𝐨𝐬𝐞 ] 🌐",
+          "reason": "via .addbl",
+          "added_at": 1796743437,
+          "$rid": 26
         }
       ]
     },
