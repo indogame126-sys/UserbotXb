@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-08T11:47:25.132Z"
+    "updatedAt": "2026-12-08T11:47:49.084Z"
   },
   "tables": {
     "users": {
@@ -251,7 +251,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:cNEsdSFDKXaFt+DRcOa8Z2nBsPKO+6XnQDTbXW29PfPnHMHCu38u7SHpS54px2qfSihIQ/8UMiqcsQdljXFnonKw8eDat7LsW3ugbGbadFJvK1+ClaQYBwRicTaTS8e/uESX9/k1usCrLo01L0YUESfPJ3EJU+eG9PmOjJlvoq5lyfl1Ye4RJBv4+Na8HlsvrMWEMVJecFbLPdSu+SMs4cdJq8rOcusgXNmeBMZ/SMRyPd3X3dF4K5lk8QmYIHwF7Mo0ec3bVa/V3zu+dd8sO3Rfd2IC4aBWhZA2ZElg63EOCOeJdsgyuP9MaNoPSqq6EKkhNj5jlD42X80E9wggEZUC8J1bmisdZNYFGfmaEFGdVjntYDFLblJshWnzADdhaWJ1pf+kUWR5D4FQj3PdKb/DqLYbb4ZG04UGgqUAMoyvm9/Dwjzo5Oi3uY6RFls3YyYamU5wjbOqoVBXgngQ0tYNzQlr7caIzlLdFoNzAXeO1LxE3c+Klo9HP2WTQXg3L/jOcn99F88s9Uzc6A==",
+          "session_string": "enc:v1:8IvBA8jDxhy+oB0QPh0b7W5+vfdqW8xdQzOHbonSl+Msipdv8FJfLXqVINKoNo773MWX6vPnk057WCYQrOhVywWhmf10l4FF9OXZ/XRyTBOp00GN4BsMhu2qTm2NaEVYhfTK7GTzWN+12uZ5zh8PBqRjTGFoW9krRNOpNxaONefB24iX+cmD+ARgPcUvCEI3C7A4BZHcbJAuiuvmu6PLScLOcfZjvi6TQ1GByiQKOhfYYWak7uUa80H9+xILeKjoXc9k1wWqLKDySuCqCr1sbwpo0K5U3izcR6KGK4BrO7q/DeMLc7rkkfpISRy7/7KHPOQCM0Q6zMt9uUN65DzEGF3HjS+cWqiCr6eAaWD0+z6PzPAJTayZOPOWVJNDnFWjy+NuMHsxAKlOZEMGV3Scas92F4UhmNkAMpNhCiNAZBl9zrOBDHWfQ1FalzTk2kYPCEOWhhNsl2k4f21OPS0Uhb3wASfRxRuUvMcrXtUdH937Pi3egJZtA85cuGBEDdYWSICkfLZxpAQQJacDaQ==",
           "status": "AKTIF",
           "created_at": 1796730436,
           "expired": 1799322436,
@@ -1274,9 +1274,22 @@
         "token"
       ],
       "uniques": [],
-      "ridSeq": 3,
+      "ridSeq": 4,
       "pkSeq": 0,
-      "rows": []
+      "rows": [
+        {
+          "token": "Kzx-c752272bc056b51c",
+          "owner_id": "9263536600",
+          "ubot_id": "9263536600",
+          "role": "PREMIUM_WM",
+          "created_at": 1796730468,
+          "expired_at": 1799322436,
+          "used": 0,
+          "used_by": null,
+          "used_at": null,
+          "$rid": 4
+        }
+      ]
     },
     "autoreply_triggers": {
       "name": "autoreply_triggers",
