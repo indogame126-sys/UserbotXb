@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-08T22:11:41.101Z"
+    "updatedAt": "2026-12-08T22:11:44.091Z"
   },
   "tables": {
     "users": {
@@ -120,9 +120,9 @@
           "user_id": "9263536600",
           "username": "@Bawzh",
           "full_name": "Bawzzhhh",
-          "role": "FREE",
-          "expired": null,
-          "has_userbot": 0,
+          "role": "PREMIUM_WM",
+          "expired": 1799359901,
+          "has_userbot": 1,
           "phone": null,
           "created_at": 1796572726,
           "last_active": 1796767840,
@@ -265,7 +265,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:Bl7MrkVSGA76XIa6wxxWlYNIAhS2gz33N5j1xQhEqbGkLLD5mKUsk6Bbpr64vYwzBDdL0sXHh9SKOjQxwoyJ35c2G81Ujxx0/abs009M7+mXDrA+Tw37G0rzsJrtR0V7c5hAmDc6gVXNRFPaWLuPIvrbJlNfCksgJmX1yxZJsW8J3PN7sOZhoXZO1WYIi2e5Rau1XmuUQMQexQhEDp5zqiQUpkCCIn2V6cwOyoh2gze58v21Urvby2RqZbhShODyJYIXW+L1lsRgsa6/DZUMvt2MWE1aIabCDjOy+gHQVn3BSZUEI4FTsCUImJr2nz6BbviOwQcaJZNeHD0awJyQnuRs9BbiTgfHRF0iFTJdV2uvGsCiSef5QdAv2YxGmk2IabYAB0ILCObZxCF0UwQ6e7IBJs3hDt/d5i7itIBfpB51Irmlw1DS/NagMLjjhO8/G+mtkojc98T8kbAvdHe9+RpJ/tluLjFj8gxqvQcjPHVAa0y/El34/82Jvp1BxutLy8aNFIvayskwC1nE0g==",
+          "session_string": "enc:v1:IYBYRWjDEql3uFe84jYxkWfD/7pPOAHFDLSVuMMFEoZtgB5uKrGJ6WR3MBSDsVS5Gy7aFSY4to4pFiCGYrYJKqcT3lieSJ2wf4MbFfOfcjtalXZFUGVsegFEPO98MFP++rJVCmmjrv07jKb6uqT4NkCyhNqSOU6fpQf2RtkqLwbS9l2h2LjLZIziNS80YftDHfAUEopdClrjhG8FDoYchqQQ41kj6SQBTSGQ3UEsZSEQkreG2l1wP4Sl7QOoxM2QRpGFNB3zWc4ciSBownrQft48kxa/Qc78vrXPoqddfOBLEX1VShY1OiOyyxqW4BCLlY1g3janPxeI+qVtzNT0mQaSUj5OfFwYugTckcRXUnu4HXPCthkJu/uRI10NfyhyyKmd7cu+2+bJ0caMCciHBKU6jWIVE8CQNA5q3PCDoVAoPFqbl+CWjW9etTGR1u/oo03G/eVzL9D97SmuRutOQmbQkkV3Xntt3FoII4ylU5n4s9uqIYI+Y06uyF+d3UMDkEz35ARc21CxOqGbjg==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -961,9 +961,28 @@
         "owner_id"
       ],
       "uniques": [],
-      "ridSeq": 4,
+      "ridSeq": 5,
       "pkSeq": 0,
-      "rows": []
+      "rows": [
+        {
+          "owner_id": "9263536600",
+          "delay": 300,
+          "jeda": 20,
+          "promosi_status": "OFF",
+          "timer_status": "OFF",
+          "timer_start": "08:00",
+          "timer_end": "22:00",
+          "watermark": "",
+          "watermark_status": "OFF",
+          "selected_message_id": null,
+          "safemode": 1,
+          "notifikasi": "all",
+          "total_rounds": 0,
+          "promosi_active": 0,
+          "promosi_round_data": null,
+          "$rid": 5
+        }
+      ]
     },
     "premium_wm": {
       "name": "premium_wm",
