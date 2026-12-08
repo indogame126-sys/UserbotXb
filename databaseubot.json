@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-08T15:22:43.496Z"
+    "updatedAt": "2026-12-08T15:22:51.311Z"
   },
   "tables": {
     "users": {
@@ -251,7 +251,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:8HQp8RAfzUDj6VPfeXCFXTx8oASWug2ZoTzYTLgINNdIWOavuFuuYs/Eh+NltsR/XLSypYQC2Y6U4c18WWtLAShSOp7TQL00fzsmQGtqvD2gMuLOo7/Apdxi6vu7U03cR1pDOcQtNsg2Wy3w2Y4K7Z9MqEK+/97TiDqKpv/c/QrjufURXE13T00q0+Vh1FeGyWlsfvKNbLozyXrRoj731V+so7RaFdogVi+34NWvy1tFZCYbQBqJ/Xh2wu+VXHlmLmmpld1g06Tsk2cvTJA5+6/xDXVLWDQS8lLLZyDp5butCw9acvr6yY/aWAk2uxDXsr7/3ULnmhJWRjod/c8JMUhds0bVNfAvDaGsuvoHcLugBD4YjwlP7ncjsWc57q13C9nhfoOeIqy03qCpNx8tYdaxDUvqWoDr/yyESS3f+PYuaKwX/chZW0DcwdmSJB0iiUV23mn8vbs9QcN/oqqf56RZxPk6VnjyzgLOQ/QhNUZ3BktkDAggmUojM146O9tVHd7eD07+8obmQQFiaw==",
+          "session_string": "enc:v1:NLALCmwU9c/AaSXFrgKWZdBE7dy+GRbn/J7vsVeMAHffrYPkkM7gEEfGqd2V3Z4z1S4ntn3tA5G4l2beypwDa+0L9Y/141s1a3lN7vh74E7aNztO+ejHRo1OHKB5QWB/LV57uuDTAhca/kJyvRqv9LJyHh7WIKBd2LU9FFlrGZDEh4KnQmb/G7Hnr/LLaGHUAuRn4wrCJ0y4FYQaa4ToHgM1gd7W4dsNN5S9js+l1vbajvFb+DLG7XmrXVONibvKaPxZkTXlEw5f/u9vHaJOpINAOlDTq+dHCxqIorfwOewAlhspRwaWBNGtHt6Kcj191CwN8YqVMG3ISe6RPSGRbmZ/by7HXwxFyiGtLhOzC/CDic7Wit3aTlEiKFXsmXcYmPrW1BsMrkR+xWvzqzR+if2nTD6AiomA8kSM0Bh9DpFztT6AZ58H+wCxI6EKnKWaP5ERvac82MSQzu25AM015rx0PlpUXfz3e6syXmEerLUh7Lowpc3bN0EQmOo82tRyIZt5g/zIazcRb91RMA==",
           "status": "AKTIF",
           "created_at": 1796730436,
           "expired": 1799322436,
@@ -516,8 +516,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 22,
-      "pkSeq": 22,
+      "ridSeq": 23,
+      "pkSeq": 23,
       "rows": [
         {
           "id": 22,
@@ -527,6 +527,15 @@
           "reason": "via .addbl",
           "added_at": 1796743363,
           "$rid": 22
+        },
+        {
+          "id": 23,
+          "owner_id": "9263536600",
+          "group_id": "-1003739791557",
+          "group_title": "AVOID X-TIME",
+          "reason": "via .addbl",
+          "added_at": 1796743371,
+          "$rid": 23
         }
       ]
     },
