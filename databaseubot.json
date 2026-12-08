@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-08T09:09:17.372Z"
+    "updatedAt": "2026-12-08T10:09:19.976Z"
   },
   "tables": {
     "users": {
@@ -758,7 +758,7 @@
         "type"
       ],
       "uniques": [],
-      "ridSeq": 132,
+      "ridSeq": 135,
       "pkSeq": 0,
       "rows": [
         {
@@ -768,7 +768,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 130
+          "$rid": 133
         },
         {
           "type": "nowm",
@@ -777,7 +777,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 131
+          "$rid": 134
         },
         {
           "type": "reseller",
@@ -786,7 +786,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 132
+          "$rid": 135
         }
       ]
     },
