@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-08T11:47:49.084Z"
+    "updatedAt": "2026-12-08T11:47:52.352Z"
   },
   "tables": {
     "users": {
@@ -251,7 +251,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:8IvBA8jDxhy+oB0QPh0b7W5+vfdqW8xdQzOHbonSl+Msipdv8FJfLXqVINKoNo773MWX6vPnk057WCYQrOhVywWhmf10l4FF9OXZ/XRyTBOp00GN4BsMhu2qTm2NaEVYhfTK7GTzWN+12uZ5zh8PBqRjTGFoW9krRNOpNxaONefB24iX+cmD+ARgPcUvCEI3C7A4BZHcbJAuiuvmu6PLScLOcfZjvi6TQ1GByiQKOhfYYWak7uUa80H9+xILeKjoXc9k1wWqLKDySuCqCr1sbwpo0K5U3izcR6KGK4BrO7q/DeMLc7rkkfpISRy7/7KHPOQCM0Q6zMt9uUN65DzEGF3HjS+cWqiCr6eAaWD0+z6PzPAJTayZOPOWVJNDnFWjy+NuMHsxAKlOZEMGV3Scas92F4UhmNkAMpNhCiNAZBl9zrOBDHWfQ1FalzTk2kYPCEOWhhNsl2k4f21OPS0Uhb3wASfRxRuUvMcrXtUdH937Pi3egJZtA85cuGBEDdYWSICkfLZxpAQQJacDaQ==",
+          "session_string": "enc:v1:5lBeevGBAKAfb8TMkdCI3qXJ1LajxVeNvdr7MmXwVfeRTUMPcgPTpmQe+5pnUqZIkDaJqkrJDljuQH91U0LywFzbB5I8ggaM8QiX6hWw/YnDtT2Fjdmk0i1K838NZ4dZdtz4pb9qFVu/dN7e4uJYnD+/bak4OLNrUpRp3zHj9AA7v/IkYqlB0I26QPLNm5xOaT5cDex7Q48ADkCs0AJlOeB1KDsd8k2Rmv0Olf+TdtvK9X68jHxFb+jX8FyWbwUpFpRI2O60CyN8H03I+v9f+kz/MrhPnMt37IQbuYY3a+3qYcpgbzBB2az26gd0dOA9gLEAre+4qaIMycOvS7ZcFUE0LZXcfa+x3asWEjovIciVPE+gucoxFciLvUwXPxVaFWB4DfK0mBMY+cM4EzAfsfLNj4CJDQCsIlkbVR+ks6N/eg7b0BKl/EeSPtVX8wlEJ3aIAziR8E6B2QMXyB14ZRmgCZi3akWS4jS2HJWhsSchnMamJN+3j6TC7hw8GSGnk6Z7b9hIdRGepWud6A==",
           "status": "AKTIF",
           "created_at": 1796730436,
           "expired": 1799322436,
@@ -1768,8 +1768,8 @@
         "id"
       ],
       "uniques": [],
-      "ridSeq": 6,
-      "pkSeq": 6,
+      "ridSeq": 7,
+      "pkSeq": 7,
       "rows": [
         {
           "id": 1,
@@ -1818,6 +1818,14 @@
           "details": "Userbot dihapus karena: logout | ID Userbot: 9263536600",
           "timestamp": 1796717488,
           "$rid": 6
+        },
+        {
+          "id": 7,
+          "user_id": "9263536600",
+          "action": "USERBOT_ACTIVATED",
+          "details": "Userbot: 9263536600",
+          "timestamp": 1796730472,
+          "$rid": 7
         }
       ]
     },
