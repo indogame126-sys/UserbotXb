@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-08T22:10:29.526Z"
+    "updatedAt": "2026-12-08T22:10:41.107Z"
   },
   "tables": {
     "users": {
@@ -125,7 +125,7 @@
           "has_userbot": 0,
           "phone": null,
           "created_at": 1796572726,
-          "last_active": 1796767751,
+          "last_active": 1796767840,
           "trial_used": 0,
           "added_by": null,
           "$rid": 1
