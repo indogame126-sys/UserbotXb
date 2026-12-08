@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-08T22:11:44.091Z"
+    "updatedAt": "2026-12-08T22:12:17.027Z"
   },
   "tables": {
     "users": {
@@ -265,7 +265,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:IYBYRWjDEql3uFe84jYxkWfD/7pPOAHFDLSVuMMFEoZtgB5uKrGJ6WR3MBSDsVS5Gy7aFSY4to4pFiCGYrYJKqcT3lieSJ2wf4MbFfOfcjtalXZFUGVsegFEPO98MFP++rJVCmmjrv07jKb6uqT4NkCyhNqSOU6fpQf2RtkqLwbS9l2h2LjLZIziNS80YftDHfAUEopdClrjhG8FDoYchqQQ41kj6SQBTSGQ3UEsZSEQkreG2l1wP4Sl7QOoxM2QRpGFNB3zWc4ciSBownrQft48kxa/Qc78vrXPoqddfOBLEX1VShY1OiOyyxqW4BCLlY1g3janPxeI+qVtzNT0mQaSUj5OfFwYugTckcRXUnu4HXPCthkJu/uRI10NfyhyyKmd7cu+2+bJ0caMCciHBKU6jWIVE8CQNA5q3PCDoVAoPFqbl+CWjW9etTGR1u/oo03G/eVzL9D97SmuRutOQmbQkkV3Xntt3FoII4ylU5n4s9uqIYI+Y06uyF+d3UMDkEz35ARc21CxOqGbjg==",
+          "session_string": "enc:v1:70zhfBtCeCcjfhoKQKB9YHkAB2p0+C81ACrACGayC14sceGF9ZAL2FYzcxIchqdZtxqb42hhxEyPLpyxNgwyHOvqJB9on/9mrI0OVDVL1b96udBkk9wr2ZtlO+LFEEhBxWm6SuFXGcD67IO1ePTScuPiwYg90fTbT/qiawp7twt1s00BcPna2tmYc5Ex00stXg9CIGihcPlsfX06BKxaZ6BNvr2NaqnGZZzrUWogldHj0VpwXwhy7iTHl/nrE6HeIYaxWFi5APlcAAyS04nBQXGfbLWFT/hMFcNNafoF8ttEarxmBTZXdTq72WGpcsv5DQQAPLx6hU0ceiaUqNf/uZ0jgvOAecdxYy526EtUfkJWTqQbVqMjeZMuVwhLUqOS8j562AnyciLn4rApCLYpRO4/BaFHgcbw18RT6st7qg7p8IB/q97rWdjrHtoLhRm11NL6mpzk0HfR7Zd3HIEIIVXDt+fWX/42td81Obo0jMKPs2KY7GAqZalR+YyWrv/Cpa+EIwfSWKxoxVQTKA==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -1288,9 +1288,22 @@
         "token"
       ],
       "uniques": [],
-      "ridSeq": 4,
+      "ridSeq": 5,
       "pkSeq": 0,
-      "rows": []
+      "rows": [
+        {
+          "token": "Kzx-9af400956bacad83",
+          "owner_id": "9263536600",
+          "ubot_id": "9263536600",
+          "role": "PREMIUM_WM",
+          "created_at": 1796767934,
+          "expired_at": 1799359901,
+          "used": 0,
+          "used_by": null,
+          "used_at": null,
+          "$rid": 5
+        }
+      ]
     },
     "autoreply_triggers": {
       "name": "autoreply_triggers",
@@ -1769,8 +1782,8 @@
         "id"
       ],
       "uniques": [],
-      "ridSeq": 8,
-      "pkSeq": 8,
+      "ridSeq": 9,
+      "pkSeq": 9,
       "rows": [
         {
           "id": 1,
@@ -1835,6 +1848,14 @@
           "details": "Userbot dihapus karena: logout | ID Userbot: 9263536600",
           "timestamp": 1796767829,
           "$rid": 8
+        },
+        {
+          "id": 9,
+          "user_id": "9263536600",
+          "action": "USERBOT_ACTIVATED",
+          "details": "Userbot: 9263536600",
+          "timestamp": 1796767936,
+          "$rid": 9
         }
       ]
     },
