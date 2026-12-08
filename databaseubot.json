@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-08T15:13:17.479Z"
+    "updatedAt": "2026-12-08T15:15:34.078Z"
   },
   "tables": {
     "users": {
@@ -251,7 +251,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:M14k/I+KCiOShKwhqTwRKHdZPDkgdrEwveEwVbz4kwxUIgAVQzjKgGqV2Ax71kR4Ene4Y7QbU15sU6F3lJRj0d8It3VO6a4zs/qboeSXOTIMKqGKnYMgkh19hBbTPZldWK+XBqvGCyn25zgEDtB31cpXVEzw//THeNRMPuVBTdAEkcXttvr7v4fH+j0MLC8jmJ1RAv1A4w1EpCyJDWLFg476Pi7+zFQLzBwz0RX+XhStfR2MoagJrBSJ9Z01c5nZAZ8sNTKb00pG97i+3fegrauiSWArqsW3tha3Hqz9ZUlKyx5442QCGYhGC8ApzHsoI+3FdhT7V7lauYPFIjCMapHNK0AQcNyIK6cgmvi8ea0y2t+M3P40wSa4aJ2IFrZBQP4fmVC+5CMjmjFHCbAErk+0CABoFT9n55x5lKExq82rN5cf8PZ0+LEzy88K1MsOG0ujGYMc0vCXqOYpir83rK6GTMZ4MeyCVtff96a5KqHbXlbkDk00Hlp4brxmKzb1MQgjo8cnW+oNrfKDrQ==",
+          "session_string": "enc:v1:PFCbuKU49RkNbcuLjIvOBcSW+BhvKKnpDCh4wrLyx8hWIscFuN1gyxU/NlCLVhBLXrf/W5ezjeW2LbCnFIC1wbcz+7hw03gCTVs0LXBQPFl5pfU9sqrCeDrtmUX+ngAxRvUwoxT6jJwI5bv1SHctsFDTQVU6bgfT1rY0AzlSR1ps86L+s3WBzTpc9XX7Rh4gBTM4jlnmOj/2UJRUbAgplpj+CYYbgCuXZAMpdQJcJHj1TCxS40CZ7mYFxVNH0VnPPvuXoopw1jkG2RKSSmDbMyIn+uklCXtauelpMhqGO1wUfUOidAvI1dGSpyyWzRvoiHM8ZcC/xLE9MgpxRcwz2d6GE2kRQrHpSk7H0ptzHaDCUYgpvUc+nsp/atnbjnKc4ZBIGLNx5PCxE/+vCNO6doaU5RYlg6Nlc7GeF2oCrSdKYW2t2RglaLkkWd0tV58QjUV/nymsL/cjFbIbyHBN3s+vV+9X3fTY33O8tZ2ZGeZHVqQXepPJiROd1ypm/ZCxxZSE3u3EkFb+F7dwqw==",
           "status": "AKTIF",
           "created_at": 1796730436,
           "expired": 1799322436,
@@ -2753,9 +2753,17 @@
         "name"
       ],
       "uniques": [],
-      "ridSeq": 0,
+      "ridSeq": 1,
       "pkSeq": 0,
-      "rows": []
+      "rows": [
+        {
+          "owner_id": "9263536600",
+          "name": "gxion",
+          "content": "{\"v\":2,\"type\":\"photo\",\"file\":\"/home/container/notes_storage/9263536600_gxion_1796742933902.jpg\",\"caption\":\"https://t.me/+PCU7WGa_Xus2NGE1\",\"captionEntities\":[],\"src\":{\"chat\":\"9263536600\",\"id\":4792},\"cls\":\"MessageMediaWebPage\"}",
+          "created_at": 1796742933,
+          "$rid": 1
+        }
+      ]
     },
     "group_welcome": {
       "name": "group_welcome",
@@ -2841,7 +2849,7 @@
         "cmd"
       ],
       "uniques": [],
-      "ridSeq": 2,
+      "ridSeq": 3,
       "pkSeq": 0,
       "rows": [
         {
@@ -2855,6 +2863,12 @@
           "cmd": "ai",
           "count": 6,
           "$rid": 2
+        },
+        {
+          "owner_id": "9263536600",
+          "cmd": "addnote",
+          "count": 1,
+          "$rid": 3
         }
       ]
     },
