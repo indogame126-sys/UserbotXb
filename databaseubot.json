@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-08T04:08:30.173Z"
+    "updatedAt": "2026-12-08T05:08:31.699Z"
   },
   "tables": {
     "users": {
@@ -251,7 +251,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:XADAj/8f6TFdumbuKnQyVaH6e8jHLgMkuKb+rMBQDwTyuw+uB15z6z8HLnYHqtgctV7vBIdLPErIZmWDQPN4jNbsDrPsZddHq+0zT6ijnqfYrTMyDjREYifQF0It2hpzI/xIEHhJznltJ0tkGgUEWqTf64Wh0/YuEPTUL2owpmoLLmSuTbmdAVnckl4mi/zko7M5FLkGmuwj7X6lRwta+X++oJeCAfSCs/rl1VDGYu4fm/KnhjmZrUmHtCsD1GZgSr8MQ8Godo2FFIwPv94wzkEum5aLvA6C7gIGiNZVEmT7IWV15wqoqX6L2YPKJpj4ZmT8Lpsl+d3h6RmFajGvGVEuLhMdyp5PZrPSP9BK3UNIW88K4EqVqoq9CS/mLlHM8TVsFpa8kK4vC3/WT+HuEx1ymOCUNPImBmiwi1rigIDEHeDXPSVhBKvlOKlxjopJuQqfX3dlrPrbPFxeeWge8a+7rWPHcHyIrfIcL39PLmTikwgVCthVkFMBB0/svzCuben/+G0n2CA13Dx4QA==",
+          "session_string": "enc:v1:Z1zzhFXlBtxQ3VU1e+ZlG5I/sk0AQQTwrilMlChZJeWPDjjhKKB3Mks3ZI9h9w7YzNv0i8TC0niS0TE8NC72aB/q0ass1bjuk+54LvMIKmR8uZ3XLc9W3K3PXm2gi8omH1Hj+8/ihRePPPHFzn9hDlKPqbSqcBbLP97FDx7fsIKEuH3knj+N9XPRM1PObhdKUhwgQJ4vroXketSEzD3K4c2wLnR8v+3kDroeaBln0qlE+WM8U3TI9nJ85QPydU8aw6npeUIIdL69UHasdiiBQFARccJtOBjWTkZ9AW1X+9iXFjGmQjEPkRS7g6gh1M7q6VRyvHlfJilbSGMXU8NRVl84kzVEfzkROkcaQtA8X6dJeMk7Ii/GQmu616TnyPdfZO4dAdoyU2ndVGTsaddBsZzpZ0FZxW25OjrO5z3DByJYeUu3onCnbpNfr6evtbRiqP4xS0Cp6WVjPnyUKkIIddp8kvaQKNIUxHQrohXBKQYdL76z2A6y8fdL2w2zgDIgmvoy1alghVlGRObp8A==",
           "status": "AKTIF",
           "created_at": 1796633047,
           "expired": 1799225047,
@@ -791,7 +791,7 @@
         "type"
       ],
       "uniques": [],
-      "ridSeq": 117,
+      "ridSeq": 120,
       "pkSeq": 0,
       "rows": [
         {
@@ -801,7 +801,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 115
+          "$rid": 118
         },
         {
           "type": "nowm",
@@ -810,7 +810,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 116
+          "$rid": 119
         },
         {
           "type": "reseller",
@@ -819,7 +819,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 117
+          "$rid": 120
         }
       ]
     },
