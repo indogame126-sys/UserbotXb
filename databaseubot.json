@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-08T22:10:07.505Z"
+    "updatedAt": "2026-12-08T22:10:29.526Z"
   },
   "tables": {
     "users": {
@@ -120,9 +120,9 @@
           "user_id": "9263536600",
           "username": "@Bawzh",
           "full_name": "Bawzzhhh",
-          "role": "PREMIUM_WM",
-          "expired": 1799322436,
-          "has_userbot": 1,
+          "role": "FREE",
+          "expired": null,
+          "has_userbot": 0,
           "phone": null,
           "created_at": 1796572726,
           "last_active": 1796767751,
@@ -260,21 +260,7 @@
       "uniques": [],
       "ridSeq": 4,
       "pkSeq": 0,
-      "rows": [
-        {
-          "ubot_id": "9263536600",
-          "owner_id": "9263536600",
-          "phone": "+628881370078",
-          "session_string": "enc:v1:JDFOFB0GdiD6atnxBF5mV8Z0ePwmWRh05yottZ96VH6clcVLdpB7hIlGaSkjkMVv13ZF8m1ONHVgFx8aYlqRBq687yVmE9ZNNFVhVa3jP0MpqunSw1C7I6KWU6BhJIewsJzvXChryiSNqNqOGeCt3uXSP+v+wK8A715AGPPyy7c931IPovwhetpW0a/ZPBH9STfl6xCXkG87YxKRmjmkhKsq0W8hxT3p4z1+i77vGgsoYy4VDOMw/J5tDgKjexJzPVY4O4QPtm2kCZ7xK8O7OcYtfrGMq1CaEBhp3WmWTEGRiSR6zC2G5hEWlalki5fj53cl9biTPW6aNUMGkS8oBDZjt6OMfW6r6T+/dA9+T21jXHGZ8kR0yOaFCHx+z20S9T/fWWcK1kG27WqSJQndSZTjuoKgdbuNWnCLdflrvi12xFh/XqF4pcDqcyzkrkwjKtU+28clnbUVayAaA0G5JWkrqLEWfzIdABbayQIVrPzcB3tFWpSr1vYegxZgd8lIEZIC1wy+B1q/GzNLIw==",
-          "status": "AKTIF",
-          "created_at": 1796730436,
-          "expired": 1799322436,
-          "last_active": null,
-          "total_sent": 0,
-          "session_key": "cd58b2408cf1d2c866c66f263722c5d040e6fcc1995ad370a321cd2917eb69a8",
-          "$rid": 4
-        }
-      ]
+      "rows": []
     },
     "messages": {
       "name": "messages",
@@ -532,53 +518,7 @@
       ],
       "ridSeq": 26,
       "pkSeq": 26,
-      "rows": [
-        {
-          "id": 22,
-          "owner_id": "9263536600",
-          "group_id": "-1003862720365",
-          "group_title": "χιℓℓєηт ¢αℓмηєѕ",
-          "reason": "via .addbl",
-          "added_at": 1796743363,
-          "$rid": 22
-        },
-        {
-          "id": 23,
-          "owner_id": "9263536600",
-          "group_id": "-1003739791557",
-          "group_title": "AVOID X-TIME",
-          "reason": "via .addbl",
-          "added_at": 1796743371,
-          "$rid": 23
-        },
-        {
-          "id": 24,
-          "owner_id": "9263536600",
-          "group_id": "-1003975926016",
-          "group_title": "𝐄𝐕𝐄𝐑𝐋𝐄𝐈𝐆𝐇 [ 𝐔𝐓𝐀𝐌𝐀 ]",
-          "reason": "via .addbl",
-          "added_at": 1796743379,
-          "$rid": 24
-        },
-        {
-          "id": 25,
-          "owner_id": "9263536600",
-          "group_id": "-1005809340783",
-          "group_title": "GXION – NEW ERA",
-          "reason": "via .addbl",
-          "added_at": 1796743424,
-          "$rid": 25
-        },
-        {
-          "id": 26,
-          "owner_id": "9263536600",
-          "group_id": "-1003107771863",
-          "group_title": "𝙋𝙩𝙚𝙧𝙤𝙙𝙖𝙘𝙩𝙮𝙡𝙚 𝐋𝐞𝐠𝐚𝐥 𝙍𝙮𝙪𝙪𝙪𝙏𝙯𝙮𝙮 [ 𝟏𝟑𝟎 𝐂𝐥𝐨𝐬𝐞 ] 🌐",
-          "reason": "via .addbl",
-          "added_at": 1796743437,
-          "$rid": 26
-        }
-      ]
+      "rows": []
     },
     "blacklist_users": {
       "name": "blacklist_users",
@@ -1009,26 +949,7 @@
       "uniques": [],
       "ridSeq": 4,
       "pkSeq": 0,
-      "rows": [
-        {
-          "owner_id": "9263536600",
-          "delay": 300,
-          "jeda": 20,
-          "promosi_status": "OFF",
-          "timer_status": "OFF",
-          "timer_start": "08:00",
-          "timer_end": "22:00",
-          "watermark": "",
-          "watermark_status": "OFF",
-          "selected_message_id": null,
-          "safemode": 1,
-          "notifikasi": "all",
-          "total_rounds": 0,
-          "promosi_active": 0,
-          "promosi_round_data": null,
-          "$rid": 4
-        }
-      ]
+      "rows": []
     },
     "premium_wm": {
       "name": "premium_wm",
@@ -1336,20 +1257,7 @@
       "uniques": [],
       "ridSeq": 4,
       "pkSeq": 0,
-      "rows": [
-        {
-          "token": "Kzx-c752272bc056b51c",
-          "owner_id": "9263536600",
-          "ubot_id": "9263536600",
-          "role": "PREMIUM_WM",
-          "created_at": 1796730468,
-          "expired_at": 1799322436,
-          "used": 0,
-          "used_by": null,
-          "used_at": null,
-          "$rid": 4
-        }
-      ]
+      "rows": []
     },
     "autoreply_triggers": {
       "name": "autoreply_triggers",
@@ -1828,8 +1736,8 @@
         "id"
       ],
       "uniques": [],
-      "ridSeq": 7,
-      "pkSeq": 7,
+      "ridSeq": 8,
+      "pkSeq": 8,
       "rows": [
         {
           "id": 1,
@@ -1886,6 +1794,14 @@
           "details": "Userbot: 9263536600",
           "timestamp": 1796730472,
           "$rid": 7
+        },
+        {
+          "id": 8,
+          "user_id": "9263536600",
+          "action": "CLEANUP",
+          "details": "Userbot dihapus karena: logout | ID Userbot: 9263536600",
+          "timestamp": 1796767829,
+          "$rid": 8
         }
       ]
     },
