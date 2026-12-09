@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-09T06:11:52.754Z"
+    "updatedAt": "2026-12-09T06:11:59.505Z"
   },
   "tables": {
     "users": {
@@ -265,7 +265,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:vLByBZ1JbI7hKyFiLwoGju1UB4V6lgFmHr0qKGa+TUeYBXaqaaVag0gnqTMyPd2FfIsxgCXQS45YYZWzp3fCqIfG/9Kv25m1VgkCfBrnYi9DsY3ngySHmtefhMr2DivvT3hxPrwzUcdGuaIsxfl/vimY1A9cvYN65UWaRwIRa4RtMil2n9v6hbYrhd5foW2LAdfGUniU0QkMJCX5Hs4yzfA/8aHVQc8MqWAnpJs1O0LHA9UphrE4arW4mqUr1jgqAFJgrVXyp7iDBUoo58H4+MM/RfXpmrsRYpnxLD45yzAt7rVD3Jz3qp+U2jm0NEfKJDbRxeojTouq8qz7/dV2WVr8Q8TvPBdmya6wx4Pr2Pw3+diR3KuNmUen4OFFkQ3JJ6tLdmsJLkpHAtqImtQcZoTG7Wxxudv+z803quA1JmBUJjCCyJ96LkwAY+DN5n3tBuxGc+qMECBcAdRnzKTXvw7bZlomieYBZG8IE2IHEtTDojKZ/2jSr3m0DZItIKlBS92cAsjOX0BPJ16pCg==",
+          "session_string": "enc:v1:W76w5JQwydwpCx4e2PqxYIu05iKrhcwgITG6vmC5SaFpXR0rd3oUEx5lHNf8R0aZ0ldCvkH/u6So+zPJyBaDLItdDwMo6aSow9frB00OhqVSg1OrFpzzd8h0C3WwEad/wYP3eccYWuOmaAJ2x4jEjZ83PG+MeuNv8TQBcq2vTtO0BnWs9gVV4KpZx89tvegbc0eFLEOSWH9MNmtuGztWc9dbrYhXpoX2lgOe7L5a1uVrLNDZnI2ORCIjJclO0bJPIHXYjJb+dvxQRRrA+O5aVCLEw85bxARfndLsZlUauNxCF+bWIlhyPgCW/Jb0ZFy3xhPSRn5ZcrcYFzWmAwkGEQUJgBN70WC9Zb1VnhC5cMfQ2ulYtHKKczRiO8OitYs9IvabvR6m8I4FXTE6Jp+g69qPcBXDx6e5fxMkr17m9gAJN4Ih5vQ4iR9xzze2j/N/rVGPAHT6l8thlTUzs641X0YWdHKHi/6igM2dFxWTTU+Asu2Umc5af4y1nCyA1S6fnaGPcAkhUXQqgrmPPw==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
