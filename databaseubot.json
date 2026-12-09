@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-09T14:58:08.515Z"
+    "updatedAt": "2026-12-09T14:58:33.367Z"
   },
   "tables": {
     "users": {
@@ -307,7 +307,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:qWAKFFC7tRNeWtg/kqVviSFCeYDjkWq9PA9H/NPDehvmoQj0HWIFu62I7Kix3lcNK6UWaQAbHoxzHALwwIA/BYl4w7AQb+SU8Bw6ZFQK5yOtl8pzUwKSzZXhBcyK3ekkuiEZmaFOHaHxANAgQTZNHf79eNo+CLKEuvjVAw0F9kmT/hYcf9Lb8BkHgVdr4VNdisf+1MbCuG8vn/n3t/CAfMeyyNeU69DVALd+90P8Fqc67ESa5ZDbASz6SE5VkOdsLKY2jOhQU39BiaSDlgybUK5w2InwLhFzj2yWeb0YcH3+Zu7cNXn35rVI0B392hd2+zQy8l0AJQS9cwYP8tyNgnEdkd2rR10fDU4h5DYdnkl0tgp5i+j1F6jhPDpaD11rWMM5SeFtwXy1sqE3MK8JKRcQ3OTo/S25aHDyeEcCLdunk6FaEzOXqNy2a8T1Iq6OjE+NM6Hbi5cFKVO+UKqC3RHDkZwo/tgZh7JTssGTR3sL23m8ySbs/rH0L85IqNGlV8tXnpknzDlxUhD/Ew==",
+          "session_string": "enc:v1:L8wlLD/B8RwP0LY3HQmEVbLQFhbs6E0Sbm6K9z9zmRwcxiB0RNuQ5DGHyieDU0mssoP0dZ3axNv4eHJdyUmk3EvL4aPkAaTNdmPHRMH3tozGTlKKybqCf8zZRZReEQ5/Hh4oiXBboQuYPzB/1KAifHvFXA3MhqjtrkTAXRzV8PB+BJiEX+QZC/TG3AjWKKnts94sTiL73tK6okWc0HmaAfnG7QGlAciQkKSl56xAOpslnb6WbJKKPPLqw+oY1N3KMHDb0t2IrtOeUJVa+oeU/jHNAnwxSaKzTjFeI+6+q8tZ9x5sTAAFeLCszCgMPv3W/ajF/P2Xck2ssZRcvPMPbykLSIWvvuYhs68CSwc769PJ9zVgWV2ThRaJ69bRr/P3WSO1zUX3uA1n5iqIIv4pvQBZeOSCnnFk9xSz403dU3YfTIofE8cMc6eJnab5slpelVKdz7qwnOjx6FZAbHN2O2LVlxCH7tG6rQoHU/sPa/pZtXSVryDxIEwCEYupPIGuSEBLxF4d0u1mBKZMrg==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -4104,7 +4104,7 @@
         "feat"
       ],
       "uniques": [],
-      "ridSeq": 3,
+      "ridSeq": 4,
       "pkSeq": 0,
       "rows": [
         {
@@ -4130,6 +4130,14 @@
           "on_": 1,
           "removed": 0,
           "$rid": 3
+        },
+        {
+          "owner_id": "9263536600",
+          "chat_id": "-1003927994058",
+          "feat": "inl",
+          "on_": 1,
+          "removed": 0,
+          "$rid": 4
         }
       ]
     },
