@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-09T09:14:18.778Z"
+    "updatedAt": "2026-12-09T09:16:07.863Z"
   },
   "tables": {
     "users": {
@@ -113,7 +113,7 @@
         "user_id"
       ],
       "uniques": [],
-      "ridSeq": 3,
+      "ridSeq": 4,
       "pkSeq": 0,
       "rows": [
         {
@@ -157,6 +157,20 @@
           "trial_used": 0,
           "added_by": null,
           "$rid": 3
+        },
+        {
+          "user_id": "8618473099",
+          "username": "@FazxxzX_Dev",
+          "full_name": "#67 Fazxx | Choki #XOXO! #7",
+          "role": "FREE",
+          "expired": null,
+          "has_userbot": 0,
+          "phone": null,
+          "created_at": 1796807767,
+          "last_active": 1796807767,
+          "trial_used": 0,
+          "added_by": null,
+          "$rid": 4
         }
       ]
     },
@@ -265,7 +279,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:xcJjBMD5FbQKOcJUC+dsRoKeC5xrpP1l0lqBQhFuTd1kWHvDrlwHdzFuUy+pz+5a2LvszpKTX58LrpEWV+Z3+iqyrlHBkGDO3D3uwxV8Q5m2KYdMdotKRkhlwcqqwsACQChamxxKbN0nD5W9IJmNtSOEHEGRalwjxCYMOg3JCW2Cyp6GPd5U6aobc/BLDMePGTfUZ8wl7qMLdh6mkQN5QpBG4/rU+DFc9PaTogsKAOc/8i5J0pXvsj9Gxw/KsZEREDUymw6geo8rhimMUSfpPEhvB/s9Boa9uNDkW2E3zMcJW5NI4sWjFPBGhQapPxzZlIgIHXXJB75EnPYynJ0WWrg2Q1ejFASFzhmADc8epvp6Vlb0iSvByKPN4OH1GGUvWYAwOuiU2teXboQQzad1s4R+Vpv1f7ct/FzXm3XmwOxg9vPI211hBY3ysJJby8RQloCag25mo1B3i00RnukdlejdhjS7iPI9gTgBtz9JTLhfAR1G2CVtSgZS3S04LnR4xefgBNFvV3UDgxKFCA==",
+          "session_string": "enc:v1:auwxEni8V03gEjGirUqdB2x3SUfenztJW1djTGz3kIeX0llWN4OHxJ8JsZzINjkGhUiPJJrZ7Xoo7DezgPkL3cX1+95sFwd3l2nsScBv/N9kV3hUoRAF7DbBmbrNVT3trtKva+Q+0N/kKkK/w3vNzIPfg6efOheDAXbO/1SY6G97cFyosZLANKcN0cUERmUBTO77KhynmATQ/y+MXFmEZqn+Y02g8S51G5BXQH4IzMZKj1NZ8zIbH0NivvpvWo5CIWWlpMw9EFG1a8vlWsKWQJwQ78f3mo6S0Ilh3c/03onxKGv1A8x5qRMEsQzOiVi4rNnJ9WesPlyg0P5cuYFWteUTqJQSoF4LTCEDdNpWv/NJi1mls82pUSX5XXhACKncJ6lFhcikCMt7cPpbqDZCZwh7b13LzFon/E+/M8bx801hc+AvHpoepeozpJkLvHNfNGPlrRRHjRpL21KF3yFl16GVJOd5ynWshBc19AHzIWNeH+cBuYKyWiVoRAFZ5HN2sh0N8FQCztCyi9JEkg==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
