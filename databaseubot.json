@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-09T15:49:33.322Z"
+    "updatedAt": "2026-12-09T15:52:37.098Z"
   },
   "tables": {
     "users": {
@@ -307,7 +307,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:7RkQuQ3+tdFHXMhFjok/gSVM3FeRwmpzIqncTjB8shZPG+vte0vSpnLE6yYVW6I2QKldUM6SdhNxo6L14qxnTWX1aDiWzNt2WP98AHFGZPNvAfPoNEETBN1kxkuoJTCDUAcEvEppfuUtqT6R6VEJ9Fo5gxjP0c2NOTjWSibI8j/Ed6/O5Zlv6kFdKjjzl9glq/OdXuDXCHf3aC9IXoE5goDh4ZxhHCVDkDIAwu4lGl3/CR17SChWx/lP2OyGvebo9FTVPDlskxAJouYJ36EyQo9WYgNKHAvYXj4DH0yw/WrchKfsy5VezS0vIMGQ6rpBFUaQUsHfYiYZqa730V43+d4NGJejNINXk/bSHu78LEuR0u3Xol9InzG4eaJHJlIQlwnDs+PtonQ7PHBu3sCMsaKTQ+OusMa/HG6uKOHBgXexSHgd33nZmo7R9skr3BJs7m3ZORLqosBn/7Gujs+rh7mbnbildfHHiz2GOEBA1lTZXTNOIbfwxZIylkyLbDTjuTa/TG2NnSuJxFxWyQ==",
+          "session_string": "enc:v1:yp9qYtbgE+y66epIj+4CgNQ5gV1OP2o7rhGj4kNgTWQu6b6rOxVGVeHn0Ae3A/zPMlz35RKngsAeBqPlSypSoqYihUV55dXUZCaloC06Wb+/TjpEyHjlEBqKKmv7X3PYhrrLs2DETJ1RS/upu7hWX8IR7+f5am2rLOJeH+Agrz2Hp/exqngB9l0O1+NGzAEKqXVjz/k1gi9fXWA/mgE4Akl3/rZQ/SStdSyxqSgQijIFJmYUYE2vwfbTNYO8Bgu+0khRFRf2xQS/sZUkzWNONdnkqgFZ983HFAEMvfbOCufDSYt8W8CIwihZQBeKjjWaitLdDOCSKIzdn9krrewen+ALje5Z3macVSV+oezsu4JcKyrSpliZFJYljN2VE2HaatxJaQxT3A8PBlLbeR+48PDxMwG0bzF/IZmsWITjflMFtOl+wPDnShldEjY2eydSe4IL3vCaGT3QC29toqrLY02NB5g3oOAVTlpsRkJB5GF/JMcyuHb4NtkoWnS1TMXK88hLaX+2sW+TvZsMyA==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -3807,17 +3807,7 @@
       "uniques": [],
       "ridSeq": 1,
       "pkSeq": 0,
-      "rows": [
-        {
-          "owner_id": "9263536600",
-          "first_name": "Bawzzhhh",
-          "last_name": "",
-          "about": "— New Account, Berkepentingan Di sini.",
-          "photo_ids": "6111428331669493298",
-          "created_at": 1796831368,
-          "$rid": 1
-        }
-      ]
+      "rows": []
     },
     "fake_actions": {
       "name": "fake_actions",
