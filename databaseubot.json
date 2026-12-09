@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-09T12:38:19.235Z"
+    "updatedAt": "2026-12-09T12:38:37.377Z"
   },
   "tables": {
     "users": {
@@ -307,7 +307,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:xETUaZGB+vqPAVCvTNAmTABIRVrZ9D5+Ic8X8bOhGIWDJPqSFvHYPHa8Ql7OsIs8OWMhBnOqJJqHzUSgwnj7BpRRlV3vMTXApKc+yIn1Ycu1CPU9d4N+gouVyOl+Fw3/zQ8vG+KYmY5jAb9/DAu/HvRF9Q/y/hLvdVqu0R/yS6VWUZDI9bZOHcPsWKx/ombEHrxDJNlPcJ8MC4PhwKJzRCQaKXn3l+73z3v0EvMgaUr9ILs3TqYzSNbi56QMDxvrgmj3CrcT8tD782GH9nS1H9lTRHK3e9DmHiy8wIgodl2QfvUn/++4aUneRvQdrYoXmtLZGVlgG0wLYehTzRRHBm7mzGGMNI3RMeo4xefRmTcEcXr80Azk1Tgzb8B+2B+XGjWQU2tUDRY4q5MteSW/NFFyofIkCZlDKrwpRn6f0PxSmaC03RYyIGTeTbAUtep2+NlPSvH/mNx6Ap+WJERLx0crQkOf8/YvWQYde9ds28GPotngNIvVEDOXl/6eyTB8b4I8cxygri1MLZeNmw==",
+          "session_string": "enc:v1:+yN39IzIGr2U06sToc5YX82A/l/SEz88qdHH57Y1DmBMeIUb1/kXq9okoeJzaYdPZydZSKXV+ivaaMukRmdoEA58nCVZtKR5wXq6gifgQxrjqeDwhdr07d/DVQ14xsAK/n5MNFOiuW+wgx0WyPI3/3qUSrSoGo0zPcNpJUJ9C+9j+SQ9zw3IWUmzLDt3p8T8kEwOQX90e3GrtRzoObf3WdRxUpIGU7LqmthbTIpmHiMKE7hFfaNKor6rPoOjWe1qU516Nq2cpBvwUeuQSND0OiACvmarY5Iws/0eURttPnH+4s/boPTu2do35o/PQQ6g6blQruRq0Cphmg+cFJth/62r6H++VVxt9pJ4PCUABLQxt9Dibxx5jM9gGTVmwWvXg3MrkS5l+SwegcXItFchs1TENHmKaCrQLQ/IINAQajgB1RZ/nHjKNgAW3KbCi8vVK9bxmepZ5e3BWyEXxCiMTjnGUSZ+SCy6d5mkRgNk6td+2e5AydZa9PNCv7L43QqcF1NSc+htPclYWV3t1g==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -2832,7 +2832,7 @@
         "name"
       ],
       "uniques": [],
-      "ridSeq": 2,
+      "ridSeq": 3,
       "pkSeq": 0,
       "rows": [
         {
@@ -2848,6 +2848,13 @@
           "content": "{\"v\":2,\"type\":\"photo\",\"file\":\"/home/container/notes_storage/9263536600_link_1796807655296.jpg\",\"caption\":\"https://t.me/+PCU7WGa_Xus2NGE1\",\"captionEntities\":[],\"src\":{\"chat\":\"9263536600\",\"id\":4792},\"cls\":\"MessageMediaWebPage\"}",
           "created_at": 1796807655,
           "$rid": 2
+        },
+        {
+          "owner_id": "9263536600",
+          "name": "gb",
+          "content": "{\"v\":2,\"type\":\"photo\",\"file\":\"/home/container/notes_storage/9263536600_gb_1796819917124.jpg\",\"caption\":\"https://t.me/+PCU7WGa_Xus2NGE1\",\"captionEntities\":[],\"src\":{\"chat\":\"9263536600\",\"id\":5038},\"cls\":\"MessageMediaPhoto\"}",
+          "created_at": 1796819917,
+          "$rid": 3
         }
       ]
     },
@@ -2953,7 +2960,7 @@
         {
           "owner_id": "9263536600",
           "cmd": "addnote",
-          "count": 3,
+          "count": 4,
           "$rid": 3
         },
         {
