@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-09T15:37:17.793Z"
+    "updatedAt": "2026-12-09T15:49:29.061Z"
   },
   "tables": {
     "users": {
@@ -307,7 +307,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:EFY+e/cp72JL8F631rWLJPRWH42rXIesAYhMcZY7UEHZzOqGJUo8J5jc9PYRnJD4EXwNyLSuFWMHyei0WSuLtIj+wD4H8j1mwEA6XXBYw91nC57d40H/7yitKHRMOG0y2mdo02p/QVZWn/jjlisoweN42Ya2EPR6be/1+DFuLzAKwv1wrVKV7eVYOGIqAimvscaV3d3VKLrpE0+ZbqlFxRPhhTacwXC/DNU4vxq1qPVBvco6K71ryl/+2fxF4BG2tHDA9ye63sQ2BxkuxoGg2GIxhsWifzfCosr885XWxBBr56vUhZj/YkT6ydACuDSn2ByNXpOQxbOQHLTv/Fg7w7CPMIrpCgf6DWp4c2ilD2LJtT6CCu3TYFco3OMw8zbvXbjVN+6/nB7isjPbqJF1J+PW1JDrA6qxN2wf3TwPkHnF4LojmG9gdOfYgteyGRzd3jdx3zoTa/qkETIEtI6z3YTRxUv7RKAKIyIhFNFYWElz8pGIiuH+IMzNsT9iks9877vEbtTJMCnzyJXJ0A==",
+          "session_string": "enc:v1:Bq9gCzGWmvo5nXEQaiVW0xKgZkMu+33MacGFtROldjBJhOWPCCw7sl1d5rvGNVY5lbi2Xttje2G17b2DaxRAl7nFr2ljUQhkw8RRI/Etn9ZMBGA4JzfIpSRG7civHkIiM6dNdclqr2kJ5iTjI5JkNxjQHowVZam+L/QIpo1llGbx45BEec4Tt4XmbJclCvbvST1lJw9gWRrQxXG5M/Zk7UyHL6L3pv8dPX8DnHjjgYxSwZkV5N+5joZGYKnmuSMNsTgoWj77quacPxmxcnXSyf+pfAW9mGvu1L0IEckt0sx6o4xxn1kpIFJCMOhzx93DC6uMNT0GJnHKjAhi6xiM+1Cl111sbx7DUwer3qpCdxq/Jg+RWGQTKpiLXt00idcWS7DT2+0QIUfzrMZQMbbN9DgxBoYFikU/HsL8xx9+U8wC0ipv65c/bIwRKIcO9YMgy6NJyDcFUI+llAQ9tS2tHNG+wlfUNeskt58wLUiWMLG6Xyq6Jawm0q7e/IxRd4GE536h1tvqsiJzQsKrzA==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -3805,9 +3805,19 @@
         "owner_id"
       ],
       "uniques": [],
-      "ridSeq": 0,
+      "ridSeq": 1,
       "pkSeq": 0,
-      "rows": []
+      "rows": [
+        {
+          "owner_id": "9263536600",
+          "first_name": "Bawzzhhh",
+          "last_name": "",
+          "about": "— New Account, Berkepentingan Di sini.",
+          "photo_ids": "",
+          "created_at": 1796831368,
+          "$rid": 1
+        }
+      ]
     },
     "fake_actions": {
       "name": "fake_actions",
