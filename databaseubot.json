@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-09T10:19:52.571Z"
+    "updatedAt": "2026-12-09T10:20:03.663Z"
   },
   "tables": {
     "users": {
@@ -307,7 +307,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:gYCJNp4oY3oHni+BNNoBK9oeSrXRC/Dcp1DOMGKycGuNN64sOUlI78IR1cl++Epv+P2KP1E0TbMxwQ+aseCtkvquJJhqbbPztMSxYOmwnPzZ+wKvPROS/8PSXsJ6na0Rv1HWj6LePsG68aTcFaJZIaQ0I9xX6LjcfdQ0YMdRIY5nPvhdtuNfbPVz6iR+lNGJlFYIVLwDPpIsgfSg53WD20lW4pyYJG1QXCEGo+HmJF8avjp0cyBBjmevNBZmZSLutU1ENd59kJUDiomOwOAujpD8K/RPl7kDl9INAQLl9PlUkR0dqUVdAC0Fb/azhXOXFNbEsCXsGFprpJVmRWaqiHywjZcXtdoD92ztmTFg7A1pUH/LqaYvEwHnN83GRTAkaNT9ZlqiHtDXdqaqSrqOppe/BX3Tlo9xNitmRBF740qBtW8xz6BQZcWALbJyzocSla4BxGinJsGbtLMWJ1eGZMTTXWnN//T2DXec08YDKaFtUlOwGUqBO8MeQhLxO2N/9+3Ai93QIFRp42sIxg==",
+          "session_string": "enc:v1:0Fa4kfPjCJmper3V0pqNefeoMKeruIFYv7nWrqxs93UAFpru89JwjQMx+rPcDC9mXb3vtXrHo2dTviVmqVUBN/kACqk2uk+rd299l3ubl3bfbXcFseWHMC4spmEwOL8NdNJUB6Eok7DirfwKVIm+dOEuYH3tqdoE+t+SlVUN4xZZmkM70+M5xKGp/DKF5BM8+SB4Jiz61p4e5UJRC2P7Q+uFZj8JcKPIIlqsa96qdHLj9Yn78EkXaZ285Y7HzRVTcBYyA+eDILhZ/7e5pcDQgr9tNAp5zjMF36To/ebqqPIYw1CqdTj5n3i+x6dQgxLaUQhQCEInUPRKomLftxJdz3J6k4GnkII8CRZ1S8prEs7/1BuHQeLXKtO8KKzvfyep5fVO+sFXh8cnltTU6ra7mpg9p+T83DpD+ywD6RNB+EufCIfxWm9xpDI4I8AvQQgpqQxxVNMbMYXp2DnzAXTH/biSnN/Y43TuUduQgvcIw6HZNHmnd3WQY+iqDzZrC49sa2TnHTPSKnRgjqVTsg==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -3835,20 +3835,7 @@
       "uniques": [],
       "ridSeq": 5,
       "pkSeq": 0,
-      "rows": [
-        {
-          "owner_id": "9263536600",
-          "scope": "all",
-          "action": "game",
-          "$rid": 4
-        },
-        {
-          "owner_id": "9263536600",
-          "scope": "chat:9263536600",
-          "action": "type",
-          "$rid": 5
-        }
-      ]
+      "rows": []
     },
     "game_profiles": {
       "name": "game_profiles",
