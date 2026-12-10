@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-10T14:27:07.709Z"
+    "updatedAt": "2026-12-10T14:27:23.251Z"
   },
   "tables": {
     "users": {
@@ -321,7 +321,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:xgfFV12/KgzGcPyX/i72hKINYx47PjoWB9N3tlkcTqUOE4RLWzqslhcOkSSTqQYvO4getmUslQO69f2eMEMT5FoN/uk4Xg5wYACo6rmfkfUjFCQMkDJNbnhq4Ssa7hu4us7AXf2fdPxK/4sUSb93iAyoVUwlP1jNuNJXcAUOlK0vzsGjuLU26F78EAYDiJho6STK5+Ie6AF7KMCjl21pUwbyr/pvGT/aWkeCGffvZ4KZbBAt84Ju9pik1OnaKCyxmwueurojC2/Fwv8ttQE+9gry5vyvFWhPiNVt9lNxpk0ubahcnwyUnvPCxNqsAMJdqq5hWsNSKlOWjYcEKYGDi0Z3i5ZOUzaxTejHD2NWqbq3kq2csECpC1js7c6+Utr4HVrDFTriAqXhfJrrvA/dOZ97sZbm1gx0RWrHQ98W9Me6uXXVTJ/Vuh9YYaFiOMjq7YDrDGAr1Dn8BaDo6FvIZUq5/H1p/YZPEeKjNAxn84kwWIgwEjWbjuEoM+xYY6BDveRZKn+CqHKSLzOqmw==",
+          "session_string": "enc:v1:wgXZon0YuHIHimSdvM7+IOH/M9A7KnrW++aVuBCz5+te9GKNcMSMOheMIIkWYBK/MlSzZ3gvth6t2xORiSMALaEdksx0gcfkFxxpQPdF7eFEPjVmadQKnLMFog5ejCejcijedmIqes2wd558ztQjMRSCVlTVs6fqvbMr6s6TdhWVEUuGY/lV92W+zWnfiZ2ljdBsKV38CClfLqsGvKp4REinBmEUasJJY4jy47GeDLsswKm2WMYhWIaAsF/02xPf1mwnghplKKYZOiZisgzDhuvUDzzvHOIr7jB2JHPEtQYyI4Ce96VJp+GAtJLj8NS0uw7lnyREy+1P69E+VE60diJ13aKC2Ogw5cglk8j1NVONyaVESAT3AXnJiLiPwUM7+AfoMpsffgucJAcwFUz8XzMon8NtLUciFL45JDR1Z2bE3mZFlMgCT0Jv65qDrccoRUkaHSe107dWYRl9fe88Zljy0Uy/jLTvsS3p0EEhXqqCjZW1lGLvMZZUyBLTSQuqp2Zq9FnRjyog83FkNg==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -4628,8 +4628,8 @@
         "id"
       ],
       "uniques": [],
-      "ridSeq": 1,
-      "pkSeq": 1,
+      "ridSeq": 2,
+      "pkSeq": 2,
       "rows": [
         {
           "id": 1,
@@ -4644,6 +4644,20 @@
           "created_at": 1796575618,
           "decided_at": 1796575673,
           "$rid": 1
+        },
+        {
+          "id": 2,
+          "user_id": "8063567723",
+          "username": "brucenxy",
+          "full_name": "𝐄𝐕𝐑 || 𝐑𝐲𝐮𝐮𝐮𝐓𝐳𝐲𝐲 [ 𝐒𝐈𝐁𝐔𝐊 𝐏𝐎𝐋𝐋 ]",
+          "phone": "+6289519842006",
+          "status": "pending_approval",
+          "plan": null,
+          "expired": null,
+          "owner_msg_id": 910,
+          "created_at": 1796912840,
+          "decided_at": null,
+          "$rid": 2
         }
       ]
     },
