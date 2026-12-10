@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-10T14:27:23.251Z"
+    "updatedAt": "2026-12-10T14:28:15.634Z"
   },
   "tables": {
     "users": {
@@ -204,10 +204,10 @@
           "user_id": "8063567723",
           "username": "@brucenxy",
           "full_name": "𝐄𝐕𝐑 || 𝐑𝐲𝐮𝐮𝐮𝐓𝐳𝐲𝐲 [ 𝐒𝐈𝐁𝐔𝐊 𝐏𝐎𝐋𝐋 ]",
-          "role": "FREE",
+          "role": "RESELLER",
           "expired": null,
           "has_userbot": 0,
-          "phone": null,
+          "phone": "+6289519842006",
           "created_at": 1796912815,
           "last_active": 1796912815,
           "trial_used": 0,
@@ -321,7 +321,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:wgXZon0YuHIHimSdvM7+IOH/M9A7KnrW++aVuBCz5+te9GKNcMSMOheMIIkWYBK/MlSzZ3gvth6t2xORiSMALaEdksx0gcfkFxxpQPdF7eFEPjVmadQKnLMFog5ejCejcijedmIqes2wd558ztQjMRSCVlTVs6fqvbMr6s6TdhWVEUuGY/lV92W+zWnfiZ2ljdBsKV38CClfLqsGvKp4REinBmEUasJJY4jy47GeDLsswKm2WMYhWIaAsF/02xPf1mwnghplKKYZOiZisgzDhuvUDzzvHOIr7jB2JHPEtQYyI4Ce96VJp+GAtJLj8NS0uw7lnyREy+1P69E+VE60diJ13aKC2Ogw5cglk8j1NVONyaVESAT3AXnJiLiPwUM7+AfoMpsffgucJAcwFUz8XzMon8NtLUciFL45JDR1Z2bE3mZFlMgCT0Jv65qDrccoRUkaHSe107dWYRl9fe88Zljy0Uy/jLTvsS3p0EEhXqqCjZW1lGLvMZZUyBLTSQuqp2Zq9FnRjyog83FkNg==",
+          "session_string": "enc:v1:+UgSsV+cEe8iO23HqhKi0kaiSgSFOArn56i6YNdPgbzTCyL+UvZ15/pqMfF3GmYYWdu9AAL0Bhul2GUj88eGrpIZ4T6pF6GEVca0/svqW4LVyHkLzionSBL0e+6/yLE6r0Ia2tIqDYJPCYbBBcablWZGmU3mkgH2GL7JaC6ZPf3IXqiR0/SJc9nNvNxgGM4LvkNOfpWvZbMJDEnvSqckWHECdmLopKMQtQQDX1kKzCcXmatNA3PECQEOA8XQjVxp87eSzHO5z2vXuz5+AbpgKd+hcOzKZvpOo0IWEI/4Q32+YxE6LBZkwwYtx85+lQ9dqE3YRyHHnk0VzgmITMGQ/84w8e74D2ify6uAO/k70Imf4FDgmSuQKLOT01cMnkRxDDHMWCti/dyzymF7oTUmf8QWLGXHnnMG3V4uBGPS7z1xuCFs2oJUAMizPPdPcP6ihwzHU2YB1vSOIrbKPdOf8jmEXiW8LLJ5mWd68tIwGGJCx7GN3+gT882X9T77afWyomRKA7eGQQNK3JqDpg==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -1180,9 +1180,17 @@
         "user_id"
       ],
       "uniques": [],
-      "ridSeq": 1,
+      "ridSeq": 2,
       "pkSeq": 0,
-      "rows": []
+      "rows": [
+        {
+          "user_id": "8063567723",
+          "added_by": "9263536600",
+          "added_at": 1796912895,
+          "expired": null,
+          "$rid": 2
+        }
+      ]
     },
     "reseller_added": {
       "name": "reseller_added",
@@ -4651,12 +4659,12 @@
           "username": "brucenxy",
           "full_name": "𝐄𝐕𝐑 || 𝐑𝐲𝐮𝐮𝐮𝐓𝐳𝐲𝐲 [ 𝐒𝐈𝐁𝐔𝐊 𝐏𝐎𝐋𝐋 ]",
           "phone": "+6289519842006",
-          "status": "pending_approval",
-          "plan": null,
+          "status": "approved",
+          "plan": "reseller",
           "expired": null,
           "owner_msg_id": 910,
           "created_at": 1796912840,
-          "decided_at": null,
+          "decided_at": 1796912895,
           "$rid": 2
         }
       ]
