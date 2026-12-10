@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-10T15:15:35.913Z"
+    "updatedAt": "2026-12-10T15:16:09.415Z"
   },
   "tables": {
     "users": {
@@ -321,7 +321,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:wj1huC3RSCW7iKfHon27U1LaVPbVQvXN701JH7nNRwA1r/I6mIi/6Z+0qiAhSySJRx4JHdQ548BL06HZvoQWjh67plb01pJ4K7VNsP5fwBV50CcD43AfJIe7fdu4zC4hHKjZfqDoTwaxE4jlzOE3L6igWkVQVbmQ6KttHAys95J339Bj6U6MEbtsWWoO1f8VB1yq0Yh9+GjLx8n0pM5H+G+BnxuwkDFNE8dSBe1sgmr/gfd/nEyunVpnDfCFZ5mLwx3zynyZbX/MRwc55llOMaU60z9CCzLJMbFBKlg10ewiTPqzn7MKdmKTqt+bb3io7+0qc7bl7tqzmRfl305HAZya00f+lX+f8f+m4HzcJZVqnDEq7umTS3PCbxfRJ/lU7M88dZZtgZi+UMVtdLi/h8Bd1qoKhaxDs27ap4AxZstAxcBVDbTvrwroIUTOSsBVPlpM2e2EjyZeNv2w6W9EGSvLzbicoS9SpIyzDXuUQX+g8hH5UtbmWaAB8qT2hwEzxZ6g4AooHEyYB4u2IQ==",
+          "session_string": "enc:v1:ziWIxndV2pHNJzEtAOgQjfkKfHurITkmf01McH2YIL+JGuTvuT/CHkq9xx1hoVm0qijyrEEbU8YAC9OOgGQKWJwU1UleZwOz1ItkfIZZkPgLRlG7YV2gfpk8rQx6hoAuB0OEscV0y7SaoGc4rTb6Saz26KGK5OsmHzZxmacVR0YzMY4hD+bLv9l3gxMX/P97u+fX/RFM9tDj4aZnAxBn0e3hTjfsieQZcdMnjfv4LXwfSi70wmvppyFa078MuGTBvL6Wk9MgylWD6WKubmWTmRAn/6zca5SZU6ELL5FM2hi2SjPm8rX0Gj0J0Gu0lxJjqsVAxeruSYfPSafBggGrfa3ZeXRshnvaG36dMsImsQ8MqhoOM+1exMx5OSXSPwG+mhH/wNgUYYmMwoRewTkIfYONZvxNGU9BzRv1+XiF1mpBbHHQx/S6pwrhBZHcJ19n3purHp0AbxmorL7YnlwBa29NbQdf3Jg6TpBA+yOVALFuQQ4U5GRk638eWCZeNlM3LHYIKBvPGNw3wsX5AQ==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -334,7 +334,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:uQU3x8+WfyMGmYhNpkgH0a3ellT82nksfrtDXBShwkXdxQKcMhSWc+1SdniiV/py4RxrpaMAzQYWFFTTUZS+rZaBMPeyTL0QNuhaQKdMkpurKT/kdtg/DMXRO+klVSwp2SFlPuEd1Wd/CNRr2/FYwRz1foVJBDDl4vUKgdYZfYv7JMJY+wc1yOoHV8uY32hmWxWpPzrpbAIz8aB4QjBP74ZbANdUirctr8S9K4NLIU2B8x+j7sx5VZZg/C0vTRlAE0eW7NDOfaeORh+h9qN9Q2rvBo1hxlH5nY6MH1/1tufpIq38K4kih5LHX4R5RpjR8TNLb9SDaoQUvntE7Tc9mQW4QzPYvc01gLWhQVYUhARoDWoQ6ukBK8G4u6xPB610k3a8dlgl4PUWnoGzKmsTBE1EsTIGspeuqx2Ccc0iR6moWRyqhe/9EsPxjOE/5ZgDd4ydPhdlUvrimLX8XXIGZcvgLvFvOIN3E5l0gJqYKwL6WAXqnZbDXsFwP9hd6Z5QI9/0SDy0VZKDEN1i8w==",
+          "session_string": "enc:v1:BNINs8eXQPeVG4LotGfdUa7kt9WbyF32YX+rEBZ5Le1aMjCqfI3JYRkmdKSEN65AlvMwpQxYNDEEXGzue7izUbzdvPvA8KG5U98TMfwd2jCWWn/hsAws6fnkJU9LeeoKZxmMpV3yjqX/meVc3k8BHgdzbRk6ByRIvleojvaTC06Zv5ZThdF02+IiLd0Z0Is2wrEZx184sPHpfKixhgmQ3i4pSOXNrXZvvk2JY/GG+EKtpreEz8jecsJp7fK5eJTvppVomJkxu4cra9NHrha/pIp+TgaQBAjlEilcYoJZ6966gQctD8Y1EGyDYWg7WiHBYydZ7HQty7H6eA2lnWE4Edbt30gtxfSEFiHQnVpQvgpYUlxZ1u7AfxrFHtgASyrEU/ytJd703V1rwW7GpNwsb+0U7HVHuv9SO7sxYBbVdOiAamP+mKIGquFL3G4+8HDzwPzm2Q+I+4WzZT+kRQXcpMGw9xZhy2coUWP2JHjs1ofCgcORx+CaIXgde3ZXyk/o8o7i0TFPIW1f3I49oA==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -2770,7 +2770,7 @@
         "owner_id"
       ],
       "uniques": [],
-      "ridSeq": 6,
+      "ridSeq": 7,
       "pkSeq": 0,
       "rows": [
         {
@@ -2778,6 +2778,12 @@
           "reason": "sibuk derr",
           "since": 1796831604,
           "$rid": 6
+        },
+        {
+          "owner_id": "8063567723",
+          "reason": "off dlu, sibuk acara sama OSIS dan MPK untuk classmeet, aktif sore dan malam",
+          "since": 1796915769,
+          "$rid": 7
         }
       ]
     },
