@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-10T14:30:31.921Z"
+    "updatedAt": "2026-12-10T14:31:06.395Z"
   },
   "tables": {
     "users": {
@@ -321,7 +321,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:xVsgtSky9l3w/r8XX3bX1ePZVtDvTAxEEOPH5uE+eq+rK4MyGksQl5m+BVitHGvSU2DNlKzYroetznOnFTLB62m9rnCWcLsu77F+MBAYAuBz2oae2+vljX39/vKE1DQ3K9/nYe8irR5qAqFxgIouvqmz0g9V6muoaOLFG7Q6qzO3gO3BTvuGZXtG0sw9coKt0Kuc+uwNErWUKLt/QdjIH+s4epUwVCjVq2vKxjXUkc116M66MoNBkjo2m5xIaV3ZjTyPMI+JsU+EtrAkU7nc73/DGB+pW3tbRch/MTosXOUxXl1x05OzTCK3D2/x5qd8WzfFR8giSvDrPrS6eQET85qHTz4F4QrzXXm/1jS4aqo3zgiX5j9H6hVddTQYrwX8u3omlBsPe8Dqj6O4TKDQyDvbm1cw9GlqxagILaq+SPsRCrw0OJeYkG4LbJXVBPRB8TBve9fufL0QI8ZC3SyQc/jpvsvx7uQEigsZvuDY8mEbOH3aBHVO5C86yZdhhEdeR4XdBsucFUM9v/DvLw==",
+          "session_string": "enc:v1:K96v+9t+Tv03hBrecvizwjLNnxNRVGADPr5P8n1wpN5eiiQuUauopRGJvgd+p1O/42wIrxPzDOpF99YdC+j6YRq2oay17Cwrmzv8PNOvn5JtQBaFY6qXGe+w/1eU5iReV9QYoAN51NU4YoD9JEyeo25IfYA4HXyqzhc0tiI3E4nyTXV/2mCGUlkiFqxZX3xm2n8iTJH++FbUtjnOz7uV095v4aIAqUU/09QL4yyO95y48Ahni4+mzl11vtjJmUf0CdoVK/1Ihp4JCVkwd+dgtOmQNN/jef4vaalC5ALs88HJ3b36Z8Jrw7dk/KfWPjg6i5Z12BTnpb1rJWgORp/nEMS79MCSZx1SmPWQ4O0ql+d/DGkUj1r+xwak3ly5Nxj65tyKGMIptc5kSnhXmnWZ6BHmg84GWLgHEyqHiFJ8OhADXRb1NegBlDmyC60iU7e1zLuo0vEVlJpz1xwRtX4rsVqDroqt17fB+itKTT3u6GSyr7JEYd+jtbnIStvV8L0zpVd0UoRf+XV4Bm0CtA==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -334,7 +334,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:7sxMZBgRjkZ/RLQnJnONCRIlFO2Yd0r8iTQRSpTdWJ583zrZAGIYsqIefwYPzkT8F5iEsfGIbPhnCdR+lxGyGaN3DC4sOZAqzj2w+tFwm7AbEFIZld03Bh73nTp20BfpkJLgfYpV2tELLP4t30ftli9NNl9EpRJEV0lFd0fQHREbYPoUxhi6GVkVp8G4Eiiy04VwsBhcygk5o+Jf/qWcbd242bAXfV82gNWYdsYevnOo2H4pzwrYf2VnYG8FvAhVwHP3pMEdXqMBbI1R3bK1uASMy9l1xMDIdJn49k4ejxP34FdGm3768rhldqYN8XEGD7xpYqJPq7eXdsrd6uGcQl5qHRNJD8ZEIvI5pitHBiwAr4Og1+X7tP/PfxkmjuEhLxmOE0timoDbYkSh1X0gP+LuIOZdQkK0RCm8kVrRRVYvpUdJxsHaczkAZeas/jin2eS/b0AiKumON9K702SP1zuYjy9X8hIi+0ec+9RribEGOrwOBWKM8ZOWKGeMGTMSgCW5Gj2i0JWS3h36SQ==",
+          "session_string": "enc:v1:gO9Y3eKrMC1Lt5kZvGPuEV0FT37Ri8PQlQqwXbXpp7D8y9uchlswaH6pJ9E9yCzt2N8RXplHXw45LzJxsO8Zkik2J81gOcJHSY09bj+topLDmmodlIskBH0DINK0mu8H+XCA0PKlOOeJKy750L8YyjPxgzCJUN0GFlZtwnjy4aLi+iJ4/tI4HTA4upg2chyfZEYJS02lr1egKal/IhqoNl08dQ/Del3MbmmaEg2XCqaH0z5hW3KorAgtZO1NsV9O7peSWHLYTSEbsKIlyNPFIT5JrTP6LyKDwPoHsTJF2IEGJUXrGFXMcgHIlcCiupA73Ul7fhdUZzG8lIO5k5Xqz79DnP9d81Lo7wm9ecZFIxFWHQssXdr9vXS4Irqhsd31PaqFywG3rb1hSAtOcZJBDMfLZC3dzNCKmZp5cEuse1kYoD7sRe+KU/Qx9VeTYOnzQmIFIOAGj1eVBsefpEnwNVjvxsvqbw3kR6cwEDNoRCvYlqJs8rjL2d5GUFct8nprHd4GswAljGBaPBoOmw==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -1383,7 +1383,7 @@
         "token"
       ],
       "uniques": [],
-      "ridSeq": 5,
+      "ridSeq": 6,
       "pkSeq": 0,
       "rows": [
         {
@@ -1397,6 +1397,18 @@
           "used_by": null,
           "used_at": null,
           "$rid": 5
+        },
+        {
+          "token": "Kzx-50f0709ed1368680",
+          "owner_id": "8063567723",
+          "ubot_id": "8063567723",
+          "role": "PREMIUM_WM",
+          "created_at": 1796913063,
+          "expired_at": 1799505029,
+          "used": 0,
+          "used_by": null,
+          "used_at": null,
+          "$rid": 6
         }
       ]
     },
@@ -1877,8 +1889,8 @@
         "id"
       ],
       "uniques": [],
-      "ridSeq": 9,
-      "pkSeq": 9,
+      "ridSeq": 10,
+      "pkSeq": 10,
       "rows": [
         {
           "id": 1,
@@ -1951,6 +1963,14 @@
           "details": "Userbot: 9263536600",
           "timestamp": 1796767936,
           "$rid": 9
+        },
+        {
+          "id": 10,
+          "user_id": "8063567723",
+          "action": "USERBOT_ACTIVATED",
+          "details": "Userbot: 8063567723",
+          "timestamp": 1796913066,
+          "$rid": 10
         }
       ]
     },
