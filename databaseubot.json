@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-10T14:11:25.625Z"
+    "updatedAt": "2026-12-10T14:26:55.684Z"
   },
   "tables": {
     "users": {
@@ -113,7 +113,7 @@
         "user_id"
       ],
       "uniques": [],
-      "ridSeq": 6,
+      "ridSeq": 7,
       "pkSeq": 0,
       "rows": [
         {
@@ -199,6 +199,20 @@
           "trial_used": 0,
           "added_by": null,
           "$rid": 6
+        },
+        {
+          "user_id": "8063567723",
+          "username": "@brucenxy",
+          "full_name": "𝐄𝐕𝐑 || 𝐑𝐲𝐮𝐮𝐮𝐓𝐳𝐲𝐲 [ 𝐒𝐈𝐁𝐔𝐊 𝐏𝐎𝐋𝐋 ]",
+          "role": "FREE",
+          "expired": null,
+          "has_userbot": 0,
+          "phone": null,
+          "created_at": 1796912815,
+          "last_active": 1796912815,
+          "trial_used": 0,
+          "added_by": null,
+          "$rid": 7
         }
       ]
     },
@@ -307,7 +321,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:Q4T9wZyG7d5Lv/J9J8Mw2c2vap7ok6NK4oJxOrdDe8YQDXmI07FlATLsMMEMqCZi7asVonFAtdzawfwdhle2BEKN5Z1xpLL54aYpggsVzrQXx+6dbEEqtm/7DAL2cpxGrfqQXEcq7Tr7uXiQ7AHEersReHH9jAkPMYTeMH5FLy5MyS6wYN6rgp/7DWlyy42RJtY9CcydoZW4DzkcwV8fipAav8dyeSAcB3MO2yHqJ9oDdvQRXrfvvOmRmBGjE5EEs0gh5NDuCfZlr8I0fh6mVWzgRDSwUDDf+SL6kbXRY8EhWPcOey7CirLSGcLjKyIPYVoUOSpkjt+NoEWQzimPW0Y6Cfu024ctSdL7oX2SZtb5NJmq4HTd7CzYFWPQdl2+N5+cfs29O14HyoJuEdv31voKe8oni5XiimaC4dhosonY6i2rFYhE2EWYLy1J/rJ0uEOnR4qiziq8iqMHnCuXnnb42U+yosd45lqwlX3DjNBufZw9ptxWxoekn7Rw+OpOurFaY6wbBm+HkbTa+A==",
+          "session_string": "enc:v1:Jbhuk/We2dMRyB5O6aTEilklHqv2v+GYqsByIiGJiUQZmLxNKaRi7pophNj2XCHDgZl9DqC4tZMJKOpSKsBZc10VfUtQRdp7JVhJzA1z1lpX8cRSVY/kuQEcd+gGd9ZDjLE9N0JBIXk6zYOV3ldYLERiDn2Yj4ysnoC00EVImQYlYJ+wdST7UIORR3NKndPenKdU2Llavob3Bd9yFtju1INk2plAeWMCBSEkpMETNk66Sc+bH5oUYRjKc8e4/6XdxYtfSlFacjPGJoEHZUZZPkXIPwHLxI9pduLlEbU5upg52l83gLHYES+/4RgopXMGyEaFIuKy+hfdemFZgfY+iXS1iP4fOjvXTcmGwGnI+u6KTdSQJy76I2hqnEmgDho1fuU4F3iAct9betA4LfJLnXB0JY0jqWChDNT22uQ1GiouQJphd9ov5zS8FU5IxHh8mbd7duSp3JOPEmy2bT2RjwSExldCEb2EkeWo2e1TWIkmLFMT+YYJZ1xGiVF1gRBqNBqzNiTLzW3FNXxKoA==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
