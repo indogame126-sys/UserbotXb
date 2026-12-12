@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-12T09:25:13.212Z"
+    "updatedAt": "2026-12-12T09:39:57.143Z"
   },
   "tables": {
     "users": {
@@ -363,7 +363,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:DE4YkCGpaLLx3w1eUS5z6oQDxX3HqBjZkMah5vmBiy+yP63hP9eatwO9Ax4bSo83S+z939TQYwp7+oM+R7Chlm4n3Q89Y9Hnczf1N0+MJqZpPxmpfw0iY6VJe0PUClC8tfI1D/M7gQsa4z6HiqaZ3Lz91d7AxrL+bc+uttVsumAlmpOtqD+FlONFvdDPK/fnvc8zXfVX8wWy0JXzZxnKuGeBzLW+K6Qd7aPySoNRFYgHPKsc3aq2psnvRtYJ5JEiHmBsyqksM8B1uD4joCZ6a7OtWAgMrvxv01MNDpwZbL6OJPm9VBoHrGqiWX2CJYaURNi/vuEApf2i9kr6kHnn2C5mNyREdeixSkj04AMhM2hc5kzglaDc4j6fCcZQH0WjOsHAQm7HtoJv8PpfaLmc2MUIFaOs2LQHRiVbKahd2y+cdzHxanBzmIAfJezehoz/Sc2Ba83KvjxdIm0jrdKzTuf75TRXmo/gxqUSHQdXtBVrDn82KjmpxaKQdPtMCOpunr3jhqmui0NSlnUR/Q==",
+          "session_string": "enc:v1:pM6TTvVmUnTk6Ht0MQsCFU8FHlcX21/tnI0mSVZkmUDMS6UPrW86uAkrNMig+OnIWWkJ8/oZao9m0xNdUYZE9w79EZaIeZFSa2WmZIanmMKpGRoGpTR+mcq0YYBtRJFJsXEldrQvb+AxFDj4c+gPOtAxy/i2nZA8qreyLZLxntRr7OrWhyEUNzmB8yvfSuNwYGC5OuoNIHVxXlqsv6/FEqepDN0YWhUUJXxEXINqx24JXGdn5c9uohgG62TqUxGFfS2hoV9XtL4LrmeT+qjV/KYP0oKGEfPhGkGuhBguPwBu3wEQbitTT4dWoV5nmKhSO3zoDmilxvE9PNlyCPLihrQjJ98D6vCljuMRJp8pN0EXDMxWDOIPpkp5/TtqvdSWwQZiqeKc0lPwCeSSRC8iw9GYiDD4b5i5mW2aItF7ZK3jBLBypFMEXzxBf/je14U7Vj8IYpwvyw2WaUlmp9fUSTUQajUULvT3WAS/FIhGLyinFgTSl/m7/6Kcj6SqHSgGNd57Zv0rSiyesUMZVA==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -376,7 +376,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:sZnjZV15XoiavDLHwGDJfZj9mUQl59Oi+OsFQS1dGa8NWsqt+DWhE/XUkJpDkoAiCNq7RDGhiL4eIndQKuogPX5JGJSwFSBmOYLeMjF12VIJkXIrzfKzhxkHSRvKNggXCjfCH0UOAw46sCncw+SuLXnurpAepe1xbAOKWUViaW+22ZITPC9Y8xUl3e2BkqKZbjEOTVfl/6bc+tv7gOec5hz/VSX2pEIqk3NXLdFGAaBKJFkf1W5laxn7/ef7tvDqsrol2Doc4L0InCwvvV1MfBmfjZCoN/Jtkn0KqC5WeF7vTHbq0NNmxRT6qhwqdab7/j1P/zlm+zKTKjPZb6Dt+jPKmhZVmdeDcjLmciEfCymAPkoH4r4oZVVT5iTb/exzZWcVUFQByGKZF/VIqMErNj31/vBa6PRhNrAgH28GlXi1Rh/Me+4MpCwobhVbIdL5kwuENFv1TgNL5uTOyRB6KbLchrJnljrKtqtjh/TJzfKEiSS7kinL2hsS5SEAG00UqICmAe0rJXl9WOjeYA==",
+          "session_string": "enc:v1:BaZe6qUR+cKR+93967+kEeQGmMGpvkuNgmCBi/XmmXTgf2TRWM0NYXw8ctbwP82Up2Ee45LwXgopsfNYdYSxhBE9suDsZaMrBOZnsFfmn1zvZE671mZkDrUwAC8ASD2fcIX302rLGtjPRb4LjlRbR5q0Rta11PTrNIjBn15UYtIoh0huzijo98D4zWjnh10lWm+WV1bOmggg2uMJpmmnT4ZhZZLVXQKGalxp1ULMP4n9eSKtLCSIgoZs7h6m/gUWArZ+vQCo4m7vK9HaJ2K+ORezFIYXHd813YunoOYikXduYe5gozRmk9LMS9FZlOqKmg8Cy63ysYvo4g5LyDTlCvtiLZ2/FZPmBtfQNbXGD+P/UjEgHbQGXMw8WqhYh/hWXcwmMnQMP2DUhg3yPddpbb2fuqP16XRCyhi6K415jUI9rxykWkmNfcze57+guzYBQC7NjEBggETmoohvj1IdpQWbuLc2ZwbShddtOYf+sOl6DuQimbrpkyznuCTT2UhngircQ9/Hb6DtoHO47g==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -2196,9 +2196,17 @@
         "key"
       ],
       "uniques": [],
-      "ridSeq": 0,
+      "ridSeq": 1,
       "pkSeq": 0,
-      "rows": []
+      "rows": [
+        {
+          "key": "pay_methods:8063567723",
+          "value": "[{\"name\":\"Dana\",\"number\":\"088708021895\",\"holder\":\"Bariq Ramadhan\"},{\"name\":\"Gopay\",\"number\":\"088708021895\",\"holder\":\"Bariq Ramadhan\"}]",
+          "updated_at": 1797068396,
+          "updated_by": "8063567723",
+          "$rid": 1
+        }
+      ]
     },
     "referrals": {
       "name": "referrals",
