@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-12T06:12:07.749Z"
+    "updatedAt": "2026-12-12T06:12:33.741Z"
   },
   "tables": {
     "users": {
@@ -349,7 +349,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:GLV2rTuv3GeegAwxrMgMYb/GvobHy3tTRgdsIfMCftQZMrMywxHHt8Dk7VglaYqX0K73PqOvVzU6pV0bbDNaAIgkbHPgk2qr0Z0roIaSJhKU3zrZ51De6KDP2jQYIQvyLNqUVC/GFK6tPa/3QrNpILaILvKrp+tiRhQFnPh8gXJec+3HBn5tmb+xbTNq7hIorVU0a+a5Jh8Lt2d+GLppMgeNMkFJpNOvQH52Ejhc3Y8JDzadlWbNC/jMkUElkcaQ1gxFJJ5HYu1HHHmFnIeCC7PSf0Fl9/y/VXbyl9ZJlqV1KFBquM+f+i623iDLrwsJQyMmXE/0jnqXI7ENaSKwSTAmi6HsnNNl0mSS6Jf9PGSbNTBg9hBdsRqf8UUqRUYvvAJ3w1MfHznnpNsQs1WQCP/ffCGJMLZHRYBgiHtcaOh8QP6Naeg/A713NONOhTvETJPnFr3q0wRvKBfxf/RNbro34p3/hSeSWVokGZ4XZGCwFOj0PVdpDmpDWb8+9UxwL1BWmfe33gFlcG1mgQ==",
+          "session_string": "enc:v1:0+19V+GO/svBDRp2uh5NrfOV7ql2htfUDS7iGASLersbH6LdonVjlkLVR3hZkZN5VAQpQQZ0U1JPJ6k5pt5ekaeO6oIK7SGxjCGOxMyhE1jAxihjr3Gb388Dne8ODDtQqJZwz8jxFTj3USD8iPhYi9bvlf5EztpMuOGcrAmCymoMrRv9eVufESgUvgXWVjeDACZNGof4X3uBHFmi6j6HZqJmeP4kBQLVJFsRVSX+T2KmntrE+2pmfLti2PYOLNHVrskuVb3iwzcIcFtwSQfdd1LlmyuQHIEGfKidNztbsX4l1KDu1wz7QAoi8U7XJurj8TOYZFEre1kd0YSsqPEGSVLuaxuuicCUNeuhHbjnhnpP/PqGSNHiA0wh56gQSTe1wrRyFozFNAlbZ82NAw2fN2eOc/0F6FTqxYeyqMhOxJ9i+aCDmaHUWyZAt6StyVuM6BHDkztkkrdT8MX3fjSaJKHK6iDEMbc5qjc2hqBY9aQ3xX5DdyZT0YTj+hFhIOr8rinYI6UGymsskkGBaQ==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -362,7 +362,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:2IfEfztUuRbtS1WIKmDp3sHnHms7K0dDxYSXYw1yK0ZQ9skTOGZRFp2mrI3ErEG1kamna1T0V8h/BJnWk54yDuuuSarTBx+pxS+oqDh395XvCEI3IdFb+Lz/6dkNC78+7MNkGtU9KzfIkTVjV8odw3Hja88zUv+vjcv/r91ndW5jiR6JFzUelEmONpf4uX6/yW6qTClTwL/M3lh//ffILgqjjtQhmkbXarqoVUha5AK8xu1d49es/Nl5sAdOGsmRXqO6AgwX5B2/MCMD9hmJn0GggfcHRVaK0pXSJ/zIulxSXgag8JQhJJml7utSLC72nEeEUB/jXfcNjjzEtry/5VuCukEFYY8VIdab6VNh3oQ8njTgQRfSrqW+dqHL+KApPNOo5Fm9TxankS8diM/Br6Y1cRNi/wEejXDNuX8D/ERCjA5yVjZMfVOxXSl1mq1vpTgY3ZeWqysD+pIa68+thawwTodJToU+JSwm2wluAUiRbT9eBS2i/lcQN/J5U9NxcIT/Yz+hEOHOzDbeDw==",
+          "session_string": "enc:v1:JxjjWd1KEF7DfWlxpGniFSWCnc2nVpao/t0JzybHCIH0ZjP5W+KZhuon1lkKbqBX9zhVispbW0POh/K2h3NGpWJOtQSQNi7ui0GFxMYBj3Gg8Fo7ldRTjTU7nBelwcQBW+ghuJQUtifEn/6EyLn8vr3PxG6qa+YpXCHVYbRK7RI/07F6hgbYZ8gDU70zqLP+0ADgWRAEG/9vDR3QSB9YHj7yk7JZPG1YTRVFVPbZShqrkWsajRfGX7NqYwv2VymkEuqAvztUFyFp+MKEWuN++zXkqT8HnWi6UPTmQwYcKJtlJ/pDUwWpj79p3jxodaQ61/+vhv0FCIoCkQqGhHU8Rnm3npW2HFcT+QzFatcfhQ4hvP5sz2cCxnx5OtA12eakUCOhDY4u8i999Jjp3kRw8RQDVEu7+L59WIVPQ0CoIj0RVxYJLBzUYjuBsuBpdgLQBehqW6b2yznCNIkbuYHyA0nTW/Ji97O8cQBkyrn79wKDQy/7mCHSGIbBQpqmZupzKlzHfJIY07h/cRdoUA==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -627,8 +627,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 27,
-      "pkSeq": 27,
+      "ridSeq": 36,
+      "pkSeq": 36,
       "rows": [
         {
           "id": 27,
@@ -638,6 +638,87 @@
           "reason": "via .addbl",
           "added_at": 1797055927,
           "$rid": 27
+        },
+        {
+          "id": 28,
+          "owner_id": "9263536600",
+          "group_id": "-1003739791557",
+          "group_title": "AVOID X-TIME",
+          "reason": "via .addbl",
+          "added_at": 1797055948,
+          "$rid": 28
+        },
+        {
+          "id": 29,
+          "owner_id": "9263536600",
+          "group_id": "-1003975926016",
+          "group_title": "𝐄𝐕𝐄𝐑𝐋𝐄𝐈𝐆𝐇 [ 𝐔𝐓𝐀𝐌𝐀 ]",
+          "reason": "via .addbl",
+          "added_at": 1797055949,
+          "$rid": 29
+        },
+        {
+          "id": 30,
+          "owner_id": "9263536600",
+          "group_id": "-1003479688966",
+          "group_title": "αʅʅ ραɾƚɳҽɾʂ υɳɠƙҽ",
+          "reason": "via .addbl",
+          "added_at": 1797055950,
+          "$rid": 30
+        },
+        {
+          "id": 31,
+          "owner_id": "9263536600",
+          "group_id": "-1004465992854",
+          "group_title": "𝐀𝐋𝐋 𝐏𝐀𝐑𝐓𝐍𝐄𝐑 𝐗𝐀𝐓𝐀𝐍𝐈𝐂𝐀𝐋",
+          "reason": "via .addbl",
+          "added_at": 1797055950,
+          "$rid": 31
+        },
+        {
+          "id": 32,
+          "owner_id": "9263536600",
+          "group_id": "-1005861014019",
+          "group_title": "Userbot • Bawzh",
+          "reason": "via .addbl",
+          "added_at": 1797055951,
+          "$rid": 32
+        },
+        {
+          "id": 33,
+          "owner_id": "9263536600",
+          "group_id": "-1003982884889",
+          "group_title": "GB BASE FULL UP AND RESELLER BASE BY GWH",
+          "reason": "via .addbl",
+          "added_at": 1797055952,
+          "$rid": 33
+        },
+        {
+          "id": 34,
+          "owner_id": "9263536600",
+          "group_id": "-1004458461590",
+          "group_title": "Private Function Immune TSY",
+          "reason": "via .addbl",
+          "added_at": 1797055952,
+          "$rid": 34
+        },
+        {
+          "id": 35,
+          "owner_id": "9263536600",
+          "group_id": "-1003862720365",
+          "group_title": "χιℓℓєηт ¢αℓмηєѕ",
+          "reason": "via .addbl",
+          "added_at": 1797055953,
+          "$rid": 35
+        },
+        {
+          "id": 36,
+          "owner_id": "9263536600",
+          "group_id": "-1005650532939",
+          "group_title": "FULL UPDATE SCRIPT USERBOT PREM",
+          "reason": "via .addbl",
+          "added_at": 1797055953,
+          "$rid": 36
         }
       ]
     },
