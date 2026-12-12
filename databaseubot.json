@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-12T06:12:33.741Z"
+    "updatedAt": "2026-12-12T06:13:08.144Z"
   },
   "tables": {
     "users": {
@@ -349,7 +349,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:0+19V+GO/svBDRp2uh5NrfOV7ql2htfUDS7iGASLersbH6LdonVjlkLVR3hZkZN5VAQpQQZ0U1JPJ6k5pt5ekaeO6oIK7SGxjCGOxMyhE1jAxihjr3Gb388Dne8ODDtQqJZwz8jxFTj3USD8iPhYi9bvlf5EztpMuOGcrAmCymoMrRv9eVufESgUvgXWVjeDACZNGof4X3uBHFmi6j6HZqJmeP4kBQLVJFsRVSX+T2KmntrE+2pmfLti2PYOLNHVrskuVb3iwzcIcFtwSQfdd1LlmyuQHIEGfKidNztbsX4l1KDu1wz7QAoi8U7XJurj8TOYZFEre1kd0YSsqPEGSVLuaxuuicCUNeuhHbjnhnpP/PqGSNHiA0wh56gQSTe1wrRyFozFNAlbZ82NAw2fN2eOc/0F6FTqxYeyqMhOxJ9i+aCDmaHUWyZAt6StyVuM6BHDkztkkrdT8MX3fjSaJKHK6iDEMbc5qjc2hqBY9aQ3xX5DdyZT0YTj+hFhIOr8rinYI6UGymsskkGBaQ==",
+          "session_string": "enc:v1:DhdcfgEj+bTqrB4qSVQLKuslUoIwHi0yGOc9yuYAmvbPxq4t97GvI6oCKFLsrUihz4iLzgWRptQkpiSrBAQD+GAW7lHgk55x3g9GFuew7CKMrHFgkd0F3iMX9mHYt7VKLgnEI3zEsQopHJJ/EmAwrXVaUiyotymi5B6zCEqR5hzemWbn4mkg4JlByw2GUkY9hMQvlk0jrUHRJTe9BycKtfJQUbdFfPye3WYbaoJnstxHwdQHYwdhDPbdnj1o1NSgfs3f6qXz/YHllACfEK9NQA5LBR7Hz/Jh/5IACpCLEIToxPyraIpPjEjsudGp9OoMPFQ5U5mP625qIOccpCMaYsgOom1aipoxs9DLn9yRUoMqkh+21znlTWSJl4lcNugZEuYKts//vxHJs9ZDc31rFmAWX5AEFrAWgrk3ctLyamuY3kWyW79MFNx+m3WUeT5UxxAty2hlIImIRgLId8sdYEAkpd+uSdL2EpoLgu5jjXK9WxOR6auV0/iKdxQzurat8y2yZXZf5BK3zVYrHg==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -362,7 +362,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:JxjjWd1KEF7DfWlxpGniFSWCnc2nVpao/t0JzybHCIH0ZjP5W+KZhuon1lkKbqBX9zhVispbW0POh/K2h3NGpWJOtQSQNi7ui0GFxMYBj3Gg8Fo7ldRTjTU7nBelwcQBW+ghuJQUtifEn/6EyLn8vr3PxG6qa+YpXCHVYbRK7RI/07F6hgbYZ8gDU70zqLP+0ADgWRAEG/9vDR3QSB9YHj7yk7JZPG1YTRVFVPbZShqrkWsajRfGX7NqYwv2VymkEuqAvztUFyFp+MKEWuN++zXkqT8HnWi6UPTmQwYcKJtlJ/pDUwWpj79p3jxodaQ61/+vhv0FCIoCkQqGhHU8Rnm3npW2HFcT+QzFatcfhQ4hvP5sz2cCxnx5OtA12eakUCOhDY4u8i999Jjp3kRw8RQDVEu7+L59WIVPQ0CoIj0RVxYJLBzUYjuBsuBpdgLQBehqW6b2yznCNIkbuYHyA0nTW/Ji97O8cQBkyrn79wKDQy/7mCHSGIbBQpqmZupzKlzHfJIY07h/cRdoUA==",
+          "session_string": "enc:v1:rKLDtJPp8flpJNfCrFLtFDrYNiOk6rVPm904sybZqzXbGPO+Ygph1rIDnYg8PnW7M2fGQz8tH/3s7FKt1t4BnzQt2FYQAwBlLf9e+VRaVFvoDipNxuvBgqxHCYcAP4BPCTMheB/icQOv/71gP/Jmi1t3ynAIGYTgG4AtEkmT7N9SBez6TcfcqHQi6E6AJ7ZhcGzC1Er/x2Rj0cbSPehxkxO7eA31mQlCtagdsdh8L6ut32ypKzc3Zvn/YUAavoRayDjsqsayQ+jvsGkTZLBxX3JFqbYzOUj1zacuOOM1eq2t2IPBcMro/iIHkEgKinYoYN4uGxU1VKoVZAMeXhMURzgL/8+NmM1mXV6nstlIhbSjLTRzroMMWMGLEcd/CNeHj2w5kzIqu1adEXAh3J01jPsP1lmxIRgaqExXIMO1r0ILD33XbUgLMTqVEZel/ZqxthH4B/V1GUZLvowmnRV5idTBcrXrOKrsW3pwSh0EtdGW1M9YFmlrVvJHUYzWbgfYx4MkC2mRkOMJ7pgMoQ==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -627,8 +627,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 36,
-      "pkSeq": 36,
+      "ridSeq": 39,
+      "pkSeq": 39,
       "rows": [
         {
           "id": 27,
@@ -719,6 +719,33 @@
           "reason": "via .addbl",
           "added_at": 1797055953,
           "$rid": 36
+        },
+        {
+          "id": 37,
+          "owner_id": "9263536600",
+          "group_id": "-1003560945822",
+          "group_title": "PARTNER - ZRILL OFFICIAL",
+          "reason": "via .addbl",
+          "added_at": 1797055987,
+          "$rid": 37
+        },
+        {
+          "id": 38,
+          "owner_id": "9263536600",
+          "group_id": "-1003896754185",
+          "group_title": "𝗤𝘅𝗭 – 𝗙𝗮𝗺𝗶𝗹𝘆",
+          "reason": "via .addbl",
+          "added_at": 1797055987,
+          "$rid": 38
+        },
+        {
+          "id": 39,
+          "owner_id": "9263536600",
+          "group_id": "-1004461728803",
+          "group_title": "Partner Function XB-FAMILY",
+          "reason": "via .addbl",
+          "added_at": 1797055988,
+          "$rid": 39
         }
       ]
     },
