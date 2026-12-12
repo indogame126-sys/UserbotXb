@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-12T09:42:19.253Z"
+    "updatedAt": "2026-12-12T09:42:25.485Z"
   },
   "tables": {
     "users": {
@@ -363,7 +363,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:lmwVOIvvwhfwKD8fgbiUZ3Q6bKbs4/1g5lMmHtRWlN14VdAIIIVc9m3agbIYyQ8zbLBSztYODuwogcWUVaJ500UEt0H7S8ySitvRXYJQPACnYawtp0GMswCcY9EbRM0qXDbSAuPdgKdv9fGJy5igcpZUTl3cJfOMTqwhG4RmuUe3omkJ3ugcpoWfTYv6qgcpGoAHI5aXk7g9REOZwrY1TDqoeWkkKrYJUs1IR3htNm2dVdO9Y/o8z4Yujk298KLkHvvXgJBdqyvocDSGZaUPC3k5u5tjwlg5kH7UZILCKZdCnZRSwwpnODg7ZLH9Sd43PvK3+QNqtOCY829uJIFY21WTlp4zV27dCFYvsQVXRhEmA60QM89f8qwEQszNDeyazS9mnCshb2iunVBUfuJgRazsg+kuN15uTjIdjp8jApVhUTFGokvrRv98S5e//9yuD4HRpb/qURfcJW9dbmxHgxPSaab/tt0hc67O9PynECsL5mqSDgL/tvdXJ7SpTFFxBuGoRvXkaXOKW1n2SQ==",
+          "session_string": "enc:v1:BFjyqwh3s5LBzLpldWN3Xq+aOIXnTpwdJxT2A/eZwF0zrwNoh/4k6UpcNoXgn++WsQ81bG7gWmk57UtFERUJoc+A/jrB6rOCe1BW+wCnPSottzJF81fqlLN0CVLLKWOzj23FqVCQuDRoiMY49gVeuTMQSK57IbRbPIDclLZQq6EvJeK2vNqWjMXri3OAwKI3dQx0Moe0fe81+MOdVflManeEdQGeF72q4MEvhOQXuqIl0A/8rVCEVb3aAP6gy5JXM3ohFtKbkzN3Zvxu3eZnJEvVYRlov91vXOhq28yqGyEnelxObgvS/CUkZ3L6QqrZjwFl+snQ3QhlCqtbIluvto1kUxMcSfH3bopn8xFuCMpdanpFOH0GmYkZcdaIylObh8LaIzaSXH/ZhzaxmThy+9RwKWy521Y7tHpPQy9iM4NC/0302SnLQgci16mvVaOU1npH6Xj6NOPZ8FBcAJqPivnzxJ/dEkgRQOieHeP4VI7oxNXswSN8TdITaqbakEqnixrU7i20WEpm4yA59Q==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -376,7 +376,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:/KgWLYJj/eisBkiZoe3TAWKghC12KRAQWeN3St5U4+QHBJ3GkuPU808PuKC1gKoWnBPdNfzkmf7Mi56Dw2QZRhwuFEhR8nGTGymk7njziY7itBV2Bsiqefh3EYJ8lXzHLfhYMYkAjh5CiYupldp6cg77NF1IzoHIS1tC9uMLsc0vRM4RHjv+bAGAsWB0zuayU3XwsK2HQEMOS4AK5OW2m6ucvbrPKsdrKPRTdllnB6CtgUxn+spk7Bqx/uZGaTUkPiHOQ17onPvc3Ls/P1t6s0z+pWuvw/v8QmrngO7SMH7IZCFz4bbhx0vNxm3J4VDiX6l5+EbMOxRXgoMOYVOg9XLDT05kjfwAn0782LSfmkq+kgShDCzH106sL7tQ9DiISA4AOctadMqikiufn11BLHg/ZrjV4/XgV+leABlyDKrhS0bMB4ExXv68LKzqRP0bmy2ylocqVn27Wf3Kc+pfS/MiDcQrQM+Kk4oCiiGOxnjPx/z6A3/Za0/wuyPp1wYNRayRqawykBTyJp78TA==",
+          "session_string": "enc:v1:e+YkWYxQwjszg4L8VjaLdg7yroiIfFKqN/p1eydWadU55XVEm+vhrj8vlAVNmewI7Lh2PF+AiUFaM20bFOdZISSodTf2pWKN7TbMYKtCdciewnl1zTtPhYiRb//luhveQF0AzoKwWEEP1BfIkws7OYNYWWnT5Qy0xsn6RUEM4PiIEwnah8wCrr7PXAO6Sw5rryxXxELYD6DUyDWkrDxcWsASHx0tgSsR21glKJWEHQz4BqrJEnPKFaDjBQyNwjPJCu9z+hSg9Bi19LgpI9zOsz3TeJNgw2QKjnpYlAH0zgPZ1CMhWSafOvc8xVEzcnDCbvylgklngRDz9WoNDHkbSgqY9/5Xw6arlXqLjvli35371+IPSTYayT/txT2fD3QNc7mw1FIlLnqgU7fsWX8lJLIDlYIJ/ed852RsBEV0kh4S6RG8zKO8BX2Aj0mpHDJC9qAfNIsQb4CGpWqvAeHez5eMz6iiS3PQL1E3f1OxTUb4D3VXj+uYcIJ+pFFZmXh60zdPSP/9oK8qz8jyhQ==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -2196,22 +2196,22 @@
         "key"
       ],
       "uniques": [],
-      "ridSeq": 2,
+      "ridSeq": 3,
       "pkSeq": 0,
       "rows": [
-        {
-          "key": "pay_methods:8063567723",
-          "value": "[{\"name\":\"Dana\",\"number\":\"088708021895\",\"holder\":\"Bariq Ramadhan\"},{\"name\":\"Gopay\",\"number\":\"088708021895\",\"holder\":\"Bariq Ramadhan\"}]",
-          "updated_at": 1797068396,
-          "updated_by": "8063567723",
-          "$rid": 1
-        },
         {
           "key": "pay_qris:8063567723",
           "value": "https://ganga--link--ghhzdp9sv8hk.code.run/i/h1n5kq21a4.jpg",
           "updated_at": 1797068475,
           "updated_by": "8063567723",
           "$rid": 2
+        },
+        {
+          "key": "pay_methods:8063567723",
+          "value": "[{\"name\":\"Dana\",\"number\":\"088708021895\",\"holder\":\"Bariq Ramadhan\"},{\"name\":\"Gopay\",\"number\":\"088708021895\",\"holder\":\"Bariq Ramadhan\"},{\"name\":\"All Payment\",\"number\":\"@PaymentRyuuuTzyy\",\"holder\":\"Click Link\"}]",
+          "updated_at": 1797068545,
+          "updated_by": "8063567723",
+          "$rid": 3
         }
       ]
     },
