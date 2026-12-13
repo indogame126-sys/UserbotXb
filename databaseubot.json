@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-13T11:46:42.357Z"
+    "updatedAt": "2026-12-13T12:05:57.099Z"
   },
   "tables": {
     "users": {
@@ -377,7 +377,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:GBwe0tqjywdTX0RYT37ev8WfJKc9eeyrFuiyWnc80kqMYs1fSrAbM0eEFva+JgyHebyOwKBLD4PAd6SHkLuDZSBNLM8O/KYtIfd9d5dguq0uQUEr7TwF4cw7hAfh7zx47R0UFb7njrdkc4yRCjBDLD6NJ/3R2Oe1ItBLeVq7O//vv8lh+N9utd9nujiSQaRUbD66zua2cxvc46T7bCMIQdfAhyLGUqtItDT7iYJVsPEjHjFHKe2ouHuvX0QjmbkeK5FQaKuMMYlXguhd8YE+SHmVfT+xLi7n1KG0StpUoI/RI4Xk8Wr/Vi+5tL7lJV9+J9yyD3lhmI+WXDEwWX3SxP7G4fZFWx1n/+KDI4PZWm+ULYVw9OoSPd807c9ILB/jxaJRAx74zMGcctCnZoV5PQc1p/lPl49FH2z0dDPHHLRsn59yVL4lRq0ERGYpfAQPLut70Egfr9r+CABEw4to2KTvrBpqFzDuzG1Wg9gp1M8LMqBsBzJsnL4QqlJfqdpPz+bnhe2mlNKK2E2qcA==",
+          "session_string": "enc:v1:Etm7ECzmd+/idcDoepPSnzCyx3onIFsDPcqNXutLfXCeu70aZS4e7GPuNGf2+DQkcLCTjGWSAJY9m4vqg8oQhu4ErvUBpswe3ns8SPJegPTYu+/udHFs2/p51gnydmDP3LV35HRyB7MbkkeqFLIZFrki2ACNoV2PS5OzLkwU+zY1sKVIJCStT8WU5ex/t9w2ZORiykX6qqEA64smbhy8ynS23RE9U+4veFd4S7kbi4cL2YOxXQ4inQx2iWWT2GsEr55oDFQJbE/qftYhLp9cmm8aCWsuy/8Cn3slRMHPUJj+IuEafKaPGvpFUj93Z6AIrq/RhnuTMQ+RrutR7WNxmdHg2UyFru09Z/CBYJP9zDZpbKOBx1MLsT8EUAQHuhaBvtTAjkAA1S3ScNfNfHm3i8zqmzSb6KK9BZor7XlURjnoSnnsndkVZ1cPzyWkTgqp2H7RQvWC7Q8n4078Hqvzq8FYbywCWldwRFFCeLmfRp99j64/mQmzgSilZvueIPs7CrNCXBX5chexdV6k5Q==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -390,7 +390,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:tDthyRrUcoTdAKp+ZRRBoMm7JNkXcvNX07OfIks3TB6GtimvGcoRc9Ao2S8J/Z8Bh2W6ZfpjdQpBM/kvuCxT43x8PzmdOrlOnSiRmux4EDkbeVkCi3/v26X7qtqyIeGoMsdl6B99rkxmWSPWlj+RsLgs8JGRF0Pu8ezIZgGmE+8pS/ue4Iy1nBRMwLeH1SJofFy2C6X3HKQdgqlTuPtfQBiTUpExwuphZaw86E7qCERZIvAf0kHqLhstMUeYRqf+Umm5QRIqZN5d/AdmSaP4091gPCIP3GL2gRBC+HfZMvGU9c/LalNZqBJ8kLcLH6Rd9I92dB/Y0A2OwGtapvxkaAsCCANqJ4C+5BxbDDCT8cjnu3htrNfbvKIqc9nq3/3kO1/LAiQLqeV8MEx8hBhEWiT+L6rvs2hUtYZmY9zef7hPBpMihENNfvEwY3I9hU5xWPNyJxGNfRLP87vl8gGtYT2dYiUcs9GXQ7/K+7ONvrodYlvLTP5FVJ8ektVpg+PJb/D/PBMKscjRMJb1lw==",
+          "session_string": "enc:v1:Jb8ZI+KQyq9r3gSB7//2rgfBMw7MBsQJ2Ef9/Ex/ZoibAb1WYjciFUyUlxkcsXBzB3x/Zn/PDpo6OIfh3f5xiT/psevyhPNvwWkQFpSwDaAV4MPAIec6pKXUn9iz22m+7GWaDmje17GB+cUtxWY+pfXDiGqPZzFAXsQ36sgvrIO8hBb4kBXWa/f1J/Y0CEBDbRnDDo/NAGMY0KOseMtDRzcz57oDXnlwSb2f09xyVvygchltK1Ykh8pUfvcacPCb8TH8ALhe40KbVri1+q1kk8xUyayrbPTtX2jz9bMFpNYG9He3tQ9D8GVyodeYPzp/ZzV87CrjJC+ZF8WJOuq6WSsxwBEmZLcdpYeG0PrTpukmz0jO79m7avqt5q98HQ/EBudVsOHjiMeMV/rbRBL3Bl9vKUHXHH95Ll05VxWmgZjwvbasQZOXxQFzcJxoZR3L5wvyU5SsyTI7ZYY9l25qlywmjb9fOjTa4pS/G19rdhy41uA9WJQ+KQNcHV5veS034kmRqFeYjzcMpDqPzQ==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -403,7 +403,7 @@
           "ubot_id": "1750158960",
           "owner_id": "1750158960",
           "phone": "+6285871295494",
-          "session_string": "enc:v1:GRmAR7BrltPqs8R6Nan+tO1TMKXKW6H4UgVMEw5M0bKze5x8FrHevr60z/dLhcw0YvS7dIygshuF+BAxU+UMisC0E0HhqQLS7e1F/28zFDtQT5O9LIMV0kHpk+ld7zuCWURJDYN4Dc1nCnqz9E3AFBo9u3QUDkVrosobTXhBvbaK4ZpMnUrtLv/jFk7kC1HzXxP0JYOK8+QNi+6bz0wrdnnHiPJirLl9P025hwvDNrrz8J7MvAJUUXWcq7MXYfByYoh5JmyJcLzrmJ+nxX85PBYGB19qn/wIKOcRp7rG4tfHHscgcHYjpx2PuWynpst4u0v6MaHJRHrEOH5Nr+idhZJjMlJdC1Tjh0ODy9dNDlLrU4ijnjb5EzWfqkhc66q5QhHCPz0wCWAn1gx7U0Jayti4mVHNL7bzE0aUgBwXAqmBAOGv3O3rEnyBuU7RcqpujSG7sWr/iXkT2NmK47Fv0GMZqKLhHihMaVbyVODf+r0asmAdAeB77vBRBSgaYfwtWPdPiyeIVCrBcWbEWg==",
+          "session_string": "enc:v1:oADSN4YLRW+uOa8QGdDYxojHfVyaQOu3zhqa+QEV0pKHOI1E0bCK0TPScSivwIBe7HiCI/DnAGosWUJi0Jlo4TL0RqFU54zWZNvPu6XCW51UHB/zPBBWXItRiEsTDQCqAEQ9H4hT1ii+7ui5jQayEQjY5z3HO6poPkjqSNs1vRfyZvgQGRZJzCxMMCd2aa5Qn3WWgkHQ5cGTTPWGe1jJRQzlVy4wZ4GSoa2Blq5uF6S4LgDyzRUN4d9phnP/Oy9FwK2OcP3ACG4OMG/D4wkfs/fencn2VgnpOeNuMXV9OuYyUlYzbr29KvWRkBnTrZY8kqmiNWgPmMgEtpKH560Z8VfGliMYt73zk1VRgt6J4Clnhlu9h25vsq9a3wvvrQ+xjpRqd1DNLeHJnYiBBbkHavOJ7VzvRNurMJDS2m/EnbSEzHCRMY1NAaovu10cluE/xDdSmq7HfVu8qGECUMu9nMWN5plk8Iu4LQCn95Dfvazqt2o6Z8pbNeOWdoqnDILPyf2n5MTbTTpPLIAVqA==",
           "status": "AKTIF",
           "created_at": 1797158813,
           "expired": 1797180413,
@@ -668,8 +668,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 45,
-      "pkSeq": 45,
+      "ridSeq": 46,
+      "pkSeq": 46,
       "rows": [
         {
           "id": 27,
@@ -841,6 +841,15 @@
           "reason": "via .addbl",
           "added_at": 1797151310,
           "$rid": 45
+        },
+        {
+          "id": 46,
+          "owner_id": "9263536600",
+          "group_id": "-1004233674006",
+          "group_title": "𝗣𝗧 𝗙𝗨𝗡𝗖 𝗥𝗔𝗝𝗔 𝗠𝗘𝗦𝗜𝗥 𝗞𝗨𝗡𝗢",
+          "reason": "via .addbl",
+          "added_at": 1797163556,
+          "$rid": 46
         }
       ]
     },
