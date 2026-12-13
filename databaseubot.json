@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-13T10:48:33.328Z"
+    "updatedAt": "2026-12-13T11:03:08.843Z"
   },
   "tables": {
     "users": {
@@ -377,7 +377,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:79yL9E56O1OUZ+i0Tz9jrVFXZ5Z56zhWYk7pqYXIbYwR0ANIe9PE8jQsUKZaH3DMmUvb8x0CRgtqkeknpd4mvMJUhM2HkY6bqCyf9C9dENP+1F0P5KhB8i/v6gUEXoSF67zojRxvJ3OghjPXLZV64y+eIJpkaMICA9kl1V0mNZL42CLEl6JquKhbd6GNbTbJsMDcOxHMhBytXPURYrII3lZyV6rnuOtNdKwrBHXj1z6Rd1q63gRkmE0lfkhFoGa/NG6KhPq9zaHUIPzsGBHamx/Y1+FXShdWaKe0Ad3gVFhYhIW2nPKFCXzP1tu4X/ZouklLhntzGiVw+zcT9K0mGI8ZCJ5Ou7eEaegfRoPtR5/qPLme30FbuF0jFKEq2V91JDFJEWJ4E1f/m+RcrKfsyGtpTuBDYYOXTUEjx5aBqG3Zyz2ILj1ksudGPXnDge0iGyJPz/tFMde175fp/rxPYc6uySSC1T1h6YXw186iyzIyO50JlhQm9rx4BZOVbsk4UFA00FfTvoaQlwCn/Q==",
+          "session_string": "enc:v1:Gjvq0U3jJ5KOSTfVLoH7Ct3A4MW9kNQHilLTiKix9DBh/Eunwfk0ITD3J2RIluaxxfw14DYO+I/RmWwUcb44wsYobBkWDzDj/I8JCsqZJu1JDRXRoolVfpsrZSTLaDCJqvdg+1Lat52hIgyRuw4jcr38l+eFNFN35dT9FTBSJIRe9qeMqf8NyzoXWfBl9XQ61h+cnwtrKy3fcgiiu1cPzkjXLg08qwcM+UUI+AlV5Z6J7gdAnwbuhKw4EoS8BrPBmib2bqthrR+XosHYrp9wn0cYlddMPVdLy02Pe2CILGN1u+tc7wIuVPgG6XEhjLjMLhS/Pkzzqo5FdHa6BKOoOW2R08m9QN7Ekk9o3RN5zzWaQtsbvd+D/I6HFAz3nH9/h/ADWAmQ04LtcChNTdG5J86FlQQwb14lBA/B1jMZkPS5FANTqn1JuXqnVrIReRGPDpf3x9CA6UYqO+VaRUtYh4OhbarSIOCKcb3lh2v5D3JjJA1xX9jJEe8S6KfBG1jdYS227dnJEA8XbtGaIw==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -390,7 +390,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:VoBABnwRRmemyzN6xIWab9foedS4qVwhO2z0YmnYRl/BAJ1GF42yzJXu9xMG7y2ctjEzqh5uEifAmw8sxCXbTQ0g3dwvalg/b3PS9V1eW5Rtk5UrooPoAO5+1+1Cqo52Kn/Z80zcoEduikrKLfW4Emoj9gmD3jzD8zIJeLT0LFxjp90e75b++GG5w1wGvlGd7uS9I8nznrmGY9bESECL9ASlwZoK7IjjFvajzmPiHi88DNlp81h+xDEzUlF9hom4H0WyAyxD/HdQe0VAEWWo9t+c+CDbKr1iGcK8AZQot/m3D8INqA2G+s2EVCMsMlFlNEfStFc+baJrfF0k4U5b0+Hm37Xr+VG4Lw0obhwGsBacvJeJlK/xnyHDtMxsVKdRVLPm29otE/t9o72x+nqfwC/ZxX1XY8iOS+EBRwUqQ5jnQoa1qcBJXhUEmXOSZvbwDP/yCxxZkSicP7uYjWYXofFVIRxWykjQ4d+ciMmP0t1yziPA9XpTD8PnU2o1GJaVHjn1xUJBH26gQeqgUw==",
+          "session_string": "enc:v1:5q93FeScNG8D4s9XsrqsHEDlIYTUKihd6y+UMemmqDuXnKFoGwbpCXHjVnXE2+bcdnEwvMgr7hT4K1aN+BMyNDXs5ADsEiHSwWxj9JIRSCYr+fAd6FLaU3GuY1YyFPIt1FELiVRYOpHR40FPPAKYC8s1G1JOYAX3KMb9cH1trToiiLzc/pfEJv8tIEKTkyH8qhzcJJz3l4QiK/XdyUGydvMqdxyc7xKLGbZe+l+RkO7wVhdHuoGQA3LifQftKMKTtANPu3wTBQ9qxqRYFghn2HWbmtWZm6z3v7Wb+6Kj/KPFKAcfTOVr4u0dIApYoiFMxpzQsnDgsfKeEI83KV1v2nworUEyCUqcpIyxTvJAT/avG0pRCNLRx1KkTB/h/ma8/gWOVIK5MjloaW549jB15elVqClARYQMbVUNVhO9ye1HnJMbc1+km4qJ2oQUdbI3T9+SOTBIMjJv/kpQ/jQt33M5kmbfhkzEv9DN4bAc5znMP0jMyZt+ikHiyohasUW/tQaxtETAfpJn9JJPEQ==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -403,7 +403,7 @@
           "ubot_id": "1750158960",
           "owner_id": "1750158960",
           "phone": "+6285871295494",
-          "session_string": "enc:v1:s+FiFjv8TFOeEnpqjEAuWPByUoLb6V1Pu0zwCpdXNBZA2YzWHRUOREkmcR0YogT+zROsI0BVeA1i6gSpSuUXD/zi4pM53NkRX71Av53DgNKElXTbdNrUD76YJj8dM5Nf66tKcnumje0tXkENjhz1RLFknAXOVZ6AqaoOiqamBclDS4TFIOJyXZH/IWUQV6VQcUn/BU0gWIddZi1bsLZacULg/GrYjvq7nwxzRkj7GWz/5zEJTu7jJFYdRm38yaqTpMqLM/8TOIJPxWkzVGFKS90CPEfZH+I/uZqWSIMtGk8qCCV+DtyvnmNzNZ3vnkuM/ODGH2bcSuZ2msbaceh5ZX4dnApH6nwoZ83HO6liRi5MbEBgkE3qKXLdL4y3KQ2syYraaUqzU1t8NcS9dl8kQwh0DcP3j8yOFfCiZtPJiWPqdzFljCZ42vqWDAOeurDUDYDGfJFOFTyNKYXoLP3qnFomEzLlRdkBLgXLFiiOdmFvsMkHg9ECitpET8FYJowpHHFx7LvkllqSFj5xjQ==",
+          "session_string": "enc:v1:aGjR/t6+sJgXX/TFKT3Vb2iP2Mt2LosjEyXrNtGAFE0xovV4a96mDcOM8rM8+YA6fVD4/NUW8n0uyQdzQ8F9VEtJ4fizpMyhzrIpL1opMz6fq37oJXjCtpjst4JrzJ0NKLh6HG18SBZi1d8CZVaXPUUfToqnenu1hKO8bLdDdwY3fgmZHdHL8h18h6wMNs/suwj99XM2He7gxl0SxxXpOR3YS9latZANv3+1l8oIeZr4cJyeQ3KHAinexu+YPLSrfiURFrcXqEaQYIL9ENmimk1+FjBYXWqRpqxxABceCObq9Dn/sywMWTxlVnLjxQwa37b0QXx9iKl9W3Ciiwl2g1csuZs/ezdrDrfYVIFTQPLJhW7GVLUGTbnzWMR6ndjZMM9ZJsVG3LKS1X5aVwrEzXjeN7K/KPA+KeWDRwxSRKzGvVxcrZrhtJps3iWC5dwlmiRNV9uNI1Ea/3PjQAFADBwY/s8MNT/jH2lveW5hj7BkPdcg/zS42JDbfgSIlp6xR7aSQfP9j7HvU0AmEQ==",
           "status": "AKTIF",
           "created_at": 1797158813,
           "expired": 1797180413,
@@ -4147,9 +4147,31 @@
         "owner_id"
       ],
       "uniques": [],
-      "ridSeq": 1,
+      "ridSeq": 2,
       "pkSeq": 0,
-      "rows": []
+      "rows": [
+        {
+          "owner_id": "9263536600",
+          "src_chat": "9263536600",
+          "src_ids": "[7219]",
+          "src_kind": "teks",
+          "src_preview": "Tes cfd",
+          "quote_ref": null,
+          "quote_msg": null,
+          "quote_title": null,
+          "quote_link": null,
+          "quote_text": null,
+          "delay_sec": 3,
+          "interval_min": 5,
+          "auto": 0,
+          "status_chat": null,
+          "last_run": null,
+          "rounds": 0,
+          "auto_mode": null,
+          "fail_list": null,
+          "$rid": 2
+        }
+      ]
     },
     "clone_backup": {
       "name": "clone_backup",
