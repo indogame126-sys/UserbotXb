@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-13T12:05:57.099Z"
+    "updatedAt": "2026-12-13T12:07:11.297Z"
   },
   "tables": {
     "users": {
@@ -377,7 +377,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:Etm7ECzmd+/idcDoepPSnzCyx3onIFsDPcqNXutLfXCeu70aZS4e7GPuNGf2+DQkcLCTjGWSAJY9m4vqg8oQhu4ErvUBpswe3ns8SPJegPTYu+/udHFs2/p51gnydmDP3LV35HRyB7MbkkeqFLIZFrki2ACNoV2PS5OzLkwU+zY1sKVIJCStT8WU5ex/t9w2ZORiykX6qqEA64smbhy8ynS23RE9U+4veFd4S7kbi4cL2YOxXQ4inQx2iWWT2GsEr55oDFQJbE/qftYhLp9cmm8aCWsuy/8Cn3slRMHPUJj+IuEafKaPGvpFUj93Z6AIrq/RhnuTMQ+RrutR7WNxmdHg2UyFru09Z/CBYJP9zDZpbKOBx1MLsT8EUAQHuhaBvtTAjkAA1S3ScNfNfHm3i8zqmzSb6KK9BZor7XlURjnoSnnsndkVZ1cPzyWkTgqp2H7RQvWC7Q8n4078Hqvzq8FYbywCWldwRFFCeLmfRp99j64/mQmzgSilZvueIPs7CrNCXBX5chexdV6k5Q==",
+          "session_string": "enc:v1:GU0+AJxCmog/ptLrymqXxTWk4W8pft0tK0ouv0w7y4TEKiaIP8KMoExw6WXuxdZ3M/mB368Cr9SG45qmhYKij4W3R2e/nmCffeEl5+/wW5jc+7/dYQExkC7A+HC+0aLbytbRC/HdnS7+FcsQEXxNAWJCnG8t/8cv/sdxlE2dVAc+T6BaIucrRr4UmPGT113E/dAZhP+hQiD1m1RjrAgIqaU8JDCiNx41IuAJuiMqSEvqzcvdzTX/iks1uegqVukTfTRATAi4x4jYwe7oxwoAFiL0ArM73ksKeUDMuHO4QqL+wZLjvDWhS+wGYAZ14sKYFTBC7ea25V+NGtsE7EurGaXMOo0F5aYOzJrj2Cq7sehYYx58fubqCYR0YWk9HfL3C6tVFjmD8Sqyshphd+w09HnmZcj38zLaxAx8IM9yipBeDOhZhQPy7PJTwolsV+xQyBLVT/JHhLiUOw0wc+0pY5T03UAHjC7itOZMdisZnYwbn4ccdOq/h3XVKQqmGHe7ajcGBJqjX680K4gTfw==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -390,7 +390,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:Jb8ZI+KQyq9r3gSB7//2rgfBMw7MBsQJ2Ef9/Ex/ZoibAb1WYjciFUyUlxkcsXBzB3x/Zn/PDpo6OIfh3f5xiT/psevyhPNvwWkQFpSwDaAV4MPAIec6pKXUn9iz22m+7GWaDmje17GB+cUtxWY+pfXDiGqPZzFAXsQ36sgvrIO8hBb4kBXWa/f1J/Y0CEBDbRnDDo/NAGMY0KOseMtDRzcz57oDXnlwSb2f09xyVvygchltK1Ykh8pUfvcacPCb8TH8ALhe40KbVri1+q1kk8xUyayrbPTtX2jz9bMFpNYG9He3tQ9D8GVyodeYPzp/ZzV87CrjJC+ZF8WJOuq6WSsxwBEmZLcdpYeG0PrTpukmz0jO79m7avqt5q98HQ/EBudVsOHjiMeMV/rbRBL3Bl9vKUHXHH95Ll05VxWmgZjwvbasQZOXxQFzcJxoZR3L5wvyU5SsyTI7ZYY9l25qlywmjb9fOjTa4pS/G19rdhy41uA9WJQ+KQNcHV5veS034kmRqFeYjzcMpDqPzQ==",
+          "session_string": "enc:v1:p+j+SggXW9JOxsoZx2MIZ5nyWwETkyNVlX2u0Xu58iJLtSfq3P6iDHG1pdqOgJYENa2vYAhOmX4s+TLQkeZIshsmzLhrPg/tmlrpkZ8fuHT7bw4vDrypkvbQbLEBlIP5lQUwSLQKpkFaDQMicmRjosvCi2cM1iOnXRbuLOGVCxBDnU3F4UsN3Xwaqvq9kf/fN/28PvXiJOumh3EHotlxZ0O74MlvA8tuAOIiQbNfbc5RRHJm+MtdVcH/9+QrQ0nDOp1fpP6oTqabAtXA+AyJbcaS2+pK42MFT2bZ2oiXtv8ODBZmoaNrKLXeR6ENnplM4JzNNHiIz7yIdR7luD0HHthTrKjN2goSEmEeGdU3GY8nIKlPiTQIPOGhzmgkel6uuMdFdCBzEIOspOcYEnnDC93vP5BzchHDLHHideQ2rsKdFgLPAqP5nf2Q6Hl9kJxQ6UOTq1iXWF72uKgft2bBwGDw5yniUk/C1UUFho1qH3neHVkJMKwxWsLG15qo0AJ0TOEulQXq/nrAKX7wxw==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -403,7 +403,7 @@
           "ubot_id": "1750158960",
           "owner_id": "1750158960",
           "phone": "+6285871295494",
-          "session_string": "enc:v1:oADSN4YLRW+uOa8QGdDYxojHfVyaQOu3zhqa+QEV0pKHOI1E0bCK0TPScSivwIBe7HiCI/DnAGosWUJi0Jlo4TL0RqFU54zWZNvPu6XCW51UHB/zPBBWXItRiEsTDQCqAEQ9H4hT1ii+7ui5jQayEQjY5z3HO6poPkjqSNs1vRfyZvgQGRZJzCxMMCd2aa5Qn3WWgkHQ5cGTTPWGe1jJRQzlVy4wZ4GSoa2Blq5uF6S4LgDyzRUN4d9phnP/Oy9FwK2OcP3ACG4OMG/D4wkfs/fencn2VgnpOeNuMXV9OuYyUlYzbr29KvWRkBnTrZY8kqmiNWgPmMgEtpKH560Z8VfGliMYt73zk1VRgt6J4Clnhlu9h25vsq9a3wvvrQ+xjpRqd1DNLeHJnYiBBbkHavOJ7VzvRNurMJDS2m/EnbSEzHCRMY1NAaovu10cluE/xDdSmq7HfVu8qGECUMu9nMWN5plk8Iu4LQCn95Dfvazqt2o6Z8pbNeOWdoqnDILPyf2n5MTbTTpPLIAVqA==",
+          "session_string": "enc:v1:Ju3wntKaIpS4RDc6a2FrYhFQvyhHwS2YwapjdMiHQuu14RLAbOL3YmOpIjUMEYQRTzFAqSpINWQG41SkuK3omtsfYY46k5pmHemII+TCvj1hZHEQp5Ade0XZAD0FfPUfEnAOnPTwE//Z32JDgbimWMrDXQCLMIkJPxZK6j0Qrc9707Ad8Tx6DuH0bBchERhQiIkVaEQXVf/9R2RdiZNyzSQZ2pip5MZLZm4v/ESb1ybznWn/AzME8nNAIEvwtCoxoLN2734eEzEHLIiTIe33NvhyjNjTGXp2ul3xjrmttDHkUxZAPm8mZeQSt7aTU0dpMj3ab7wvNWKhGQkZG5ECddvM3jLg3QbVEC/YwcyM0ReDuq5fb2/PygCVKbzcV+JGx7PDzhNieq7kbDLV1bQ0PaOexh67FIgq6LnorUOrcVbx7hIYPiKLcWWFignxRKtoGSP2gQEtU7f/YPGbgVQfknFmez3EpMEpqoaxg2CnD7WGFSiT4XoELjKaA1+SSPaquHwlw4sLF3rvok3XCg==",
           "status": "AKTIF",
           "created_at": 1797158813,
           "expired": 1797180413,
@@ -668,8 +668,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 46,
-      "pkSeq": 46,
+      "ridSeq": 47,
+      "pkSeq": 47,
       "rows": [
         {
           "id": 27,
@@ -850,6 +850,15 @@
           "reason": "via .addbl",
           "added_at": 1797163556,
           "$rid": 46
+        },
+        {
+          "id": 47,
+          "owner_id": "9263536600",
+          "group_id": "-1004397205856",
+          "group_title": "𝖷𝗂𝗅𝗅𝖾𝗇𝗍 𝖢𝖺𝗅𝗆𝗇𝖾𝗌 [ 𝖴𝖳𝖠𝖬𝖠 ]",
+          "reason": "via .addbl",
+          "added_at": 1797163631,
+          "$rid": 47
         }
       ]
     },
