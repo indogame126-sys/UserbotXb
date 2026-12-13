@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-13T12:07:47.965Z"
+    "updatedAt": "2026-12-13T12:09:43.157Z"
   },
   "tables": {
     "users": {
@@ -377,7 +377,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:nt4WyzYskp9PsZLsaeF80zDgEqDLLWcK4Wrzf1wypfXLmQyRWgNmBjZPxpIbZjJcXPK1AAjtJUY/SgCoMEQQ3CqfcsMmz2x+dRo7bn0rnqqoUj1zP5gmfSU/BhUVCpe7fQehNlFzlBBB6yK6GMh3UvvNufO0mYdlvEr6uGPPBSFEdo4WM40UiqD0gxxz5XpKThDYFSQhqf8LF0wACakn69Z8wyRoEWWWr33Ds/qF/YZoObY8st8rh3YtIXe48Buj9bb+i2BduNDRSroIUUW+LjkTV8IsPI5aB2pQN7WWccMVF1Gt2sEx30x6mScKQ7sb62gaDy6KzsJ00eTGYTzM5dj7xCTMmia6UFG44WGeRZAWmoI0iNN3WFvd/5Eon+y4Mzdr4UzVgAU1bWfrsXzAoDuKf+2XdqU4bZz73jfzdFwNLAjhehLhJHP4EhhWmFtxktNzPopOKwMqfL1VJNp34jeJdTaHcsNxDuO5HUIeDGofUcl+eEV7rCkbV4L4otwiV9OtNL64mRHbiQtppQ==",
+          "session_string": "enc:v1:MzvksEO4RWEtWS0jm1sos/BiPEF++q4HkatilqCQQWojt8/YlQcCPDEkGjxORAJ6kV7G5hB4U8IzeXHf5J1+hC4SKBd4FCqiHM9b4FBMd7mk0aeSLPCltX4hHHnBIIhaawdpJHa0BT3/F1hzqg4sqJ0TYCJkQB+RTshyJvbhxUgUIOZscr8k/Bsh7X8dRBxAzT2fOMG/3pgCOpS7hMbuXoGBIyEtS3Cpt40JfB9Co03kxwcqpT6Q7PrcaQFl6IxKurUi8KwTb2h+W7FEmSIvpALw48DH0+Y4y2d68afLbhHWnYvjK/TRCDqGvYrCJ4r6tiMEX6t+PF/ISpIUbP5RjuG4Uc+/bydHwQoZQo1PkkktkDDWjA8KdPG5VJY8v2PEyaVQhLrmSQT7NKR6ZnbdJlTMqrQqvh4gqDjGkRKBN3/dt8kOp0IrzAiE5xcM7rEKZp/7x0pbUplBy4H55GYy1VkfDjTJCil4wBhHypN7QoSgZ3JYSDiytqvsZyfiyCce3NfJgxPYxGiG0qqoxA==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -390,7 +390,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:Th2+3IaUlhYhHOIEhWc5cQZNvqz3UJOwqgTMzssVbX4KyXsqYYq5V8qED9qTQOr2gBeZqorblMi1kGQu3iHJL6LVs2g/B25VfMe9vs59lrBBFu57nSb/lZw0+wXGP1CLkHYDfjjfD9tUJ3sTWfQ34FMxv+Yh7VRnDXOISMikKd5e2qzlT8Yn5GG7uQXnR2b1abXxB9IECG4Mm3EIZq5Mnkb6Jk0ow/fKO2zzx/RANl/KgWcy4VUshSKTnwUniTeFguapnQ+gMcO/dk2e91x3cjZnNGf9s+v4rjJAkinQQla55ZHuxu6jBpcm6tA7IuW9DBtIquyRtNUzlKOA5d06v0JZvSNRMXdapgR2Zkzyk0H1GLeogWLpWppPkbILIs7yR42Ny69GXxJsRAjORRB7mjgSxnfuNCZkw0x3YYu8Qb3EW5Pl79liIKswd7ZmdO/ISCRADNj2ZYJdUP26u/clBR7pG9Th+shMfxpquGmt0E1PNi7b0h7E+iZXtFybVvrins026lSzkx49wvsg3A==",
+          "session_string": "enc:v1:39ygS0E+pkdhOtvlbEJ54O7m3m+Q8lZgaEoVhzim3r8Z0sqpg+iI3SGaaM4sLZwa/AqLGvPauQMEpf8PnGINUvzKEHWNbPmOJXw0YzBrZlycBv/H0Y+uyEZoq+O0OY0yYEVMcH+5Qjnm4PhofaJWh0sXbaJgnIzVaTDnCk9J0/ZDzb8eyNZEOonzk2nNQESbO1we+8Y2Nq9bYfIAEgGaZdaX8pW/wOJXinGYmRPK2LP49bjYiQ1WysvaTirOY8uncRoiPP1JteDePBp8hTylgk+Yufn1AFzyj3ngmCcy90VC6a2trQ6X7m9ncYvaPPy8hBz2OmK6SLxJaqOnPZKnhMJdphsTZnv23FcN9njrzYMr3aUwRa67OhqWqMsEbKTNwfvqXyjZT9W1aXe+mOM5KGVImFup9apiMspqYy5TclF283F7Ab3nto0Lz5hh1TQsg5tbGOnZKlQ1WclqxPUCDynPcY3s35ZxTxahzLP84a0M64tyKeJWhpCw0FFskUV/UTkndLQFAVrktc9F6g==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -403,7 +403,7 @@
           "ubot_id": "1750158960",
           "owner_id": "1750158960",
           "phone": "+6285871295494",
-          "session_string": "enc:v1:prh3WZVr0DvEQcH5OqvGkGnF039kYgKqxkJFPP0Q1QSgJjzdeL1fAZy3aOLzPgDYlYww6R4VQ9QDHu/C9cJXvV3jR5JKIjlAjzqK3EfQra+zEMCgSnePIUGm3zPfryrw6v8cbW1eQAEbOBJ4G7dWZRG6ihyd2prliWA9Pbdq/cbDVYVOq+ohNrDdYj8jS7zDPFlvKmaTYnLE93jUURPc9HBHjVfU2RP8vktWbCYrxAeOuE571BUukNbJ45W3BlMrbEBuKXwQers+B/6PkKl06mRSstfTur6I7JqsXQvRKA4s3H46noxiVu46xxbKVfzIUKxogdVNyBKg1gPurQihh9DgyuPy98gjMpgUROEMQs1s+5TFFdlfZDE7CrPfOOPzK4L+ot/krs8PznyT7zPQRJEyqxGyXeUS+qwsIlRzILkbqtfBU4ehU8eE/nSjfHKr8hQa6p/PqgkfrmQmTSMReMuW1rKQpKL3kPwqVuZQ1HJfMOo13VIGAlI6GcKm5tRlcLRTjRVMrWSAW0zcjA==",
+          "session_string": "enc:v1:Pta2ws/i5l9CooqkN0vVMNwN0KiOheeBDqBNlJ/VsPiWHveUWVw9nnwTgwEZGnJBh9Ffy46djVGyJT6tIjZ+3yzk2kurtacmLJf+bIWLQ7kVfRNBWG/WotU/dA5fK/IfZbHDWf+eksHCFBcbTChiT+CUVpoANzOVFxkmaKuSqPJVUV+d55ohSayWr3HZQkpHMvHuiQ5L7Xq+7ft4WQHofIG9wr1N9pXAX81PrhmDBuDhqhXI186GwExXcVzCvdbgyAsH/RqbdV1z0oroYysnbqXzj9FsS+7tG69qKSGOQQHRlqxtKpp110jt6iDQZl/Xq1NbN365IeFPFqTTM6sdUpJivrt07HTujm+SDYR4+SaBGZAEK26uleuCOlT27OFe4vgwY537gbqSeLIdD/X+i5E21Vy4oQHElZfF1n7abLMsy3EVFbOfOKgiSWD3MVtoVZpEOQPJYVCWO53TV6veTOQU1RHEiPZerxpgJeUYM4pEChnNr3NpD8ngWWXTU2zs3rD8ongM/GT+Wsa8iA==",
           "status": "AKTIF",
           "created_at": 1797158813,
           "expired": 1797180413,
@@ -668,8 +668,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 47,
-      "pkSeq": 47,
+      "ridSeq": 48,
+      "pkSeq": 48,
       "rows": [
         {
           "id": 27,
@@ -859,6 +859,15 @@
           "reason": "via .addbl",
           "added_at": 1797163631,
           "$rid": 47
+        },
+        {
+          "id": 48,
+          "owner_id": "9263536600",
+          "group_id": "-1003258798535",
+          "group_title": "𝐌𝐔𝐑𝐁𝐔𝐆 𝐏𝐑𝐈𝐕𝐀𝐓𝐄 CIKIDAW",
+          "reason": "via .addbl",
+          "added_at": 1797163779,
+          "$rid": 48
         }
       ]
     },
