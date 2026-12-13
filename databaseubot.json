@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-13T08:13:36.966Z"
+    "updatedAt": "2026-12-13T08:41:50.365Z"
   },
   "tables": {
     "users": {
@@ -377,7 +377,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:yvGg+5PPvhltUzfGjRX8okxk686my+RLzlLGyS77tM8ZXnnyapRcXsSFQFBQZPg3XGBc9P4XiCSqP4aEwaNMhqJ/WypgY0Q1wsr4h/79+W4pfJ14z2UaGZceZrQCH/gRay8LSvgpnsWNrxH5EpSFcbjijD/5H2ZHgzgoijvDU5jDJUqDmIUoDWObT5ww7MGnZNP9xIVkiPrhvR4lVyHfWBTmJixY3jD5iKOgLuK795RmwNbSFGBkZCmotNt9lV4RhDcKs+DFW+uKVvZ5eDr3UzDIHog/N0TQZCT779An5EDcQFBGl+DR38rfzCbkFLTVTN8hpBHEbRbGQXVxfsXDL25n3ufhL7RWtvSXYeEaIkV2UFrkAfdkHH92hz6EKYDObBjvxUjtTAo9MCsLreq7TuTjbGkmMOpaqsXDW/N4zNkGFYLupIwJH667ye7hpbijvz1HrVC/2gV1ujsBDfzUQjFQQ1xEh7x3dluuY8HOXfs1FPTc3OBJdztIfQ9s/x9MIXuHNK/YL9peoC2zYw==",
+          "session_string": "enc:v1:PgeHt/EA3bv/IHWJOddpiuaKFtK4hM9a0MCa1w05TaSGxGgrYoO+MO4h7gDaMD8gA65iq1jpsqKtmrui8ovZkVSYNF1YZV3KXnOOS91QAzIWs1T+IyeMkNoFCKuen4bFlaCPGGRxRZ/098PJn+yE8zBXLjgN/rBh8C6gYQDo715fXhbYOslFBrPehiMdbu7I1cIgGQO/725KJ5cAGqHcmEilgfOb00oGXwCa5I70ZF4igY4Pk+dcpb8yyv7lJzvGQs4I5+KB1WbzhoNVmh7BzplO7SiOqxwoK0qzgN5xbMWA4vSPArn3hGHrBps6Ci75yG9enhp9GQiYCC7QOr1MJbWYnvu/O5iOOLgPJvYf9UxZ1oJbDSnNwloGaMdRLdAFcCJrfjcC0y0PdOhLLC65/uwq5s6CjqKqzL+8/dBHKANiauvKIqUIK/aQrvFEXH7GJhprNmw/V6nH1wyvbLRGYF0E6MFZAwnmR7Bmk86ndmT732VWDhHDML6JaVi99QWJGf74Ieaxw8pl/4XH2Q==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -390,7 +390,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:Vx95l+vUGWMkGqDJPCJZm/jUllpbJQppxiTY5QyzxymI6rjiaLZ8pVgTOsh6EsCTc1PmxxaPJ0bHd5lSlM2Epx0DtFDTcqTiJAPdLpT36yBnG5alx4Y4TMZWdmpzbnjld9enOv/OhEvZuDEU6hwilsHSXL007pSbMKzb8x2/A1X5CYm1vioDkBl/YdaE+pZxta3Hzc1UpelpPlRVH1a4EtmbBaXWypvIIwDtj4S9bGJxYvB/LETk7JZqLjk9M2PEDHgEM4gVnSgqn4D4zI/JKEn0B0ADTDnCAbnYRBlmzu7cWOFy/02bncCAtHgTZFdQ/vIgLreBJrIk+N6yMRwPcHf5Y+0ROI4hNDi8uAkco28FWLYckiAt8NUDs4G8snALXHhV6tSRbBZ49dvEiZuaFa426eP9EDPdfPgRnC79NlLoW7/csoRh/8fgLuTm9vlBuiIZgjZoMxsKUmAZWswruqemFWvX0rvZB5wKqayIuTLSXHtWT5i2OsommZONBSIugnly3ilXTr+4G3BZbA==",
+          "session_string": "enc:v1:fvyvWXrNbYJ2YyrePl7JDjic5fWC7RTSxfOD5bKpOiSbDslzoWaV3ElXWKRIfVd49jHvjyB/fy5aqrOY+w2xH08JcByL+CUjgUfNuTdUMHv6dN/iGmn/nRd/t7qxNA1FBqA95w6M5gJbR+HLesSG+bebsdmbxvA3SOhaCCLY1avCXydNOQ/d+wJoJCtlgpWnGKBn5uDtJDEN7NL5pS9aPcgJLWCH/GVJ3eTlX5NUEoV4OQXSBuy7VadViBWL8/pxEF7IRU2tULc7mrYDH1jErzaaOs4EhTWoMzubNkdTcYuxtuMXsL5XE04150YS8Y+vshn8f8LaatekM9f2PMeLHL1hCAMUlnqU9jSQmF/bwVmsILNlx2K91VOT8e1UjkW57vrCU/DH+Nr6/nPbMh5UGZKy3tY4oCzXjf7751t4TBKYfEqe3RfrJkclLHEoLmxOpX7ZnCOFHzePq3tgV354EfBMGMFyP560Trz01M6E/tJK4g9E9n2U0YsLjcsY4xxQyiwY5dHA72b8XJce8w==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -655,8 +655,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 44,
-      "pkSeq": 44,
+      "ridSeq": 45,
+      "pkSeq": 45,
       "rows": [
         {
           "id": 27,
@@ -819,6 +819,15 @@
           "reason": "via .addbl",
           "added_at": 1797149038,
           "$rid": 44
+        },
+        {
+          "id": 45,
+          "owner_id": "9263536600",
+          "group_id": "-1006025135869",
+          "group_title": "𝐆𝐗𝐈𝐎𝐍 𝐍𝐄𝐖 𝐄𝐑𝐀 [ 𝐒𝐀𝐌𝐁𝐔𝐓 𝐓𝐀𝐇𝐔𝐍 𝐁𝐀𝐑𝐔 ]",
+          "reason": "via .addbl",
+          "added_at": 1797151310,
+          "$rid": 45
         }
       ]
     },
