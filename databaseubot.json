@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-15T00:47:32.705Z"
+    "updatedAt": "2026-12-15T00:48:04.412Z"
   },
   "tables": {
     "users": {
@@ -405,7 +405,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:sWeIhUAbg6bcQVNNR7+jDgmbtKx1UJ+LPQWk30Nl76ekKM9EZk+P0H94A6URrcpsC98lWvVauWPjkwvN/HWQ0xd3rKKPLzg1ZV5ZpYTDbLaM2UIHgFKByxSFFzAGTYmfEAiauzwWpZ2yejFXH3m/YBlGMJ497GenJx9Nn3EAKIkznT3T9oOjMJpyXAMsK5c7jbUvPYh5WTJEf9VcjouxfAxArhYfLGHo4IyoOaE8Gj6LR/or8k0FX9pRSIgthLTRD3cwasuXAo1y8fAGZ+eFT+Gz54bfJDhxfROnlUlaUJQAWOR3qzWoPe4bw4BgzVSmlvprktXd6YQsI0vtHxjQR9MqaCx4DZPXyUnK6AnRQQ7iHL6leB2Ksp7PkWaH9nRsUj9cNN4bDr5SWfq3tuhBWUmkyT1RtLG7UYWK+nbjLD63f6aV9DhnNX2xphB6Xxh4Z48NR9BPzOr7b85idzdOJyUjAk1dkZSNV/EEyk21gvHrmY0O7zeKh0lXcl4DSw3vB9kK4dlX1HPIP+A0cA==",
+          "session_string": "enc:v1:rSCnRFrI+6ARJtfdUISPXwphkdHt2mW1cyW/30/iMe7Zb2mtKYy6mpHgeAlAY7Ze7cjLOy/SVIPMK6OM+AWpBJB0y8ei4Q6D1Ad+WEgUpeDZTCJMIXJ7+iO9FO8uurUtfamnoZEOa7Pq+HL8jrPXeAFHnqP3Uwdy8BDnqB7inFhTy52K8PfOvtoCKI1XL9PYjDkewbff7cZxHYrBYfRr70Qls+Rguz1o8swSzw8xZ2eCU7hPKoQQiZRQObz4AwndthfZJQ1CItggH/dah7p/1OwOIq7sEIrACkd6k4c1p72WUUtyQsi1aSpAkLWz0+bUTfQ1lyVAKAB/jNPFiLoFyBLaCwMEkvAnv4gsx4ovreHopYCOtoxoZRCR/4VS2TVv0NLwpB85qS+XrGi0ptBB1y5hRB6Lqn47GKwAJQEOUMqFMuBYAtKYHPzDt0WkRKmG1rkZuD74jkX3SBaq2a3DSSdaIeKCi2li7RESn1UUAapJ0cdoqKtksADZjp7GaxvqvX0QSf65rAzyqyIL5Q==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -418,7 +418,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:x3MKu2XfT4ql45wvpTrpn5L59Q592ry1SN5mO6CLBulxQKrzAw5JE2FSsKINSFW6DEw/F64hpdeqxu573LD6R2dIQh8cJoNZl8wJTAHgWnYFprGAKnVywzvf8oqzrgGNd16anpKF3/8c84w9x6kijDEFSuAbP4SdJDGLX0EU81tioYBkKB1hWCtx09iQh/G5QGAMJB5n5rygGGJqfDy4+oY6yG4cCWYOgdDRFZv8d6wz5ecN7NFOeAzyTizOunJjOkkalhZnS3CySQ31OqhO1P+H4LusaN1vXVPgmt+jBl0cRIzbgluKqVWi+I4YCLXkd0r+QpGcCrfJWgML/gJr3hKD7B3bUYADS7q+NdFfyFezAxJKOegTVFvmUKnqNEaWRDK/8kI8pA/s0l6ZEWlX0rbtbsqjRIzGl4S9EAcsxNnReSHCwHoq879VgB5Oa5bLv5+tVX8tV8AWjO7WB3b0FVXwSepI8jOVUUFCGC77HJ5v09HNENCoiK0OPXSU2gNnBdkGF6MbpNx1V1xqEQ==",
+          "session_string": "enc:v1:633IqTMfrWvdpBSEifILkeKkEuyTwgTOeNQXDeHnVqqugWmDUpUhcd2XotpDtj7N9zHaS9QND/jr/w3MwzOZGStcbEYF6u9MFStJHBJ1BCLewP8BO04HKI3uJ7yp2sLEnM1HrVixVUWeJDPNRYmhI+27n0vbNxsop/Rd6e0J36raQdCKZqIotW0h4aQA8OMT/JwC/J0vsptBrvR2DUcPS1TFyRwD0OGE4baKQXac73iiiwUlsCUNSOocvOhX+vNSTLMXVxaSpvGEE91XS1kKvbuzynXInn4UbXR43rNYjuEqFl9yaqJMVc6cdYQ9K6S8+z8xsxq/aQazEUHA4vPxDiN0p9CGjoBA+kjHVsvdRpgWa64I5P2JYNU1l9/KMG//Bwkt4PHlhgEaAgWNrO6ZRfDokl9sJ9kSJ46oH8yaKIe8fbsZM5SwyOcHJHqHIqMHQ3KFL8YgxoSynZ9vumrz4p1AKwpDQKSQtHB9R9AvjMaXFVkFtx3Ok/ba6yBBhP48e3Kk8b2RXUPCYXslEA==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -431,7 +431,7 @@
           "ubot_id": "8640564067",
           "owner_id": "8640564067",
           "phone": "+6285318796028",
-          "session_string": "enc:v1:oiBPS2QLLi0+n9VICXoW5V23HC5ki1RlncdhFA2NF2ZKibYIx3JaQxI1pBOfvbZWLaSS6yAZHdHavAHRyw+KMmTR1DuuPtppiYpxEs5vTnUuZgw2a5lmrhT9MDTPqsLeYpxbCkOozmLHzdaew/n0q3B7p2DCdXAkmienGFGz9db29/5SyPg4i5JFt76AQ0r5GX/p0HdvaO1HzqfiTXHNzMnQGhoEgqJuRTSifUcTf23ze8umz5uVtK0vsW4njitqSQJGxhZTOyt2GYPyY6YeJbZnt2Bt8b+gzUY8rgjLQLtYQOmLMVYK7I0tK/11tqOB4eSNDgnO8HCOzp/7sKtjHSzppH6yMr6F8l48R3XMBJuqy21UQ0Jy1q0qoOpKeoH46jqoxzpCjQV9+jsIH/FjeJXK6V1/Aexx9ExeyUiBnP+WTHYNQ8oGYZjE4c75U2gdC3TgRzVqH8UWnqBbd1Re2RX9fEEGqpjMFupThzEjiyhWGDi26IfMNtfiPGbth15Aw8dED7ZNkLmp523n1Q==",
+          "session_string": "enc:v1:SnbJ7rgYi+Jn/2zfj2Xg/Ss9REbQ9XMlwf2jurZvHUcHcqRbNJRhFYBSPk8es06iw3lf61s1njqx0CNdIi2FYlDzUEzGBWVrwdyfs+LccWufl+jc7uXTuYDE1a+UgTpgskI6VQafjIUc7HYmqrCZITF9zwgevMJ13fJv5RAvFMrffdwSP90OX2k3QcYDkiFx/b9N45lQyBDPi1E7srqfCg3eDSHySFXHrtDVPXmbgS/sOpWu7WIIxVVml2ls6uDrQHyjSbfp44ZLKbMCuW8cDiYcS0KnZIGdkbRwDh1vJqTicddyycSYhijcuhcGMUlgN8iTQ870eV7RBeaeAoCKlW3PoBq8LOqCBHFIs12TUGKpj6wONEzl/nSdzwO0tfvM9PBGDGFRr3Np/dgCDaLFhbGYt/OmeajQYCOW+BZcEgMu/4FH2jmzwpEV7zpaCQ64+nMgh/uHpx/C6E8dWgKHPbPKwrdsXT3LoaGPYvhh/KGhFrMilrVIw5486YYj0xZdayaMY3SOn/0UIluobQ==",
           "status": "AKTIF",
           "created_at": 1797295650,
           "expired": 1797317250,
@@ -2257,8 +2257,8 @@
         "id"
       ],
       "uniques": [],
-      "ridSeq": 14,
-      "pkSeq": 14,
+      "ridSeq": 15,
+      "pkSeq": 15,
       "rows": [
         {
           "id": 1,
@@ -2371,6 +2371,14 @@
           "details": "Userbot dihapus karena: invalid_session | ID Userbot: 1750158960",
           "timestamp": 1797173332,
           "$rid": 14
+        },
+        {
+          "id": 15,
+          "user_id": "8640564067",
+          "action": "TRIAL_ACTIVATED",
+          "details": "Userbot: 8640564067",
+          "timestamp": 1797295684,
+          "$rid": 15
         }
       ]
     },
