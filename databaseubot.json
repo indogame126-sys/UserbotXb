@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-15T08:55:01.961Z"
+    "updatedAt": "2026-12-15T08:55:06.707Z"
   },
   "tables": {
     "users": {
@@ -330,10 +330,10 @@
           "user_id": "1647001366",
           "username": "@VinzyRajaIblis",
           "full_name": "./￴￴￴￴$trongman w̷͝ vin - 𝑡𝑟𝑣𝑧 𝔟𝔩𝔞𝔠𝔨𝔱𝔥𝔬𝔯𝔫𝔢 🪬",
-          "role": "FREE",
+          "role": "RESELLER",
           "expired": null,
           "has_userbot": 0,
-          "phone": null,
+          "phone": "+6283893689239",
           "created_at": 1797324870,
           "last_active": 1797324870,
           "trial_used": 0,
@@ -447,7 +447,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:Ab8OcUYE/1jLyWihG/UyUU9VArrmyNG1kVLs2cPIyaJpI29cJRuN8+kAxe8Q2mC3rGUnUWYxd0csvKiroXMkgHckKTt+m8VsFrOEb8oxLDHxc2EOwCq0l8TKG7L41LyCntE5xnUW8Q+VzbrBXMatCXewNkgrd3csE5nAJRUAxOOr7qkvkUX8oki48ZqexdBI5sJDuAhV9Fz3rwGLEr5GVEmAMp2qMcdqt/v6wR69l4OpXkMHcGuWmWncOOLuQ0vQpNG6D/CBJJTO31ujgWHvOOAatMlKCrzunb+gxioQpI38yDtwGOlWJ3zXxr5Pn3jzP1IrLZlqhdHVAJmyoCmyhGFaBHWPYhImqDEjJXQgdNq9wfTS2i2x7YJquzLAyQwzjCW3a30k8rJaNJ8NBJxchq152rIXMv9nGoc7monDu4Tnw7Aku5S3II+WVpUnuculAri2X27P+3tpryweWaPI9v3GUuyzqROddqFdwo7LOTSMolMRO66ek06rxSFlmKln1rcmMIIHgcXtq09OSw==",
+          "session_string": "enc:v1:0gAE/wvt026Sv0lw05b05Naxl5ixbnzI1KM2OrrvVJm2kCU/Na+893kQmfMdIr3+bIUcc8V57PtoZpUhMTq7k1P66ncrBXLbLgQb343OcPFu0CkwEE7/eYdAqp0+dNYM0FGXdBDkRtaW65YepF3ALhb9MkSd28rnqqE5FY9QPkq2mMBQfQtc8voPwlkALS+do9zDULp0w0ST48py8Lj8uvCUSIz93bLBGpZaaiC6KWDifoitX4XEoJUpBMH6fLYFxO6+QIxOuraH65B4KCOeC82pdzXwWaDiTu0Svb4dCZHorLICcI3D3CS0kVRRlT9eL36kIppUQCG3tfBMffzaR1PJt8UqHJ0aMW6KBUBFN19bJLcvTVBnuwRO8b0CVnt4Vff5JPQDom8PpA6VzL36Ech33XvA5U+W2cIMXH6MpxizWupLg9L/BzswYbaz6AW2GXI3HaII5lDLGxaaJLcVsddK9iRzo15MzD9ZIfNcRgnx4w1FfnbRDD55+o8vbZZGqItQn+MfEKDr2YLJVQ==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -460,7 +460,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:hTczOpUXhm1pcUGMPIpjSKLQBdGYJVtii/RhbFF6n43UCYxRnP214IU4M9sRYArygBaKNKMgTVCUpNA6g7bm1Wjbh0oiK2wQRXXVlLMfQsLHAKrAG/6VdTyn+Qiodln3OroBqB2ey+bjB4lVUmzOPt0Etj0SjlfBPX+Nf2nP2PGaU7E7flE8UiVcR41X8z/zPjU/E/RWogSNUHk+A1F2tJE1hn57q3ZWGag1ObvqJCvWvCze+OhapCQHChmJ8k8zgY5eiWTnRVV26vTgFtiJ5xV0gVcxMIluIW+4TIBYIh7TRaw4v56H5qIfQR0TukxssXdZojtsVVn7ZMl/ny2FAY9NIHIXvOoxEV78c9f0pigXtc/Qiicj0IHrd+A0mWXX3iVnhWLKl83cAJc0nv5Qc4vbcxmGr79YkkMupq4GqSjsAZuY7fmXBy6fqup2CDbaFgoOU8pcDN5LQVmEZU13g6lf99n5czgyTA4FzKs9JESG2iLTldElOEoPcpgnTQLkgKb1F6g+WWKE9M7Hrg==",
+          "session_string": "enc:v1:9ElIvZ9I9Es3tNHlZuvQW5lQfS+t+3y8KCNBPGaySNM+X0CKcYY+ZSEqgpKlaKAplVv4Ew7l17RFCPwDLWzPnOHiEUqszGnU0ktkfOWWKoS8LUtbDctwhCe005rddpiQRbtWKcGcBa24ApKz6jnK4DT6shC2nLriVJI+TY867T14eMv9tDkrz9V9ISiirfEr1nVXw55frPZFCibB9PlA1SXv719JSN/3naQk9d7cRJUVMpC2aZnS8RF5903Sg3VAFZB5/EL0iRXbL4z4sGi3Qm7WtPXucp+Ty6TDkW2jePCZpzmU039dkAXkpFBkoqBv3viMKNgEByhGYjkNiJBUanpzh2dLyae0XaQAvASFm/SC0Eg2SmRmAcx27XXzXQzVAK6nKnF8bimpz+jS7zeoebgEaam8nH1XOPZSFmttAe75giuRviYIpltfH7GkIY6lB0Ps84W6lS4idNhYLcqTk5c69krQ7NVQ0FKFapShU7E+H9t/cdhuphKiUC4RXZbaS9fAVWUXoTVI9SZVAg==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -1599,7 +1599,7 @@
         "user_id"
       ],
       "uniques": [],
-      "ridSeq": 2,
+      "ridSeq": 3,
       "pkSeq": 0,
       "rows": [
         {
@@ -1608,6 +1608,13 @@
           "added_at": 1796912895,
           "expired": null,
           "$rid": 2
+        },
+        {
+          "user_id": "1647001366",
+          "added_by": "9263536600",
+          "added_at": 1797324906,
+          "expired": null,
+          "$rid": 3
         }
       ]
     },
@@ -5351,12 +5358,12 @@
           "username": "VinzyRajaIblis",
           "full_name": "./￴￴￴￴$trongman w̷͝ vin - 𝑡𝑟𝑣𝑧 𝔟𝔩𝔞𝔠𝔨𝔱𝔥𝔬𝔯𝔫𝔢 🪬",
           "phone": "+6283893689239",
-          "status": "pending_approval",
-          "plan": null,
+          "status": "approved",
+          "plan": "reseller",
           "expired": null,
           "owner_msg_id": 1647,
           "created_at": 1797324898,
-          "decided_at": null,
+          "decided_at": 1797324906,
           "$rid": 6
         }
       ]
