@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-15T03:14:49.169Z"
+    "updatedAt": "2026-12-15T03:16:36.134Z"
   },
   "tables": {
     "users": {
@@ -288,9 +288,9 @@
           "user_id": "8640564067",
           "username": "@vallkece2",
           "full_name": "⏤͟͟͞͞𝐃𝐇𝐏𝐊 || HAZZ DEV APK BUG akun kedua",
-          "role": "TRIAL",
-          "expired": 1797317250,
-          "has_userbot": 1,
+          "role": "FREE",
+          "expired": null,
+          "has_userbot": 0,
           "phone": null,
           "created_at": 1797295533,
           "last_active": 1797304488,
@@ -419,7 +419,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:4QjeglcWQgm7FtRzl7iNAuppU0MKXs5WWq1w2KkG1wfYjXEZbN7dVmu+EkeJvaisgNE+ntBGmjw81vckif0yduO4eVyMEsfe/WYUCS6k+Hzv1qr1iwcu8+XwVRK7Qt4OE3s1WpR8v1QJEOVfOl67c7AhugIsCP6pmmBE3TfbbyyHUUauvXwpF2oH/9cSWzYb2/r5XUTvkcDx+OKRVXnV5m6Bc5xTxr9kd2GmL19kvnaBLC9pYA5JyyjBS5LguD84HHaaYLng73AXiDtcoBZpm3pF0gtUkn0qN9UZoP8oqc14/c7Wib2JGnBCqi7V/08EMwXP0FDZ/58xkb8HzxR1Z06BGdd3+ymqE60a3adPXz5COtumA8RZdveAHk0IQWsXC/JExAK7PBeagT0mrgVxscxs/UwaOJH8Cw3UxCW4XJWLs/BwOwPoJNclKS9dq22aBSGRp9zyO/4mie2QFe/okQIUH/Y3lBoomRjNYgwRELcy7pHQpTpCZ+PoWgM/jKb/ov4aDgrugNraGy4DjQ==",
+          "session_string": "enc:v1:bkksFHiCxv0mCDsqNvCI+tl1nhfFfzU5tnJoxEe4+xXNbJCuHtUOd6EtFx0aNMiEGqFJiRT8DKpGmVmF9T92nwfeu00i7X+wkM3wcui6Zq2JTX8Uaagyde3ITPhRo+X2bFroYAQJ2+ybjJUKhXRx4YXPEkcM8v15JA656mPusGhhoksENmfrprkxu0rYbVLmnXqT38VL79AyG5gACTFkXZw+POSJzs/EtwPMAx0/dj+guwqfXB2fNfK+K8LbYWsZmpF6rA1mG6x2umuvOw2Omfs/PEjhrxXbZdifMOZMPk/+kNxGAZjtl0FU8Au4GyP3+MoExR+0Jjd3F0+54nOYwi+PzCaEZF+kNehzvCMRnxot1Wci/DIyIT7oBFuFobLVGbvAxRIZHUj03tUF6lnfvd1MbYMjoGFYUlwRVdsbw66S1cYhkB04Q5dG1W3Qfw1G4pkuokce9m8o1PXICOvfpiQ08IrCs0s/fgAeYnJ4TibAOqXEOvfC/IUxmc9trjixeialOPyKvppbh3DdQw==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -432,7 +432,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:2UEGbLZ95rbIH6Cn6hD2GvU04BDXhh/C/vNT9yLisBYSoN822+n71RY8MDcF0NA3tPVruReRQWrRFmcmgJ0t5bTXUYO9xVm/ImzJ0nIkE0KbleaLdH5+XT8Ioz7hRk3je06VnvS5zKG5YUycYuK1gB6guIFGaSb5FGo5HOvT8lSuh4reBPWENWn/DkvqEwKdfoJsyapRWsZxa1129v0yicBeYxqC0eYeznUhl192GZvtR+PYA5m7WiLxyI71cTNuzzJLO+d76smBC+uNxgx/lrn6nhEUzhRTr5nY6ZOmctbe+enyVJLdMbz6eZGVTHYFNMCHqZT7gVrsbkMjSyDL4VifvV3y98VJf9EyV0gKOSoWm1ryEUQepxavgoyhE6eidSC076zmmBDrUFcwY2JQ8Q9IXioNv8n8bJ73CKz6D87yZpOJyjeY74SVPDMHQw+R4/4jaLCM8lOc6V1XF8gARLgNgyBFAQSoen7DW5pPIZoKa1rjdRqV0F8dYGnOyN8Mzo6qL4byjn0estC1QQ==",
+          "session_string": "enc:v1:VuyVYSI8vr9EI4oepugA19JV/ALMqWKizxR6m1W2ZVnxt5v9DR44blCLPIFKL49TDCA2qImzOEwY8oh9UCNqi5Axu0ni5mCiisAk2mZXvaHfiHwVEGlCfSVLtNHqy556+ODI5nihdku/ajbZUNNMODtXrVuD84Z1n2F13DJ+a7fqnTXAaE2fXmprS6jw24hjsdI383CkIGv77LDqnnuRDAMoguyBJ+qrWj8Y2+yMr9lPkXQGAfRtCK1Ya7fX1Zj5G+aTOknqR7qrFDIEu1OYbglKb0G0ql9p5H/gcx3o6WVML5U3Vzvhx+XGXnzRS2vf4JM+xiQ1OrGLqmh7wRA6ULchmAY+M+uPAAuCZW1+pL1hC4LnITBGuTrGjskcaLsD8iu/C2CtKdINnwQE12f7+DAGUdUKPmJl4cZEB/aNkQYbnwLovoW6LHDboFUM3zKq/UFgpwM/9DzP/FvmifPleXfud05CaEgXozx+bgJ6Sy8ChrWNppRM+CgrlF8iEK9LhpWSy2+fKn//h6SyEg==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -440,19 +440,6 @@
           "total_sent": 0,
           "session_key": "a36605e14932e7db10e3f78379484fcbe5d878f3cd4b2707fcef48cce465e5cb",
           "$rid": 6
-        },
-        {
-          "ubot_id": "8640564067",
-          "owner_id": "8640564067",
-          "phone": "+6285318796028",
-          "session_string": "enc:v1:LBokORx7HxyMjichwtL0T4Je+ircmbVdObvBy8HBFomVMB/feGN40i1KTgu08NpJMWaYrky1hA7MES1SCVK6wX88ST9N4LLTPcJTy8S1wC0cE1osP44NsAoBlHgNQKzPo40U328bvU9eAmcpEGEMxg1N41Z6w+yx7F1qsvdsoawhg8plfa5V8dSivKA8aYc9xebLP5/dr4Jv9zuPqYtnjsAT0eDf94Mkk1IN8P4aSmQILk3QUWZ9pv/OrDu6TFsHlpT5e4G4sWibd+FAwyIZoT1y+gghr13yxkcbXUPmBHOyUODCqINClnaCOQN9WFi9ZQFsRNo6cYqaEubCyClWyeMt00VgjErFZplxofATXot33WM+gOuyjSVQOIXqCjVXf4Jl2HPQVEX30K8tlVAg74Gjxm4zXJCbDTlsyaRKSIQT2z0bEPFRkKm4uZ5GWS02GBSy2glvWD3VNS94xKKOX8Mrerl8UmBHWnzrpnscpJKnpNKKsLfL4G1Bq6fCfmxxkUf/Y2HKqPmM7U5+/Q==",
-          "status": "AKTIF",
-          "created_at": 1797295650,
-          "expired": 1797317250,
-          "last_active": null,
-          "total_sent": 0,
-          "session_key": "376085abd3a69e82b33135e717b370e8e5f25ad1f188529ddbe962eaa566c61a",
-          "$rid": 9
         }
       ]
     },
@@ -1219,7 +1206,7 @@
         "type"
       ],
       "uniques": [],
-      "ridSeq": 630,
+      "ridSeq": 633,
       "pkSeq": 0,
       "rows": [
         {
@@ -1229,7 +1216,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 628
+          "$rid": 631
         },
         {
           "type": "nowm",
@@ -1238,7 +1225,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 629
+          "$rid": 632
         },
         {
           "type": "reseller",
@@ -1247,7 +1234,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 630
+          "$rid": 633
         }
       ]
     },
@@ -1432,24 +1419,6 @@
           "promosi_active": 0,
           "promosi_round_data": null,
           "$rid": 6
-        },
-        {
-          "owner_id": "8640564067",
-          "delay": 300,
-          "jeda": 20,
-          "promosi_status": "OFF",
-          "timer_status": "OFF",
-          "timer_start": "08:00",
-          "timer_end": "22:00",
-          "watermark": "",
-          "watermark_status": "OFF",
-          "selected_message_id": null,
-          "safemode": 1,
-          "notifikasi": "all",
-          "total_rounds": 0,
-          "promosi_active": 0,
-          "promosi_round_data": null,
-          "$rid": 9
         }
       ]
     },
@@ -2271,8 +2240,8 @@
         "id"
       ],
       "uniques": [],
-      "ridSeq": 15,
-      "pkSeq": 15,
+      "ridSeq": 16,
+      "pkSeq": 16,
       "rows": [
         {
           "id": 1,
@@ -2393,6 +2362,14 @@
           "details": "Userbot: 8640564067",
           "timestamp": 1797295684,
           "$rid": 15
+        },
+        {
+          "id": 16,
+          "user_id": "8640564067",
+          "action": "CLEANUP",
+          "details": "Userbot dihapus karena: invalid_session | ID Userbot: 8640564067",
+          "timestamp": 1797304595,
+          "$rid": 16
         }
       ]
     },
