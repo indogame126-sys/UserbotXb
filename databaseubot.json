@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-15T00:45:39.625Z"
+    "updatedAt": "2026-12-15T00:45:50.569Z"
   },
   "tables": {
     "users": {
@@ -405,7 +405,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:M6oN8nUtj3gksZ0INoGm1bplI55YQ8usi/c4IYo+OJEtzbieYKNtG+YZN95muY2SxAiZWBMCrzKO4i025zuYThZygkpMETOV2m0XqhPdIKFJsQ4ZYvqTsnQmbKFcdkqpK5RePfRBc2PScIzjIoFpssqhIsKJouJhi2NdS53kfdIui1ve6e1xSAjJMe+isTReEeZSg7Sm9AKW5sn6p0UNSfjmQrMeEptRH2Ic+TvGNC8aeobPVckjP4uTCn4lzx0wIdsZbAvpNJy9MucN7mwktxMwewmmxCu3iTMbN8MnSl1Jacus3VMKz7i4BxKvmwiy0xd9w5dOV6/0TnNaqXSYRYnHFpacw7c/N7zuU7U7CVVL2jcaEWHvkVV7nx51Mvdnz0tPqdfNJlVP/k2XbY8GnybDlspCCZoU/I2zC/kS/qnZgFmF4+g1CvlvExzJF6ETGqLo8qwI9yJYmcteaVagxjdV6IEw2vewjm14AdOkVes//moNI/8bbbEdOMvLz0TES/JDtRpcStQvgMdSrw==",
+          "session_string": "enc:v1:cgortw5iREmhW33QqzhmqZBzP5hdC1d/vX3ur8TYpPCmLB2cHZ6FmeU5NIINiGgKMckK1YYWZKp41a8C3AC3EVY7s7ByJXKruwf5dV2p3YNInBc4rKgAyDjIjFaltMlkOBrtMFXqHwFX0ak08j2Ynib5sLDTqieYIDao13kW1auTJUcul8hiS+se5jPIzabQobp+RSgwi4upuUqSlUCKSzvFaO9iseegwn6+yn836GSO8jlWEeoOFIDyD4OyPnXlA7HbSHdBvxljAPV2tEy5ROZEpJ1m6yLcGpa+iXAukv+djpGrFkkiuF2UXZLNdovYXx1pEKCemKO5+iS/mQ7w48bcpXz1FnAVw6Hij2iy9zJa+PLe2P+C3GXHX1ksPfEBMji6jTRhreG3MoBXtcmJrrqv7p7kpjCcm/+kDAZItXBueGFy7rhwqx6LUUfCD1oHWiPrPIHJST+fYrRUU4mAADuUwX47UrJB4jE7w6CrYQqofl55sPFqd6SEfgzIGSk52c1lcTaL2MBY0rVpmw==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -418,7 +418,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:9U1Kk4hnIZorvUO2n0TbYbQ+TevMx62mNZH3dojEdeogN5vqbj9dvuujnm44IWfz1ukB+CYQgTM3S+5id8ValQ/xrOrFcIOOZe0p4G+z2Ds6bWFvGr4g4FgvpAMqYo3dtNMMN06O9Pn1tNCGj2D6WCZCfqhwxywapCcsKPaI9iTWy1NwE9vqL7yGujlU3mxd2tPOH5YgAkzEOtcjlQ3+k0h89d1TSc2zG/fWnb2Xtg3tFfuyDwJHAo6iS8npAIIk6xPOXlYw8an0+TocnjDQKqvRYG3qBv6Go3lHVs3uFaLHjVZ8hjMdUyjTP8kngKYjj8HnOfxAUr6uUUPFqrXIgdlgsmJlOhi7zllcZBmQbjn5XZm0VOKTTQ/8w+r6mx4sbFqe1Xuul3zG9JnrxZuk3jSHDfQYBOr4Y5jDpESz4RVEYQhOm9dW8ZRrwQoohuN97+a9OJv0s0yr8dqljfg33EHnn0EbG3MzuN0qUS0QiXdPj2Qi34u1SnTYr4hOOGJaqOYyMGRd6WreAvsvNA==",
+          "session_string": "enc:v1:7mZsv4+B/pDTX8yYAAfCWpJyUyiaR9nbgHj3rVrDUWrl+UktpiP+HR1+hps9wyFDXkNLKEXVez6OhaoGtejSBAB6OPygJOHiQVaQbMoo2jsQLdIbZeSBYQJI1aIHxHGSwgfjEzcU5Ra7It3Pkuz8Ua53WYRu5hbIyWpmVyZFLDxc8YdedJWIyYL2q8+mskO3dFtqQ5Ll6CT1AclNKI1nbMp1bMmGRZGeLgK7Z3TAwo8WzneovTdtRIuihYlRef1eq2bKwcYZDCS+bmK8sDxpgNJPN3YnHLSUN/C6bq3vggPgf4GzO/GWafjY5GRSvjShJeBzIgxKz9r/czkD9yu41705q5AAvvaULwphpTxeVMWd8xW3hoJU9H3jsVcOUCnUyRdaxblDapuo5l4UQcmuvi9mOwsaXSSBG5GU0P2mzoKxNVX/4tPvXCyE8xLuO9rlbvFCZucfteEjSYZCB7iwzQg2vR9XKb3Z4XJdpNIpN25wf6hQ00mr637U4Tuk5CWuWDv6Dxm8VnXwPNtwyw==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -5191,8 +5191,8 @@
         "id"
       ],
       "uniques": [],
-      "ridSeq": 4,
-      "pkSeq": 4,
+      "ridSeq": 5,
+      "pkSeq": 5,
       "rows": [
         {
           "id": 1,
@@ -5249,6 +5249,20 @@
           "created_at": 1797139631,
           "decided_at": null,
           "$rid": 4
+        },
+        {
+          "id": 5,
+          "user_id": "8640564067",
+          "username": "vallkece2",
+          "full_name": "⏤͟͟͞͞𝐃𝐇𝐏𝐊 || HAZZ DEV APK BUG akun kedua",
+          "phone": "+6285318796028",
+          "status": "pending_approval",
+          "plan": null,
+          "expired": null,
+          "owner_msg_id": null,
+          "created_at": 1797295550,
+          "decided_at": null,
+          "$rid": 5
         }
       ]
     },
