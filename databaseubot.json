@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-15T08:57:47.821Z"
+    "updatedAt": "2026-12-15T08:58:14.450Z"
   },
   "tables": {
     "users": {
@@ -454,14 +454,14 @@
         "ubot_id"
       ],
       "uniques": [],
-      "ridSeq": 9,
+      "ridSeq": 10,
       "pkSeq": 0,
       "rows": [
         {
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:NOk2nOZTOdtc5p02ujW7h8l9s1lM+CeDllKMwOsFjqpAeDzL2y63vw+lbn8RiPPj5seE25GZ+M6bV72SARGnlvQfj+GSckP7cvt7WiG6W7YZuNl4VRsD3FYVcExLH6G6z6hRjq3GKcSnvwx6dd+I9kQURoJz8jHjoWmJDtHQkJU/Hk/S6YuZgMEyn8hFtmOueY74pdqslqs+Ahd0dk1XtU09v7ExSbDedB4J7J3EPO1fHuWWnbVD8XwZC/rssHJMCLi2F1tjJrh29ZJGFXfxM1t/os84yToT5ROmmOzeYXoxjv6aHu9RbjSYRQ5VSi2MwG90+5fYC11OX1OVOnD1ohxZVPxS8zh1BMEBTXvfMV0bysCHWyNLewAWVBwIs5VB2h5ZzdOBy8PEDTDkKvseluWwEAg+WmYNq5aN52aYdRvu+zFrYalT+5nElNUNnrtWPJ6YrdWI1D1feVefN4g9gxg7ibs7mo0qlda/Jd32Ak6wt5syxVjRsIGgc4Q3H+LAsJJJbVU1pVW3Mn++Dw==",
+          "session_string": "enc:v1:a0osxMzGBxA0ZMp0H0IOtxCl6MlP4g+iYU9EdiRDhsgAzz3v9aqN41fwhvnjrdYMVr7tazJSkd+FDX+liPpbnWB8wXYvVQS6UsRQP7fKpGxbnk7vyXl6WEbY5ITmkrG3DUZ3PKMJ25zmJ46HbfKsdD0rDY1gx5/weCgexcDDRqJnMDYqfTyknW0s3Gd81IAznl4q0g40RiMmc6SJeTKf7nuQgqmd3oYzXfcOqWaIK0Huacu32D4/bDZoIRiKiJ1j5vq5tm+QmLCch5S47T190qGm9c/ITxgTE3hlj3PRBAR5jgqEXXwaoFNlzLn6eI3KQDvIpMAD/Xsw4FKR+lvheQ/hcpFYO2kt2QmGmFJ0/jcBvFQTVYsldSKqS/frMEIG/RPrbhUZaESL0d7jcdKDKWscDSVSf6S9h8RzVHQ8fxihy0dWx3swYdlyENM2X90cliZbXN+mfD6YNO7weaSc6v4bJ20V9NpQq9HzLNR0Va+47mMV0mtntkSOTz5l5uJq2B8ByxFjzNmv89yplA==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -474,7 +474,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:OpeLF1XDVRZIQZaxBNy/rOEUkdfplX651DNuNMcc6BGK2iLVfqRjJ5kZrNaOoW//9H0Tsbbaep4eTUFacmLL7muhH82ICDfLN8R3WMeHV7ZCjXJbXi/aeI2919cX5hNl1vFZlP7CxUhzCQfQe15c4GhprQu2oye20hnMAvkVmGW1HajnzLZp1+QmFc4VNjynLv/NEgypraiWuIg27DvTyxniS6VkTxnhskzbBwj8cL6hTUp/Q2vwsVKawQ7MDgiv7OueYuhQNFZF6dWA809rwUz92E/vsFFpsjrmV/bYYkmLoyte0Kjs1gDVnls5ZRYyO64B7k/ENxHS4Hm9fz6rUrvwhpbLSSc/cjQ0Jx7zKJiUs3cT2LhIjBUB78A+L5JeQqZv8CcD8aJnAJuwr3OJEJbUhac/Dtl9+MlcgLoQcr23l3BMRkPAsAKkBwTjOONzfvFP6+ake5lB3siQwpicQhbUHQcWTEWHZjJ+MivFT2LkIgr1p7/K7yrPkHXy+FhLl6im3UJxvz8SMxUUWQ==",
+          "session_string": "enc:v1:iONeuczr0E+nhJ2IMBS6pPk4cxIHG22ppWPKsXvU1kNq7hshvOzK/B17113C7yJi6DgF6OaArUz/mlXnR4hCLr8MLbX3mIoUWBqcxLRywg7iGmXZBB/RBgSPkflhXe/fz7zrgr6FrU+OfsZ8K6b8S/DN6X2DKIZ0vTgG+zU9a+nA5K+IGAxA96dqoBTsK1tvXIr6BMTkSZMttq7nQI89qwVQnhpXyjXJBq4uTu7r/zQVWHE2oddyI22b20Wr4WYTC6PCzSDXJw0Jo+HB3UuuOfi1n1HEnnTfyyqmfwaNqow80MZtS9gPNPq7RxvxX7Cz4qaEAROqqA5+fpClzx4LaqfjdiNkl1pHwUdj2zJzOvrOHTy9XqZgpCl7+fhodPlmRP9DHRQ8ff0o9K05jadNSfmpkbHnc2ub0ZkDHhVOmlLTSZcnWP5XcKdAd4nqybjGJa69F9SQb7EHP/AgicQgFG1TN+sZxiQr5WZ7wKRZkh+GDT423vimuoLRrb6EpVah6IGBMETJtom5v/fVjw==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -482,6 +482,19 @@
           "total_sent": 0,
           "session_key": "a36605e14932e7db10e3f78379484fcbe5d878f3cd4b2707fcef48cce465e5cb",
           "$rid": 6
+        },
+        {
+          "ubot_id": "1647001366",
+          "owner_id": "1647001366",
+          "phone": "+6283893689239",
+          "session_string": "enc:v1:WD4nfuD2bKZvoLqXseZrpZ4B9hwEjtNRKuBcH+FtKJo9G/od8YO6X/NRos5thcSow5FOB8xjXyGOIbd22J2cTw+70QAGmc/c4MRN+TQNWeTBrtLtNqY7wtvzWwIstqFc8uAUPYFwJI7Xo/VbxUHux/GKEfN20eRLByAA3GRw2y7Pc939KsuCnSGSLAu4topFQ6VPQflunha/6PsT/ESC1Ndn1EKML0VR+N+4QrVWuNbnuuoLXbGPmooQuH+psfLO0edrAcYy3soTihcyt9oUJXPRE/QaS3eEK52S2MaYO+SfGHnwSd1iQwruWpWqNOTkrqBRs4eEW2FGgRdWEkczJYiCmfmURfqFarw3/rb83QP4+oHnpl0O3AcCfwenp+/ljlF1fZPKqbuz5ZYy+s7KvTX+mY/PlwxwdDu/3xVwD/DmkiCkRWTPTSDV645f1/RB9StOYmFPTMzy/4aivB9Ws2FyZvJ26pkNCSlnmc3u+G8x0s971oET7BaD/4rGOEH9W/vnWq91it6lXJsN3A==",
+          "status": "AKTIF",
+          "created_at": 1797325094,
+          "expired": 1799917094,
+          "last_active": null,
+          "total_sent": 0,
+          "session_key": "5baa916698a0546cb722e5012e738d1c3b3e55cea67c8379e5cabf8a72d69cd1",
+          "$rid": 10
         }
       ]
     },
