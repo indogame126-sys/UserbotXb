@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-15T07:20:16.342Z"
+    "updatedAt": "2026-12-15T08:19:03.620Z"
   },
   "tables": {
     "users": {
@@ -433,7 +433,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:iYUQPR4YZVzs2vT8nVO3qzn7pEhEaufjcmObFjwmqIy8ydLEX/OG/Oi532MEFWxEUaPgfbyL4+Th+sc8sTH2aUNCSZp7eN4VgjJl8BZ2yuv+OYrh2EXHEWis/3gBOiQXNsjaMVZ+LjVp6GbbUKY6HdHLkFj33uLtZ4qrfmpqwSFYeHR0fTrJ/SBtuD7okczoOM8uzjsymRuhvsV31Zz9sqYcM5NPC76VVU7qd2LFphya0PpmSyet7ibn8NiOKRV6qRcE2IAm11HrhX/wi2cWlxKJniRlWX4dESst9mzVUhqQ4ZGWqCyXj/8I0S6ot4kAKgfjR0Mg84jWcesybnH532ad9QvFWF5/zN13ufoZMjZJ9STy06fcAePWnCei5jNYmvTsObN3UP6FaIaNCIjmrLtOANG4ZiTlse7e5pDDL6QlxHSp9+JZeWCcTjz3o9pJTRu3t/vJwaW9E5Hbo+zNT3WAkE/M7B213Eo8RpFqXA0fhOktc32XG5HOOu5kQ+ic0YnCyfr1HoYoXJmNEg==",
+          "session_string": "enc:v1:/d7a9N3WhPmWbbHwDglz5H1ovR/SeU02bIwXcS+SWxYgYSjchVgssEAZV8MFXy/3QrJLEk9bFQcXcCb1y2UC4jWrbRFCPVKJq0/63Rwp2nnvr6lZ6/jjGo1SIm37o/tTRiuSAcf71hEzQYs4Uu0UE3eUfoYEjN17UCvAL4c2SoLHm4gyELHIsMClp251o/2C8VOzACNrK23/ooGhAxLfUnqf9sqF7D1ZDUVobMzDukaZEO/XqBocjQ5Nwhkpj8gcXB280B5yLuc4gmMnoyF0Ti+lWAuc85LwYIVWZzrxbPlFNUxTXOAJQpTTR5xZLoJkrpt8LmNMsXz1a4T6tgA57GpYIw+X0Lx1HPfoEWPUAhM3FiZYdelaK2VDPEjgD8ari5u44hRGTh/UG50Y+8wUhwi7LVKS3FJ1VcB+oIzlKdpH0dKWqi4vbfcthMRZFJjXarNyqrD/Mq4T0Brgr554BAjXOXsEtBLIA7NmvIH6YLvSBH2R5Q1LYz2KcHNoDAQf8FbGoH+5Jp31+A/ECw==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -446,7 +446,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:Cq7jfSujn/nf4QhbzSkoQp3yc/jKASt/ATL48KBRkMsSJymB8ficBPbki29X4XebW6RRW2DS/+2kqWD8Ovw3Ye70LpDkDmEHHr6oojtalLG3pOu3h2CmTxiFMlxw7j/wpptV+RaVHkFg5Owh0NcxJC2c00yxjUQfKSb+JAro18ECnmmF3erAd8RPSHC4EcfvUVlRBcSG07/es5mxIF9jwQ7nJWpBa1Hju5hmIS4jB6ioenpaM9RW5BoW+KKyDD/k+l+QOBm3BDeCKr4Lr9lbcPrwEomIL0umtsrsDMWSm7+oySo6D57eXHtWIdI3AAy+z62q3XqV5Ti269lM0PqbVHfg3icjpK7WE+aNVm77mr5EoyWhsXD1Bx6ZSxgq7pHxJo9b4/5/d60M8OzIUe5MiFW6xc6t6oRLKEHYHxjWTXHn0iEp3tHSbStBoSfH01sUDbAeG7E963GqQi1xSV3/z5inzo2m44V06w3klUdEegQBwayldzJkXEOxWpOngauXpc/+YzC4tzDClJ0u2Q==",
+          "session_string": "enc:v1:Y1AZ1s88scOsJSyM/IqFwDAQmsUTmAhv6eDpL6CwmSJOgcl/SDktRhk44X/St2oIpW6nevOhbZCTgy7xW2T1TKR5ADaPvyEikzzCMRdLQAvcP7EXHxJeznL6vuDZpfhgvX1tx7rG9jPpKILA69aQfapsiMx7E3mm1ORxk/uZr7lIMCC6vDqe2zEVSMEnu1H5YyDB5IybIG3ZgZPwA2Y3WonM9m6FReJ1jkMYASVykJysnH2Ql8UruZV0RgcmalHQnRRRLo76tdEGQLYrBUzyCb730xviEpdSdMEjY8Um61XjhFW+BxZiweAciuWnFr/xT/A/nszA4pAtms4H+yof6LbwceVIrRn872Prcw998cuuGqtg8oOTpf3VwhmWaKbJi7Rtro1wImC/S05TA6dCvfqIFzxHClZ6VlUEu17+VieiKqILsQ7947q3hnngTXRsxfyq7/hRWCyUqIIYsVeojABCCIaoErV5NUPkwST4N89b5ELmVqiJtkKM+ns3a9lCl7KTghXoF+9ZN5SGaQ==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -1229,7 +1229,7 @@
         "type"
       ],
       "uniques": [],
-      "ridSeq": 645,
+      "ridSeq": 648,
       "pkSeq": 0,
       "rows": [
         {
@@ -1239,7 +1239,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 643
+          "$rid": 646
         },
         {
           "type": "nowm",
@@ -1248,7 +1248,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 644
+          "$rid": 647
         },
         {
           "type": "reseller",
@@ -1257,7 +1257,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 645
+          "$rid": 648
         }
       ]
     },
