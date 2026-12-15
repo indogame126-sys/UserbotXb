@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-15T03:16:42.614Z"
+    "updatedAt": "2026-12-15T03:28:54.550Z"
   },
   "tables": {
     "users": {
@@ -419,7 +419,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:Ai9fHPCttdTDd0PNElbWq9kYW+OpY3REVSZ2GUTFjKUoJ+VztZJu0nHHX4togkdPUVDQg5XROLjO1rshwiivp7nUnFW/NHyAubvCFOPWD+sBY/sTiKIZfBNXh3b4U8YdPd5ec9NljRAZ0Cgm21NWAQrDk9qKVehLuCwrXaPNY4BOkrWlQu2TTtvxp2qh0pvQo9JnIawnCUN244UKQ+KLm0CwzhnfRd/IxopNeK8n9lJK99HX/ARHBxqPEE1/eF7bdU0aYPoKnqMFO/2KUtVD/f68ZVvhThI8phLN/pSKixm1s/B+748aOwL92ldez8IdBKfmDU5NQP9uvPBu9le2JpB6ytJyYfqrsLqTf+1WnKSHOWR9cswjDcGL7rKfu+27eybQcHA9rC2LPnHet3/JU1zOtS22vWf3SUczu9qRNTxOYEcdNDGQOVnABm5jPK0HH4dYvZoB58xcOynF6k0uaJYoeYdCDg7qlKWJeMQFgZmnZWfamjR1o6kI8obTJw48rtuuFYg40V5JPMlKgg==",
+          "session_string": "enc:v1:WEZ/lU339HiGMMhG3rJEmfq57n8gSpmACBUwXdhly018twOvspq/++uE0emKKjnVEPfDsODUXCC0gxgr1jTLJ9638TD0MD3KeEB1BgsJtjjMTO9mqiRRIWggt6wNT51DSzNzIkHYyAo+5kzC5U9SqvkRL/6lNC/Pej7UjgXl1aFYzlsOPj6GtMjrcsppGrpaMjUxvYJhUD3TjSRYcAQu/ll5MmLTUWzGZHaY9cOFoDzsAmwayEq6SWUv78uAhUK7RLp9ZGhsI4tDPWig/NM3SP7RVFMSt6xrv1501WuJEB73r7w7UW3zfzHfeY9Qi7X4Shy9NBYP2TVCDmJTbz1KAwqgWe2Kh3XuTaCBunlkdxkF3LXf3igEJRTof9Tz4GvewWha2JsTuSnrn0sS1U9wUnxGKe/IVDJ64xswkHIkCjYwfHjfe869/Dnpa8qjoH1powcQs/kl4RKnCn6rvLxZzkzoYlMU/JLRT2i7Dblqdnq4IVEErRLqvR1kcR1on4yd0K8sQvznIHCsyBbbWw==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -432,7 +432,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:nYVqcmE330W4Zkkvsnt6w4+SUB8+KZl3Ds1FxcKo/zHXs9VjJUsFxwn+7+qCkrILFBkNvv03OcEsda0q6wsxBQNINFzzMcWyN20yLJlufOCiTHixksPMzFmX1Fp3KRrNpLIFj/CfDuyex8fAKnkvzfXPMnaIM00MUPYyor/BxH/ZNafkGiC1AnXtLpar/e7fv5pM77pBMiOHMjNq3jCPhqazxoPHzEadgBcIpizfrup8ZrbgKqll4csJ7CSlAjy/qPUCqqzYPn2OjP8F0DLeSzO57qsu4xyDia0OioT8oUXDIhy2wUD94TvIXVSIXwcxYuavJ1hHfpEd/1yMCSPusDQswYUv/m7mThgaYG9ONXXaqA6WCF1W/wwFdHxzv8yi3YSurAHn6pEpBPhdcv4xqTRRJjxYysNDjjZher5/Z79YPW1T24xnxKx/zJ7lkPdFzgIuxMDN721ehVZYNOWD8v+1AvrmwUmBFf+SOGeKM1m8k91ZEAFAdf5s2D0h5OEjcB7aa36a16fKdCfJ8w==",
+          "session_string": "enc:v1:3cLTu5zhQ5aP9VbJ0Khq7bEwTXcp6MPFoUBPknxCLT/vSbGL1yiJNxFp0BTS/h1ZA1QmPR+npOHZd37aBZcZnLDz9opP1iMNMLS7QJb0YY17OPk2DiIoocmaA5fDwP1LyO9bF87R0TeobMv4WoxiqkNBb1GfMIHOK38Gu8F7WYVgOt3A/J2GOSal9Usst2Cvgf3iY0kg+i2jSdZ5LcN09Z3zprw0TnkxZ3AGJK0GJbkofE/3sKFTHAFqMLpgXi7SImbwXepFc2M2Cd4bH7kHMfGQRqsmnxGCuAv700H6uhA5oKOrxPUMZr+jeuCLJlwjTfMgRWjNpx8vDwtvbd32JOLBoL8dz80a3Z4va0FpUqc/0xqvIejJbYQ7AIar24gwTMYOajL/FnD6Zgsk1M/ACQVTevBez34+oKhCjqLXp/ThBfsB8zFddKvA7zACHljRUzsVghN3zBFfOAfv3ms1hElW0PvlxDnSurRZ2nM9LTQJKTTBHOxajZYYUwrQBhVHBXuWDrhr6ryfVlpjIQ==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -697,8 +697,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 54,
-      "pkSeq": 54,
+      "ridSeq": 55,
+      "pkSeq": 55,
       "rows": [
         {
           "id": 27,
@@ -951,6 +951,15 @@
           "reason": "via .addbl",
           "added_at": 1797259559,
           "$rid": 54
+        },
+        {
+          "id": 55,
+          "owner_id": "9263536600",
+          "group_id": "-1003898458531",
+          "group_title": "𝙇𝘼𝘾𝘼𝙍𝙕𝙔 𝘾𝙍𝘼𝙎𝙃 [𝙐𝙏𝘼𝙈𝘼]",
+          "reason": "via .addbl",
+          "added_at": 1797305334,
+          "$rid": 55
         }
       ]
     },
