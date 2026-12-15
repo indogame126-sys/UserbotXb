@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-15T18:26:03.104Z"
+    "updatedAt": "2026-12-15T18:47:24.363Z"
   },
   "tables": {
     "users": {
@@ -461,7 +461,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:+2q2iZL9VK0U+3rdIRdBZvyxMJTDwI+/AaRb42P1w1AWxL87F9Ew9XicCYCWPyX12+oU0eiWICXl/N64P1NjSl4NDSfs+e5KLNjUljjof+Qk4TaoOL6LWE4lxW0QbHPH/GByQibxJ39LyCBw4G5Weytf35WyMbRBFbwy1NP7YR/iUIszlwhJp9ppOZHFTsNZZHLjbDxfPcXmqd0LN6tjVFmr7qF6NZk9sz3s+4bbErNiSUSL+7/1Ylh7gmcJlLe+gTPdWBEHt3SmKRkZrIZj5aRZQoY8YiroWnhq4z9TSb+v8lzPvGvhkQAmiTynzxhoXixbxHjA7Ni6XDdwQWMmuAb8WCMR2g+sGgQYBXAOWPslmqYi1z/x9gn+orBWqRwwpSmMT7BVRgG2U1Ad9UT7uzJKGODs4ViMVGLNQXC7/QPg52qL6pvFbfofnLQzkYxfe+DLjKBix7P1eBrOQ0Z346to4RcVDkIfzD8LhKP4cScsV2GlgLCmvkuopUFr7m/SRYUxMlHaB/KV7Apbng==",
+          "session_string": "enc:v1:DfkYR3IF5hpHfcSGqgn9ZlYz2hpKmdq20ZzZ+K4/tBNihptcazRppffqAfJgnvFzO/kHuWIV4UZhW6xnW3JAZUunI6Mj+BPw5ZtO49q37AoCGB25lFrpV6tXvQFPEduP/VaEzN/aKtRiOR4qJjuveOaQdAbQLzwnKYVezKb2L7rm/otKOHLvwWulHSnl2dY++udFbWUldZn/pUD1I4+VY7WNqhk3YYnNVdWGYHBPsub+KAVclDOpIFHyQyBQkqvMPG+3re3ZD2xWBv2PFSoAA93eW8eIpCYIIryCQgLSMlSfdjYePwg5NJjrZH8qDb7aL0QyEpSWjvc4FFouyauoSwdCXpGtPoH3ObntKE1pehCXQ/RrGA9rc2JmEK49tImSVdRX4FcSZX47/duFylJyDle+qCANqCDf/Yee04uUyVpgp4SmEr6XlVWzPIXIKPVm7+yUs2HC2tH2REMwM+G3ARG/Ndlx1rBrVuhsjW7jgnhHNjmXvRKkMp7+KVcnHKoHCPIFlylaMrenOgq6AQ==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -474,7 +474,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:ySqvnaUHM5Kpyubzh3ilkq1fabuKV7OU3bqj1XKdpa432l0WuqpZ6HseqrZH8LeLvdykmOUIdTp1ZNEgbSw0KaH0/BXGwHmWfla8MKdDVJFK1QfHI4evkU2k1cPmweaEz9tGA6ePC7OqifYZJJy5Vgc85Z3Y1VVSmyvTe4moq92gLOyMfRtZRJXQblYHXKgk/V6IfVeXzspWJcQ8yAlRpj3B6JJUOno7p9TKCR/tz5Ai+bFHBrUkwMY9qe6FG3CrexB+WPYzscJL/CCrRky4esk07mpzPyQI4IdIPcnHU66v2/6jzqZPO4j8hmY8ZLGCZRP9ZsOVRUTcFZw94JaSg9BFMJbeRHBitJmYQat7eF0n7q19gdzSnIUhOWWAmxVTsXGtSTdE9uMkgj2w+WT/gZHFurcHdv8nwHGZcfRiedPlPrzRnG/bH35xCxTdIuD4+ALZhfgXxyBfNCj2VRr/Bz2hgRxHTmJ812YPRdLD7oS9GvhM+xjLlESIXc7ULIdbEBG6NlPv24P8SSY3/Q==",
+          "session_string": "enc:v1:LqRoLJRkpajW41If3h2wAWzWtKD8mD/jef52/uw2Bbe+UmYOhB59jedXPoHqK2VjGPa+exl+YSrHqsHDOs/z9kniERw7tVSltLLvYzNI9WSDk9O8VcKtj1fayjCbBuvNvQBmfp0fOKzNNUAigWsvMRlrW8uEvwogH33UjBB8kw8IwXM5Yblm6W0ZiqNM3yRcRaxJouKNK8f2aypyS4WAz3UeXxQcWHFuCsDw/PkpPuASIxpIh+m2t2UjTjs2ZyGRF0DZwfoxQcNvj2LB8eieGB0ouHhfygN7vU/aIV2o/T9twPJwY5rDrUbdI3fPUdvGYeV0WJy1ti4fJhdBbnIOvDZI0nh/29tsobU1mcOPQaHDvaV5zkBiOIm7g5XYz66fveVVdq6lSr27B2OItr6lRKx68bXeh/YliKJt6b0Kv72S+9aI5ZXcVknc8phh/R+gmxfEWr88sz+ymnZZGESHPwgZ+Jx9w+GyG3FG6R5kwFK3JKvS2ehyNK5gpvv7o412Z2J9krLWHxuAVEXaIA==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -487,7 +487,7 @@
           "ubot_id": "1647001366",
           "owner_id": "1647001366",
           "phone": "+6283893689239",
-          "session_string": "enc:v1:Xsx3GOlCyTqDSfOVMRlxJvFzxXZXrQmxZfvB3zWSlBvjxxL7ZUCbu/1javX/VRzAwfoSK1qycE4ir/o7cRFzu2F+wamxAnCXAYbMZCXT8SWrPTOgQvABHEPqmdUYoplpnibLcPboxYazggAU2W00C1UTqHg92RhuolXFQ9LOqLQGNrYFjdQHo/y66AvUSrJuC+Vw6rMDid6//bMzomXP0djVsPhe8tAqCJfi2ZbLsok/ItfXoTCOc6Jy6AYa23xujABPL9YhjDzkuI2bTQ7dqoTDHrs16RKRPdjoLBdiHkQ5EQpGc2sC8hoeU5KTfIipTi4NFUdz/2sBEF3os84XVKuhD1+rMsvyXm8uSi8luKLBoJyR7EbmtfwfMWMYEdyNLDulwhSYJ1AclOsrbA7J2a6lKJDAgkfv6v3Q+2luG8sbEKakWat2m4yEQwzqFTBDiO9vX7mrBDOcNKgTVmNlw9WC/uveNYRCmEoSbenfsBXnHPWGrBCqk22v1RH7T31tGOkikU2K9ptRWtMnzg==",
+          "session_string": "enc:v1:3T2KIkpIgb90XgUjfZkOU8kyuZhdIJ9seryQrbuqAGbAx5xkocl7hp76bNUehFaMtSS1j6TUipLI1i0V+Ssomb3T/oBJeXsZjTkHFJQpU2a03JuoQ5X5uqmtGshgpWEXTUW33Ouw44cyyTqjrUIE18tJcTe8R1q4RYn/3UjCzM7F6D/TQV9NSy2fuJ2lAQXbt4cjVX55pi6sV/IS65PeWLVmoP/JE/VHTEfS0Z/jREIgPNwB7dKLD9NNyC61gEAP3XhMk/idB/8yLlWvFcSNTv1p+oh882xI4Efj+di6MunAKJKHhx3oRFnqzsfCVJwgsJnwFQ+ldXUEqX8yeWtsImTA/y9cg+f0sZetbUP+JAL78tpYjdi2yWIsMMg9oYZw6tvUnJ6NhJLFRMOPM5k38JLB4haNwGTZvYsuJtzrxgv9Gwd6w3boB1YZUdRxccd7PuMCyYXfLF2YzFM37KF1urAHUNe4m3W0vyJRDlCMUNv8vh9QPV6ujlFlCYSw6o8w49Q5TcDAtKe43x0m5A==",
           "status": "AKTIF",
           "created_at": 1797325094,
           "expired": 1799917094,
@@ -500,7 +500,7 @@
           "ubot_id": "2039033208",
           "owner_id": "2039033208",
           "phone": "+6283109191259",
-          "session_string": "enc:v1:cdRkHhrA8FN+A2g+l9nocoxMc53pRQaUObQRKTW0rZiXX1v9TMkYOw5vgMRy/ELtACb2sDwV6dQeyI3XqHcoaRF4JVxcqcRml4htW8+4vJ5ItCVixSszSsXmhfEoyxeNW8AIWvBeQJt3WqUGmkp1Z/jTOyjtT7ezBPCPNtvxgl1UTCEYInZ2BXo+mkUVMlNMxKs8NK6FOAdG6owVwYPBu2B+3ky4j/yoqQ4ClV0gMdAOxfuygd3hv11GPUnnHb4GG2VlSuyOlA6rPejKOMsiP6++vpG2hStTT7QkeXEUjwGx+0vrI/5b+RdQsxeGZTKr/3QoVlVoAZHrRaLG1Jqb01WEdxhzIgH8SdbldiQIl0R0iqYSwJ+oXsET3Xnf8PeFTKP/54MiQ+9QVcHhqE1R7tL6WBozp1KTlYBiHKbrqngQzXvOzvP0+4yIHbHQfd6PD3f/FLP1wd5HH0DI5YX+eglU+NTjCfmZLKI/59qc5/XPSqSdpW7c5IgE6QmPRy9WG6uvmWpbz/ZuQVOzzw==",
+          "session_string": "enc:v1:YPo5S+XhlMxKdDWKXdS0HtsEsKfKs1u6OD89/M35XT9SHZI1aTNmf5VuLVYNc9Kj+BpppJ8z2wdqCQJowSwpLhwCXkcn9ERaFTS/Y86UWpBTfpnBukUR8w4DJzeH6yOdeFTAOSkUnEP6hjjjaLgLyl7384px2kY8kMAkMs5bLIrRVJ8ZumYh6ReMuP+4NwhXyKqgsVgqQKv0vceTJeEwX56XWX/d/klX/zB4XMdxAIIIgf4g1UcB97rbr57OTm6/P2fQuFoGFNPdVFLHgLYWuJX2tWipeHT2mvhQ9CK+veVe2YmMPvjfOFRiM7R1YTxusSBYrFUUUWkwx70GSzDECo+EgfAVG9QYJO1N23V10CXWGm97rvvmmf+LQxBqutWTfSqvvPzHY9fBAborjx5fjfon0zgzCfMWuORDfbD1j+qpzy5sqbeTV+9RKeP9hjaRrtwKj1bA4yxgDKR8eXteTxjlP63X+v7v5Vy7ojj4C0Rl252r0q4EXe7SXf0GiUoG+0kNHDrmis4quQFAzQ==",
           "status": "AKTIF",
           "created_at": 1797325329,
           "expired": 1799917329,
@@ -4514,7 +4514,7 @@
         "owner_id"
       ],
       "uniques": [],
-      "ridSeq": 2,
+      "ridSeq": 3,
       "pkSeq": 0,
       "rows": [
         {
@@ -4537,6 +4537,27 @@
           "auto_mode": null,
           "fail_list": "[{\"id\":\"-1003981555290\",\"title\":\"ROOM PUBLIC VORZA 2\",\"reason\":\"USER_BANNED_IN_CHANNEL UserBannedInChannelError\"},{\"id\":\"-1003966643488\",\"title\":\"DEATH HIGH\",\"reason\":\"CHAT_WRITE_FORBIDDEN ChatWriteForbiddenError\"},{\"id\":\"-1003541357039\",\"title\":\"Shop TG Number [ Chat ]\",\"reason\":\"USER_BANNED_IN_CHANNEL UserBannedInChannelError\"},{\"id\":\"-1004305520572\",\"title\":\"KΛFKΛ's userbot\",\"reason\":\"TOPIC_CLOSED TopicClosedError\"},{\"id\":\"-1004409321580\",\"title\":\"𝑲𝑼𝑹𝑽𝑶 𝑷𝑼𝑩𝑳𝑰𝑪 [𝟭]\",\"reason\":\"USER_BANNED_IN_CHANNEL UserBannedInChannelError\"},{\"id\":\"-1002112967663\",\"title\":\"Telegram Base 1\",\"reason\":\"USER_BANNED_IN_CHANNEL UserBannedInChannelError\"},{\"id\":\"-1004414875341\",\"title\":\"Society Numero ( Base )\",\"reason\":\"CHAT_WRITE_FORBIDDEN ChatWriteForbiddenError\"},{\"id\":\"-1004387518320\",\"title\":\"MARKET PLACE RYZN\",\"reason\":\"USER_BANNED_IN_CHANNEL UserBannedInChannelError\"},{\"id\":\"-1003174518414\",\"title\":\"ALL BUYER OVALIUM GHOST\",\"reason\":\"USER_BANNED_IN_CHANNEL UserBannedInChannelError\"},{\"id\":\"-1004425117545\",\"title\":\"ROOM PUBLIC VORZAA\",\"reason\":\"USER_BANNED_IN_CHANNEL UserBannedInChannelError\"},{\"id\":\"-1002245630893\",\"title\":\"Telegram Base 2\",\"reason\":\"USER_BANNED_IN_CHANNEL UserBannedInChannelError\"},{\"id\":\"-1003935215534\",\"title\":\"GB PUBLIC DANTE 1\",\"reason\":\"USER_BANNED_IN_CHANNEL UserBannedInChannelError\"},{\"id\":\"-1003911583190\",\"title\":\"𝙈𝙐𝙍𝘽𝘼𝙎𝙀 [𝙋𝙍𝙄𝙑𝘼𝙏𝙀]\",\"reason\":\"CHAT_WRITE_FORBIDDEN ChatWriteForbiddenError\"},{\"id\":\"-1004311504614\",\"title\":\"𝗔𝗟𝗟 𝗥𝗢𝗟𝗘 𝗔𝗣𝗣𝗦 𝗦𝗜𝗥𝗘𝗡𝗧𝗛𝗘𝗔𝗥𝗗\",\"reason\":\"CHAT_WRITE_FORBIDDEN ChatWriteForbiddenError\"},{\"id\":\"-1003749809794\",\"title\":\"GB REKBER AND PROMOSI FIZZSTORE\",\"reason\":\"CHAT_WRITE_FORBIDDEN ChatWriteForbiddenError\"},{\"id\":\"-1004390527676\",\"title\":\"MURSC PRIVATE XYNOXZV\",\"reason\":\"CHAT_WRITE_FORBIDDEN ChatWriteForbiddenError\"},{\"id\":\"-1004307766425\",\"title\":\"VONTRA PROJECT\",\"reason\":\"CHAT_WRITE_FORBIDDEN ChatWriteForbiddenError\"},{\"id\":\"-1004493101106\",\"title\":\"Murbase × murscript\",\"reason\":\"CHAT_WRITE_FORBIDDEN ChatWriteForbiddenError\"},{\"id\":\"-1003919643037\",\"title\":\"𝐏𝐓 𝐅𝐔𝐍𝐂 𝐗-𝐌𝐄𝐙𝐔𝐊𝐀\",\"reason\":\"CHAT_WRITE_FORBIDDEN ChatWriteForbiddenError\"},{\"id\":\"-1004422569144\",\"title\":\"ⱮԱའβԱƓ #XOXO!\",\"reason\":\"CHAT_WRITE_FORBIDDEN ChatWriteForbiddenError\"},{\"id\":\"-1003925746064\",\"title\":\"𝙊𝙉𝙄𝙓 𝘾𝙍𝘼𝙎𝙃 [ FULL UP ]\",\"reason\":\"CHAT_WRITE_FORBIDDEN ChatWriteForbiddenError\"},{\"id\":\"-1004280529779\",\"title\":\"mᥙrᑲᥲsᥱ ᥊ mᥙrsᥴrі⍴𝗍\",\"reason\":\"CHAT_WRITE_FORBIDDEN ChatWriteForbiddenError\"},{\"id\":\"-1004481866189\",\"title\":\"JB all game Insomnia\",\"reason\":\"ALLOW_PAYMENT_REQUIRED_35000 AllowPaymentRequiredError\"},{\"id\":\"-1004324073404\",\"title\":\"gℓσяу єχιтυѕ [ υтαмα ]\",\"reason\":\"CHAT_WRITE_FORBIDDEN ChatWriteForbiddenError\"},{\"id\":\"-1004487219351\",\"title\":\"𝐆𝐑𝐔𝐁 𝐔𝐒𝐄𝐑𝐁𝐎𝐓 𝐊𝐄𝐍𝐙 𝐌𝐃 𝐅𝐑𝐄𝐄\",\"reason\":\"CHAT_WRITE_FORBIDDEN ChatWriteForbiddenError\"},{\"id\":\"-1003620736458\",\"title\":\"𝙍𝘼𝘾𝙀 𝙓 𝙋𝙍𝙊𝙅𝙀𝘾𝙏 [ 𝙋𝙍𝙊𝙎𝙀𝙎 ]\",\"reason\":\"CHAT_RESTRICTED ChatRestrictedError\"},{\"id\":\"-1004293785493\",\"title\":\"room public leo\",\"reason\":\"CHAT_RESTRICTED ChatRestrictedError\"}]",
           "$rid": 2
+        },
+        {
+          "owner_id": "1647001366",
+          "src_chat": null,
+          "src_ids": null,
+          "src_kind": null,
+          "src_preview": null,
+          "quote_ref": null,
+          "quote_msg": null,
+          "quote_title": null,
+          "quote_link": null,
+          "quote_text": null,
+          "delay_sec": 3,
+          "interval_min": 5,
+          "auto": 0,
+          "status_chat": null,
+          "last_run": 1797360444,
+          "rounds": 1,
+          "auto_mode": null,
+          "fail_list": null,
+          "$rid": 3
         }
       ]
     },
