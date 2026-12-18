@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-18T02:45:00.781Z"
+    "updatedAt": "2026-12-18T02:45:13.954Z"
   },
   "tables": {
     "users": {
@@ -461,7 +461,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:3xV6AFEc8ptwAu42chJnlHVwkvwuygXrPd0gpwn6uPUkIWKsR2o/8tSVw/E+6FS6/va6Q0YwfSlhj+sr2tkEJcawqSg+Ui/6hndubyw+SsGiW8y4WFdtFMeta3E0a68k9MP2STngGLwwDi/W56ar0CfdCSZBJdDWErY9aKYLswq9tGwV9OpS8tqADIaeWvI2rH633mQWQ3tNOgb1+ai3OYF5QhpEUKVuBa9N4bCKww2/ZdvIi7VoO+r2R8U2uDREdPUlOq3fmBRh5t4U+HJfdB93cbYsMBObVeNK+B0Ve664nzPsS/0oRQC9ZeeVVTkId+wyBMHFFZ7xAK1DA+3naX5ngCPY7IJIPRf89oUN5G6B6KdGF9SxUiU2v/0l2gq6s5sesKs6+rP/RyZUZ4rzbjr+/ZtOLuOhMe29t5IUicE5UOUQygRJh2y8PQdroFsQLbtCVJyQ/2VdyW5Fjc8h2czWJU7DSLXQ2IznnUXwl8+CnnfVJlZRXwCdDvxP7/hG9LOLvM5IWxf/In/9Kg==",
+          "session_string": "enc:v1:JfZFCrptswfWKEGYHCXRRbtoc3mEHvgK9KXj4pl4wxjKI+tpdmty2MalTBOj5RPXspYe9YbQrT3C1uajIPnlKSYryyHO4CVt0uqTg8zm0LRYkRJ8xyKO6KRAiTFfzEKGk2lcBxXdIFTpozLCCy/5Xl2yj/Q7stg2wJUHCWWDICRu9zQtNg3xa+M8aS4pWXcGqV/cj88EpwDnxyKUmu3p5qiKmel04wC0tZFwZCY4uYxWklLBtQHXx5S+D1ZY1+n62CKm/nq/H8yUWXrEn6SH2Xjj6bDz+ArggZs140iiQRqHHkjlMMxsAIFQceh8fnRBvB2AUI/qfFMC1FZDfTfBnkyt55DVJa8n0OnSD9il1O/r5Q5boEiEq0Xozl2tLEQCZYkTM89vCXTLS5B4VVvI9NMVx/OvcZpGBdiIgcWP16MWOdsP/j/D5cT0eFtR3pqXmqocY0hrtfEK8hte0f+uFEOrumhQSGA4Md3LP03viewl8k/XTXIn7t+qwnRIV5/cznZArhDmzisGQCsmbA==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -474,7 +474,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:+aTR7E87dkY8yTRAL/KgCZ/UB9WS/FOj0BPkie3dqlJg9hy7CfLpeB9HiWRWQDZaujP79jBYHWITpbXZ09+/y9JrdJXKQ18krNUa0pvOWN5b1DI3K0SNGRx5OlArjEsW6fUDR+IyTusCpxd1x4Jnn7oFxDTWMSeeAUff9AywwXeZwF0tD20cK8busisqm4WT5gLN6fgB/T/Q8M58S2sLC+O1hzXqfZHEGSTi2/n+rC0+iqp7LMvmUJfTdQiV7VptAFm0kvpNIA4lVtpWffNxpuJ+ioyvLG2hBggxfHZL6Tadni+4ncRPd6FfwlNcmH4Re1K3WXOkltx2m03CjjkMI05BIQuFrCjR18rVHHDr6RNQCRvqugsnEoPO7duq7tuvwodTRE5T3V/kxCbptaMkEdk2j2/LINbfzoQK2bDDf/sCzhG0vVi7ap5U4tIwQZ7UUyG2RuUOHusR7wahTU+xyDZ+/ry3GyG7uX0zZxhb4u5rRMD22XBvcs5rFJAUsS6uxUO8vjaMDQOd6hqSMA==",
+          "session_string": "enc:v1:9mrV0TPrWXoqTF6ZURz85LRsrOG0pNC9C1yeZbGuajViw7saP3D6cyDFmyg87Np2aYwKKLhWqNusNpNPjsBz1LAR/NSzoCLtsDj4re2BE+kCJFeW4A7l8yLqD9kQcuMRaEXgcV/lcepOgz7ti088bxgrzmPdxXLaZG33d7M1zLsS2s/zZk9u+21gDvb4ltaec4nAqJsMnXr33uyudOByeUc53HmknkxaLt0BPGgXQiVWeITebYhBTJsC+9yrsx0pYLTi9jsoQmBJClb4YO/FeOb2bl9N/siIXBM5wsnxYlRT0NS+81OZ1Uktb6lfRi2aom6pC2GJDnpV5xae48DHNU8CGZRyd06ttbojBb2/ERY3KiWvxinnaPLrn/iIHcJpOBacpGpPcZXsYsJVVXgo14QftofAY9KIwoukRHOnLEIMA+J+07MTHwoxfKzPe8r8FqczuhAOzDHccyR2Q/B/xiSWTajq98qYvwST9zYO7DPQ+TUNWTFQVEYLaUZJ6oPCy0N6fAIZMcZs1Zewiw==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -487,7 +487,7 @@
           "ubot_id": "2039033208",
           "owner_id": "2039033208",
           "phone": "+6283109191259",
-          "session_string": "enc:v1:q3FeBnUKy/kv/msS+u0vzxB2jd/DkSLEIHZvp2D3O2c8+68LkpsD8VW8i6h+1Szg6SlsVIjrd0T0CH4EnczT3p61zbzScqVTUW+hZxDZmXoUi95IKCjauTJRVcX5e06rbxSlVqNTNs4qZaZlqKCCQGBevcyZ2gXEnZZYl56t3clKbX3Q6vGw9v3HaCJIdia65t9KFMNIwe4OlezctuwgDFAWv3DjNQ5l3VW1hqLmJealCgOoU/qtGmFLmljdpnHlnEofdfx8zYTo2mwHX9JKzBYIikVT966ASXiyjR6Z7qdKRfaq5CDOAF+SziCHcVCGbZURRndLIk/a8r4UES+hBF6h3rdBtoUuedUXlvf3TgCuaVEMZWeOVhQeYlY8mtxcq3l63/wX8jrjD+nx8ToD7bEPqSU4+dt1pi0+gua47pTwSXMc8/lFc/ai0RiNDTLHFE9YDs/sxTUaUX+4bR4F5fMmFhM1LEJC1Byc5cSDvmE5ftnBzaOe1dHBYTMJvmfGILuG6nnxjw8fw+PKdQ==",
+          "session_string": "enc:v1:Rbo9ZfD8QgValGzm+bL69x/n4aw0P5xmdoVqgeWT8mNcWQyNbiGnXntYRskV4tmYWp1Abm2vvGieqiv2kYXoA4VABLDkYygCXbs+lKE6Hvuqb/PeQ+2DdjLoh6145lmsXhTjsn2KPwq9z0D1XW3JH01y/9wxD9FIKzydVsPIFznyDRlBUl5rtFQ8pI5pRXfABpLp5ERcnKs4BLzk/EjnP1ee7DErtJ0WRxiLEu6FO0sJN0cQXFTYwAzGkHq2a1YuXWAneG696qdGRCQBkSfueIZrfzMBL3XT90MphiZCDC1Mja0SoG6VtfzqsZwI/HTU+a0dKecZB1POoBnZ3OBMjw5qz7RZ98bZof2UZYvPe5/X7yGznLSzuZhl6IUBMani+vtyh98uEhqTWkGYg3a+NxdT7Zbp1nqz623BFbU9WeUIHgeuHu4iW/4vw+rNFX2p54+tzVzAq6CvjvlC/MM2zqdrnFbHVWTSAZB2ickYyT9pm9HPR8B1YbCIWJRDCbpGWVBPksVIQbmy0Kkb5g==",
           "status": "AKTIF",
           "created_at": 1797325329,
           "expired": 1799917329,
@@ -4954,7 +4954,7 @@
           "chat_id": "-1003739791557",
           "feat": "inl",
           "on_": 1,
-          "removed": 42,
+          "removed": 43,
           "$rid": 3
         },
         {
