@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-19T23:56:30.448Z"
+    "updatedAt": "2026-12-19T23:57:24.234Z"
   },
   "tables": {
     "users": {
@@ -475,7 +475,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:UI2mEQx69xgz5rOZQ5z4W5B8/+kKV5hmt4zqOXVbAMkzcDATEaGffXDuNelnh0IH7oenvLOdLpxfAS0SukePgheCer7fQCmUtSnaYEEhbfk/CiRYHcN5aAri3KT9QlbsOXtlyR6cF5fUs5DKsDeMTEqqEdVpyLn8pRBdlesOOQhOAHZatMNPDHMTpxHHrKqqve8qoGKUE2MEwSmMx+Xs+ywNdejUzV9JERKQ0lcNbnJKY2h6MN73ZN4umuFhkC+fvwicxHZohvKBcbl7OLzypf56FMLhojBFPp+v5pzFbRIqrHFeU6DerKlv2BZH+koeMCnQCaECjHStDX309McE5SyZFB54tQvu/yDNaRIfGiFv24sZpdYt/xvsRB/OTwKrSX6w5Feg7dXu4UAUAbEVNZ+1ckXaqhSpAT8jvnLoHSaNepYxZI20fferMZu6+0Mja8TBEvM0WVCSTt3V8PWW0ub38h6ZKoW5ZKJcnBaFdAb7sAEJ1+DxE3XJqvggrjQgPn5SO80KyR4Bl7dzkw==",
+          "session_string": "enc:v1:FY7WAEgKRJNpHtV1OJgMJ8//4VrVO6te7K6d8sHvuttsqPfYpuxUufQhpOX8VgwMLqtQs7+ybvbnQ4M/YjCmFqqkzkKLmzJ+r+KUs8HUMRt3qiHWOuEApx8jtdZQxPly73Q0LkKNotEAVGhzm91GPeh0AZrBaNz473aMvnIEGMqQG497c18Iv482aqF5vAc2uNp1cZt4+pAiFIs2Wv3y7tG025zcML/o/eOKyh4r3MzQpV6txFkyZw2b4lhnhwRJJPO3xh6eGVf8P4Nb4L3gny3JUzxwzk0cx72tCZqbXxO1w9lTF+sVpUGF5SE4YQw+fxMSNHN78Nq/TMuQNpoe3tslhRcy/BnqyyLkVEtzDWhXaaSDMHvp2Lc2F9oVas6wH5S2jHEkLtq4+56A/Vv5GTfWkmykPfcqG4Yk7TUWhOCFgFGiVcuajLeUkDjxz78pLzhDFvKXeaB5Xb3zQEFEOy66gJxypgBmgoxRSXXWV+ULa3FGjt4opSQ+nPf32UJxbOZ/zJb6Mx6URQpesA==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -488,7 +488,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:GCW3QiRItifFjclR43lByG1SmrgBkT3otBjtd6YDYhCiTikucNuWs1iEKgXPaiSqbe0a2Mn3EzGzV/W4LMS+gtcC0/suU2rNFYEt+8XAsEcRaDgJwiLmZt+aB0uM1UqLs4KTuiRZBx/dXMg5cTzyaNyG2xLI1jk5A4F00xqZdNKKSHR/WBeqlKLSzaE8wMYMM5XhAtYRaCjJCXCY9aNtUBcsU1PXHzh/WLAj9Se4LcpKcP4QsK3PeiXmAsMJjwAN8ZGNOFn8EugfOnvGTbn3EYRhzbAVU89JanRJXKy3ribPtI/X7LjcLx7UR/tMfwPWG2948unE+iLLkusP0S2lDrWJ6LGPHPfkh37dhXeaMHorLMyUgCjddqqT8uUoiMi5LUWSP4gaUN+XfLXZfhRnHJqB+BInm/LfaM4E0h5uLn2y9ahsgaFUZ4zpJwt8l+7T3RRfNrnhMN3xGuF2xmw0Htlk1WQvOpnZT3o/1Q6xvpGNFmFxUNcLWioLtB9kCg+PZjcBt8FjZ8SFvUprdg==",
+          "session_string": "enc:v1:2NivPam1ExJbzHblPCZWLD90tLNQFYXTZTMT/X3UxdqtYV0EkLfsVcoBao8CGcvIaJsS67TXMIwQp8wcGvdg1PgacSzTBirAl83iYchQS+djuwO0v1yuq0bcSlVN1PKWUQrDnzg8FWehOhcr4VH0wWwEEi8JtfjuDgssJx6IeEd/vn60ToX/1cgzevGc/m2Ypk1RrfQpA6SflHXEFnisCKD3+snJr//1ROhj8pgP9Bjx/2TJD3t8eTlY1V1vEVjggikW4UcUqiloor+TicNPlb41W8llrSfIvbj523twZcKC/A2e0GoacRDX7D7IXGMuKZZ36S/7j+SvRHux2ALXBK3Pbujoh4E8TAHIHwB5dAcVy+ryjGZPFJcMgr1SK2SK49l1EsLodpVMmThU3bT+kyfU/dfDE86JJrd4m+u9gzG2G4HPRfcKe/rH3pJu4ryYPH93VKTsKuopZPkPdsecKwuATb7yx9y3lVnlyulgUiEM20JYZkhOPkcxTUA544F/sYBD3pcE53JPFdVjFA==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -501,7 +501,7 @@
           "ubot_id": "2039033208",
           "owner_id": "2039033208",
           "phone": "+6283109191259",
-          "session_string": "enc:v1:+sOAAhun5wQ2uVfO/8PdnzXI/s0Mc6kJfBR3d6brADE3mmrZ/qaiMNYORfFZz9/a/HCr3ZZfWVmEVW2PJOAsWtyQWg6uDKjqHy0A1VqMQmwSfaFIgQ3jsmOTLnoFBWcLCOk03+aQWUl5iHs3xzpjbIsxIbatxWpay2UfWy5T2NqxH6J5hEun5RR5OxxvE7xTygbLOUjwpUhOA32s4TXu6Wukla7/StoP1CYyXYPclhYNM+SuGlJEeZsKBGo3EUGeYP63PzIfPStwhOqob4Da21lk8ozTQGDRKfOLnCHAY0AGjImzFFU07mpbSArCDQQIl+wulWU27Sx5vbnySyyEQvOsWXvvObLhlAb18dZ+6KQ46gOeNEZHxyHi5eHlbE8sg4fe2jhhcbf6z3qdvivOeBAYaMn6HvoWEoT5bO7Uchxe6cKXneURAtQjTA2GvbPKKgUakptSTKsUnGBnTpMVmnj8rNbh25I9x6KKrN9ICf0qvGZXb4/7XKxUvO9tcTQ6OBKTCgENf4qFTIqOuA==",
+          "session_string": "enc:v1:hpPrYp/+ZTjHAMhBoUGBlKoTa0sYlXKDEqVtirE+h5pnzn4UCsdzVhP4FpI0sp3jJTBJViqkgmPuRF6DCTDdLOIsLnWT42uAgdl75BqTjJWmPgNsIQlnvxh6dnDhRi0CSGkjQ13bqmUaCdfJc5smafCrrFhpSvxlsBcTnKN6dn/bAnV2vDwkTrY3hTiiJmXIoq+ziwJpVIk8H7gDEeLjOeK+XIyCJBSddPkTUh885ImAa08U/GsBDKkmMl3M4Vuwxr2Z+UTc7zBPv2RBTQAry85VG6mMqV5abynuKtLa+XiJ7AmdXmQ4iBpWqrYs0hr27DMLo7MOHmDNBvNb+8IgmSqV0v67tKxzt2ThU0R2pvCrr0X6TB9yoOnIWUgK5aJcrSLwieqqHkJIXZsQWATZIdB3wSznEEb7q7SbhM7HTZiynD1am6jGancITvw2MUWbTnZqZAgyaDntlA6eroOy9y49pOxh/Rt+s92fp2c9waZOjTaasdL+28WvS9FFxVk77b2xkqOhiRnGEgquiw==",
           "status": "AKTIF",
           "created_at": 1797325329,
           "expired": 1799917329,
@@ -4799,7 +4799,7 @@
         "theme"
       ],
       "uniques": [],
-      "ridSeq": 2,
+      "ridSeq": 3,
       "pkSeq": 0,
       "rows": [
         {
@@ -4831,6 +4831,21 @@
           "last_daily": "",
           "data": "{\"bag\":[],\"voucher\":0,\"exp_boost\":0,\"rp_boost\":0}",
           "$rid": 2
+        },
+        {
+          "owner_id": "8063567723",
+          "user_id": "8063567723",
+          "theme": "sg",
+          "name": "𝐄𝐕𝐑 || 𝐑𝐲𝐮𝐮𝐮𝐓𝐳𝐲𝐲 [ 𝐀𝐊𝐓𝐈𝐅 𝐓𝐀𝐍𝐆𝐆𝐀𝐋 𝟐𝟓 ]",
+          "exp": 0,
+          "rp": 0,
+          "win": 0,
+          "lose": 0,
+          "last_train": 0,
+          "last_match": 0,
+          "last_daily": "",
+          "data": "{\"bag\":[],\"voucher\":0,\"exp_boost\":0,\"rp_boost\":0}",
+          "$rid": 3
         }
       ]
     },
