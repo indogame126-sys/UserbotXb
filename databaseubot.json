@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-19T19:33:26.723Z"
+    "updatedAt": "2026-12-19T19:35:45.856Z"
   },
   "tables": {
     "users": {
@@ -475,7 +475,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:uv/egxH/3hp0wShDXQJTWx6rj+tQYgjbE2gVH1Ju3EqLZdmwXm6sJbkfeFBGfXMQlm8dyx95QDuowzc73GhjZTeGCeY98LV6HzC4Md4DplgspG+/tmjem6f9q5mPJa5es2+wwCMhEH2F7Y4XJMeeunpnOqV1kTZT07Hc42sPd89iVfa87/SDZgOPYenacPXEUE1ODEQ2RAaHleNnJjaGIqOwi444gl0SEep4xQYER1QrFnzX8DKOvd9NkvE48Bkq8cyDI0svP0wH75YSGXTCg6KdeDGV7Ml0l2qTkHgDSoy/r1dKzTSqcChjW6ONvzGcUS4xvHlM/ipavkl0B1/wI4KwfdXbcs/ej6U4+pFTsPlFhH90SSA6YCvQPkwPLbIulsdQf9CYpD6KrCDsmtEjIWYvs2jZS5O1VQOTuFK5OXXYcfWZ/LCjD2QJriWj9ExfjNIpdbotIMEeyvdRurlO+6gtVrOZ1cJjnQYsFd5uPF2gqiV0MtNxd+L+i/Gu5AFpWAxlFTYwbZReuy2MrA==",
+          "session_string": "enc:v1:/3+gAnsYP3Muu7da9+WbM5XDHyClA3+XDbuEoDC5QwR8GmNyJYqw1buqKaIO9lFfaF47SuXsX4Tw7ZcWtS2UKnxtPFrZJYvsCOxFBY50yzckc6THdu/axf02cN4/JjGVo0qjZga96X6pYKD29vPG/W3LarGNs/M1L/1hGnH/xaoa0GBC69h4PG6vKkZ/h2Gyjz2DyUguMtzuI4Et+uc3pkUi0kwoPPv5s0LRW/D96nLm4UDElgSFW0vNWZHiHf9fRwgJEwQZWN/68SlUXK621HeyvST0qfsXdaSPtavfMXAA10oUzRM2mF1GFNROOCcKyWFLb4+iAudEPuHYgYCsinf8+IN+d+HhH+iul088qoGfuuDPmmklOQgZoaeyBZzaxhZDp/9nvBznfNrmIgyweBPx1R8varwsfax5a5j+iMyb0KpyNhszHAMos2J6jGR59U3ZCxm0yNtHd1zWJRAoyjeVXxP5bKdCsOtuUwoWTKEa0fIrDT2Zam0c5y9b5UaSOyqxhmMP+sJtwHBQ3g==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -488,7 +488,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:VtZtdPZyrCpveTB7HBXlsHZLMrpoYjfZ1CS5w5PWnY6CYvx04qI982meO5nVYZp8uaFwwhEX0kNaRbDtqKX3B8GVDaGWHAy6HzJoV6v3ix7xejqKk6j/IqaC4zZBucoKSYIDUwgr8z0OCr51nDtATweQrZMoLoJt5RqL/rs0n3BVnoY5wuHiRtmQGbOvX+8w/Z3vPGvNoAkn+52zIeMAnfnSmUGKSEMLBaPoRMXy7fOl3Ov0SQj6tQ4x+RteHLqf4y1VQVEcEyjU5rBtmI+4PKjmzkfjjncWK8oV3l4ucEDpMNaRzwXFtsipt0T/D+MDKdIcbg4xbyOy45+t4LGI3pz3tTLWjHDUYxwwzdK6KajWgYCVSSZbPR5kj0KmL44Xx1KzIzCj+tD9I+kH401mq3PBg4NO/rQjD3JGKeM5qHn4IGqq0n+MEdtOPm6czE9ZvxZxn36DJRZbH9OGWP3se7GWwrMLhpTM5VzrT7F6d1SpPtyoQAjRNuplBvsH0qyW7KQUP2h251xkxEL/8g==",
+          "session_string": "enc:v1:y9pCerJ6d7+UiOyE9j1PlpEwTYZItqByJ8mn0eC8hrBQYRh/yZBkaFnkTsCQFabCV2f5z3iqMoEwW1MBawm8iegLyiEeXN9Xdh3NhbiEip7eU4uJTVCMri6iNlLk5I4guyWd64VXLU11VsoyTMvxhj0hKKqToapop1DFfEoHAQTwLmtm0CHEpNqNVoLStjLf6gVbr/HTbR4/o+J0QrBE+3ZDXDal7gLoEyAYZjgZa7Pg8dUCpZS1pEDCvZj4THRBrl5j4v9le9UbMyQPEZos7DGkVHce8UlBFeDO8p+lBAJ3svyeUuPqzsj3sK3bsCrSB06qjvfc3T+/TuROJwhrQ2iXb2HXu0c+18xwRJOar0ILPk1gWKSlo5j6CNCAyE/mko6Kvh0U5KzckOsQPJkbVc+Lvz2s+fXI8/EMi6TMDYHxDVMnNYCBV7AmEPgDWhTzddoq9gnR02Vru6bZZSq6JkiDHCBKdmrJTW+vDkpQGpDMpaqDtT3PzX6pcso3RsLcsftBKLlSKiZCb6iMUA==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -501,7 +501,7 @@
           "ubot_id": "2039033208",
           "owner_id": "2039033208",
           "phone": "+6283109191259",
-          "session_string": "enc:v1:m8KpHy6wknRnPTNdcHWUFB3JfwZHEDHTGWE9ElZeTCodCINYGQX5w0r+FSnigm8rNtY1+PSapKd2C22jh7VK0ExXYR44uCpA3PrZ5Ekh3LEFN5+7itSW0O34G55nRTnIxJvNzZQOSq7ZW1yWPwwhe7uq4JMrHxcIqikkGibuKjdgfTu7OcY8qH5RUkHNzCiCtnf1MgKRlGWpHIujZhhuZEfpRp0RRmk98RaqYIo7ZGyUi8MX9Kezl7T1vC5aFVGbkIpjv2FMB7OyEe90XOfgQKRO1TTOpEa0duwjyNQFoTAXJQrhob6Lmrph2aEHif4O7Kd4ZR/Q/t9dXfJGvQYXvFTFXdlKVfoq6R33z4YR/QylQ/bkj2lgW+Rmll37yZJKUr/R47ZayPmpJ3K/NF9FcyHSAk+04oxewbfUyRyBo5yy1lRoqUVVP9+6XOpx9BqDV0TRLcaC6R+H85CHfq2z/d3EPkMgy+0p1KkxSKhrk63nj4Y6RMpFOTHTXoxkT9cOhR2Tijb3cFrjLlAcfA==",
+          "session_string": "enc:v1:0aRi42G36BYXfpZz/FS4QmZPs6H9tCoNXbt+N6C4MVS7dOOc9RAWxLz1WaGLr4J/9IxUqDmj1KAUPNKGUFxVCpboTXHRDq/3+NaEoyPpTth5heKj2+oKoRDIjbZ13Il+/yGjBf2VaHe4rfm1vfIdC/U4yj6hpckGSP4vzgb/mGVJMlsIdOTpLKa30CV4X8lT27eZHRIzBk1aWrfMWuafVt0Ewo1zpjPDQxdYZJG87veE4V6Rfg3Gc6LsjMr9Qec4C7Yq0pvmcovwsOn+biu34g/O9i5ZAYYG6m9PemIWnCqkB+ptHJoYiKVlYVX2CfcdiJLYckmRHkn3vkgea/fmHZJcsczdyDC9j+U2VXLWtvDm8zc6/4OeXjB5hscoJ3rKPQ0KI+MgrJ/9EVbnpr35ycYTgjcvNkNpF/nIRiNqcp9WByMIe5ccIxMHNMiGaunFblwxL0K3WVIGv/HXmII17zMxRC6TF0cngvm8tD5/setiAb/j4cTgY43QHHNlUvsdEqoFG6HLrQ/kb7G7eA==",
           "status": "AKTIF",
           "created_at": 1797325329,
           "expired": 1799917329,
@@ -766,8 +766,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 58,
-      "pkSeq": 58,
+      "ridSeq": 59,
+      "pkSeq": 59,
       "rows": [
         {
           "id": 27,
@@ -1056,6 +1056,15 @@
           "reason": "via .addbl",
           "added_at": 1797708345,
           "$rid": 58
+        },
+        {
+          "id": 59,
+          "owner_id": "8063567723",
+          "group_id": "-1005886041790",
+          "group_title": "5 4 3 — HardCore Satanic",
+          "reason": "via .addbl",
+          "added_at": 1797708945,
+          "$rid": 59
         }
       ]
     },
