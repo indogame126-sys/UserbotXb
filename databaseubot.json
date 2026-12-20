@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-20T07:51:38.483Z"
+    "updatedAt": "2026-12-20T08:04:10.214Z"
   },
   "tables": {
     "users": {
@@ -475,7 +475,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:Df4NO1IxOWcLGk1tQBIKLgK9+SU9Wfa8P37PDZ0DrfpJDHdcRhIUap61mC8lO65Oe6vKQsS8sAljq48VfKPlzAthBRSm/lSsbf6+zJwa6HrQsO24ZAgLzzZ4LAmhLX2RcQalLz2o/95HejM1gflsN2AOZHCWfWMY6X8Ka+7J2kFxVCxCkGk/PrOzphRVgb6lqotrI5t92BPwNDUh1dAt784aYUymQxICQ22FnrLv0CctzQTm1TWBcuCNKCbFWCULnR4bzXZFdgqFjqGLaJYfhsTNGaG4HNfH6VMrUXFocFvb2cg7I5HvJhK6tffBBaNpm0/ltXMB00ooJYCwq2u032UP4k2hrg5MVn0B12QSqFDq3qxv3CEuZnawex1xocNaKpjBgLAc/wb3uh8vu2shL6aJxjteeTZT0RA8dB/6MxmfrOc6paUW8FyVrSEqSRBGyoGvAibBTeijLd021phY1e8wRXqXEsJQhDIqMiLG1EvGkT+HNZg3+QJF9JgxSRrCzfkonzVSdTtfZEkwiA==",
+          "session_string": "enc:v1:2/U4U2XmAxZlVNPptp+VEozmcb9HmkbR9pVAsj2vvVbJ3w5Pb8XdO6M8Pj1fX0Xuql/bI8DCj/DODtNKiAp+YpoBlE7bnvvQWKKPQ9K+PO2k6kraYl9b79dQ4PGhazLr5aiYqPO26WGWxSsRtBUp/gVpAHfzkD46WMy0wGayC+qhK9Jb44ObSk9TxFs/TOwhydFqoc8wtBBD2EBYPmoSU8GxC743S50i0Ls9mOIpPK/TFA/855ibZD1n2dkzJlM5/T/ty73eG1+3xDDPbM3mqgi5FbnMkcet80719BkxC2j7YArkZir7u8a8BkiEumu79Y/wLAh/iknNIKFkXWtffQnSDDuuJbH9KwDXA6TS0j0hHaprxhuWtg8+deuJZWjuyEezRVCNGGs6p4dJS0i9o6ZL7XhYqgX3d76rZiVFHX9zjEZ9J3gIgOCEhgZbuAzGHSrr7mu0UXS2qnN/wJd57rLhumLeg1UwJ78PM6Kx257A7hT9j2mwMeibAQixonJBH8brSyGirZkmKOuYVw==",
           "status": "AKTIF",
           "created_at": 1796767901,
           "expired": 1799359901,
@@ -488,7 +488,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:jCk9//efzf47vKEblOmTQI63IXfzzxo5CFp9JEfcUJqiRdt5wCeSI4umz93DTA+9vsFfHjw+3+vWoqkG4WeJT8Y5jHEO0bU0qmoIaa0bhWm694mma9YJR/gtN7GbtbJ5Tu5TS2UcZ5Cwn2MTQvKmuaPeKoyUnAM+Ia95BUQRDLCxWcFqdURudhsah556QOWxg8mCtYu1oSSb0gFaEIhe2JvFOcDU2lsP0R3fVh2oDDxcHeXXNojGfuMA+MZA2jWNE4q6d7y/jQJBM3qn8s/8xMWZ3VasY/+p8o2R3OUWIsn1P4AJ9xAHl4O6FRY768MQij3Na2GaYEq/wb8anoFHynKJ6ZPIVfTsULKqj/h+pCusiTw/VGD1hatNU1t8UYvUeUDDTKTvGrW/qwHbF4MklIr8y70fIaHucrOM9vy1wpG709zQzqrw7P/qR6SM/1XXXz4PHJdGDqbm0w8Ga26cW0eUR0UOZP8zOoupfzLbeq/7p+TYC6p3U48dyZuOyO+y4Hl0ESzaP8A6C66jHQ==",
+          "session_string": "enc:v1:yTA4kjMLv0CXzdn/pWExAYrXn8ls0VenqW7ibMWQyzk8HTY0WOHEoS/mxWtq5mLqODyQesbaLmR2x9ABzUE6Hw1tvvl8XmYFgk8RWl54vHtO5HV3YqxSGi76Fgw/UonwnosH3R1Z9iAP5dZIrnm/YDhIB8ewEl8oC8sWSDdpgq0yFQh2k9IV708CkC0Aj+VnAZj/DBRMPLSvLtrp+vYQl0fNyDZV3Bf8iILiJQw9jsnjp0VpjPg1m/lMv9P81IBiZJUJKbziMyHKmjx1bbEpDGGhF2+hv6fLMK7FZGFVvUnyXFM9//3POV1m8lupDmABChWidWlRi/QoLUzMnx/p52DSDbmd7UT4QmuLNDXkCBYhpiZ1sHpORelkyDAe7TTS813hRAsb7UtTANhl9lNt7TZxePfqHiswx851Mz3CIn5+h7Vv2SC6hHHc22GfAXtkOchtmjOz4PpheijGXDgSvJAxEJcYbqxjfUcO3sgNWMq7DxTKjbNa/dHtHcFNbGala26tcSGu39BS04V2iw==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -501,7 +501,7 @@
           "ubot_id": "2039033208",
           "owner_id": "2039033208",
           "phone": "+6283109191259",
-          "session_string": "enc:v1:eih/uxuMRiv/0y3rvZ5tHbjahYeFXGUUAraVbN/IDfpyJuYQEyZTofj0RSk2P27KE9L+/bdtfyPObxf39tYhIMpbRCC5h3/FvDAXPhYQzcbZiohM7zqkWPItnbUdIg/RJy/3HGelAOLNY5o/i8HnSS67Mrz6EP6/PGtpQSLT1+0KOcGOh9x9LRVsIyCVUjkjtRSQMOUo2lwMltkMIcRm1agazTkjqK+fdejzaIVn71WLg66KSEzKZsnmZtkoUu1TmoKfNi8Lv2hrQjjS881fIbilgLAiwtbPit3Fws+ldIfhpYo1MAMxBIU58evsjRN3t0YyqhJ4fMFfaqYpQA0h9543lg4TO48AX3qbnBVj9SZRV2wPjoOsrapJjowODbY1Xh8AXd3B62LMPoT80NjFmCMjR0zu7No3k/SzJtOdsDxWY3ErpJAIWjnzKd2sjw7+Gqui2rxp+4wbwS3gFEgVPBFtiWeiiR0NLhDYx/ildJ0cklqoUXv4J5feKzvFPUxVSuh+Q8uzywEbvH6N9A==",
+          "session_string": "enc:v1:ibacg2siQsrmFCncTWFT2nj+zqu+L41yHXKnaLNr4MqMujgAwkYAeDMerNt416pTbI6a11UU2ipxpBmoEqBPHNrmWKtKXucawydUupaziHOFPzV/zReXV47z/1pI2htQlQ1zsAB6luImOLaJCtmI32CRKRMWlCnwRrmcS9klfVaKSM2Nf21Duy5ElkMrQBJVqYENBys4W6VpY7Y84xG21j+3xUphr387yGbzJVawFx4jbMdt1s2LLKyWbO6TO4kxkp3G5Kv010+AZuWJl0wu6znRBF+igB7b6lhTaPcGEVMSI5QP1j6w2aVLeobTsuxs4jKw+5CcmsOXeFf4w0XfJvE9vrEkLseelSuWqy7SWK3mD/d4CRp4HA7VZatVfRnk9EFkpGtus3wfHv6h1g3Y/nwqTAKE9K9uvXNXAm6wSJhldzYHoKE4luc3c9oGmD8cFa0V72xVmlPclZLLV3y2JC082ZcrEWkI3ZnZwu/iHld6IeUYpf7PZDMJObEz0qVqU6KP/Ss4XR/pSJQYZA==",
           "status": "AKTIF",
           "created_at": 1797325329,
           "expired": 1799917329,
@@ -1329,7 +1329,7 @@
         "type"
       ],
       "uniques": [],
-      "ridSeq": 963,
+      "ridSeq": 966,
       "pkSeq": 0,
       "rows": [
         {
@@ -1339,7 +1339,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 961
+          "$rid": 964
         },
         {
           "type": "nowm",
@@ -1348,7 +1348,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 962
+          "$rid": 965
         },
         {
           "type": "reseller",
@@ -1357,7 +1357,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 963
+          "$rid": 966
         }
       ]
     },
@@ -5732,6 +5732,85 @@
         "owner_id",
         "chat_id",
         "user_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "group_anticelah": {
+      "name": "group_anticelah",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "chat_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "enabled",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "removed",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": true,
+          "dflt": 0,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id",
+        "chat_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "autorich_mode": {
+      "name": "autorich_mode",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "data",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner_id"
       ],
       "uniques": [],
       "ridSeq": 0,
