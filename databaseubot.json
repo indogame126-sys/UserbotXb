@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-23T16:33:02.100Z"
+    "updatedAt": "2026-12-23T16:33:50.251Z"
   },
   "tables": {
     "users": {
@@ -503,7 +503,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:r6iWSFk6CghlcuS3fCiBW7nLTof5sQueAAHZp2NIhq3r2CWXaj27xMLn5RYMfGICo9xfMNFO4A8xVW+sAWSHTKF/AaV6GMdXodI0c3H1rSbpojFqiYOA0VuzT6Mz2+j+SQpcaN/8dKJb3Abey/fy4SYaj9r2TdvW9FeV3SAX6FJWnK+T9bb2FUlQ5jQV1ZjBaISaBXUhyuCJukAZ0J7oRblCyAZmIhpNiyy5vv0ZnrHeLwzfsUZfyVExV8umWVL+ltA0YLUK5+MM7+/+KvNjrlvW7kwbFoT3mPSzO/b8phq+z1H+tPnRMcIGghC8Ix+LPZryL70a2/KjN9gfSIs2uz95mTWAYM/GYdOesapZlSCJ2Wd95YWSOc6rGYriGMoPxQp0x1XdVd6LTsc6IUKck2+QOQG1/JFQxbFbvHo5Ibx63SGu+uCbOySKCbVUv8vnrtCwe6JmL/S71gQNcqFUEzmpUY+xeErwvKF8JZuga0AwLxi3QLAiVrbYvQWWBXE3EungeiEkGAa3RsN8PA==",
+          "session_string": "enc:v1:SYbtAWKg3G2a05xb6S3NZbpA/Z4N4SsMOle1DwAR0wbDberDhFWy97EUalDJgHbHUellwqIg4iSbVWnnTjYqOR8KAZsAynQlOamJf98x66jDRGtjfhBnuAlbEQx6YnR3OCNst6kSBUGer8tF5CTaD4q+09qevACQezqBafeorG5KSVN3unxQOcjTdOVEcYyiV0uxPG6eApMXNKP7CBkfCBRgDxN45Nd8/9jojGojlGbKEa5wo3Iaqa8wltMzPiaxLJgh3EJktABMxRDVmGjvuCQ/Z6aDG+ZPx9MpXXW8LcBi6H3peohM+httqMelaGZakSnAXJwWuOw1wDYSZ3ZmrVsb5MbbHKM8iu0N6encYPPHUiSnzKKte9FI1yU3BnWm5Z7N46Jlp+zpJrmLaxd2+eSkRCiINMmOC4+rrusaGdQtuXY0G0y7Kd6P0m0B+Yj+dszeCbYIRZTHJxL6cVOHKXH69bUP4mFG+Rl6J6m02oo4MfpYYmKBhbpUo0lLNoWOv3QWaGzDbVTujaT1iQ==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -516,7 +516,7 @@
           "ubot_id": "2039033208",
           "owner_id": "2039033208",
           "phone": "+6283109191259",
-          "session_string": "enc:v1:w532yz0iDBw8ICIF0G6hXQUfpRFyx9u2mPYaTrVL+RC6nR9oMpRajZyfj12fUJNFn/j+Hy//aW//ViySSbadJJoyvCqGSZXNXsDh0Vt+ULd4bp2eOcmmrI6kLOmsrR5ciVKQinkSJK/0wh2m6xu6zx8R8a1PLDaWff0A2lXArQkdRG6uJNo9Jr4Oq+v0qtxykRmJ0Ag63qECUKdQp2anXgtOWvs3qih5yYMmj+MtJkArOsD9pMCKHKMwRMesUfCof5qfjPjIcZ7wlzPRLZ9F9dajUEingQvLuOs6U3SZZS9sN8BTatNcRtfSwQJJl6FpdAIljFSBvSY1GmQftIsm3wSZXS7FvvaHRBPgFiz3f+cQPFxxwZuIig6Aefm1rRa9LUAy89Zyg1+sUG8QAqxTxQluJ82yXl1YNbLe3cTAn1XHDGPr9bdYPktgpXflmTVyMWRs9t3nauBI13oYSyprEohbWbEkOWj5fURQbw7iAdTpnmJ7hBvVoxhJlIjA8H2xAmNvnclSgrstkN6snw==",
+          "session_string": "enc:v1:qF5V6uKLxUeyQYSWDtAdQ/I7ObP0EjMdAiC4duwKIvwozNgvfeexze8ejS29QKDC85PrgNq4LOqASwP8kyj8Ju0ekZnx8MWnjlVBlCX5J1T5/dV1ygmD/YquIC0kCFo36zvaVFOMtF/mWoM7PTpdM9ZkXveN02lluRAhCyB4E4zgfUaBLVHLa/F0H7hJLrMfRORR/9ySQ7dDgmd23TSMx2ua4NhvdvMeY+I7nDf+fPwLeivJwVl5x3u1YbQuww766jrYDDB0nq2ERs7lW1z3KJ0xvVKrQEvi1ZvPBCfX5rJyJXoUJ0bFq65k1vLAPTWuGg0ZUZD0cAS5fy9zbvVB6LsGB7NsrC/Kv82yr3Rk4W0UO6K0EJ2/5SZtroHSRYRURl0qmjLjlHpPbcWDQr67tKZ4tm0X4ImAd8PSCpGK0xA3ijAG8StNiE/Pp+6eiNp3VYg5jyd/MpOMrhAO5QUs9ya/4P+c1hMl6s0/zm9/Abs82W7n9B7uSmDWgEyGzv1ivQTkNLusj2f6JDLQmQ==",
           "status": "AKTIF",
           "created_at": 1797325329,
           "expired": 1799917329,
@@ -529,7 +529,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:xWvjC0XFan2SAdl5k+F2u1BHGFNOKogktnJjO+Hc6eIOwRXr/xbA6tvfMvSZurSBEfkyg4Kcan2/oS4pCBqXyN9LMsvm1doXzOIMoUGZwVgEUZKAtqiB3SYSwPlsuhG4EuKCNpaH1JmtXdHiXDLOeQb6IBT3HehoiYzXHShiubEc/WLdPxGYqDEfDrX4DevGiscOtXgTvxi5Vo78MgOe/xhAm171ja2E7/WMjxGSTl/wWHbMIggijRAN9SArGuEIxMqfdREzNv2PWaBOj7EiCtDYmuXcwutYJEtcTSpyojjIy9SGMX2nktQIN3lutJpJe0TWozch95wiGaBxbZFPWjWs6QP4uOoph2faOyoTEq9Pc6HnsK7HYTs2Nte+ckKttuE7YPAPn4ZzYo/XSo69uS+fOjfxc3fKlf/fefVyPzFR2XUdFogqbrb1hyzKQy6fYYv+6ZfL1p2JoRaBip4uBQI1Uj3eW5clgQralJn3uypt1LzsUNtWrLWeKuvhlVnpRqlN8GW6LGZN1/q3ew==",
+          "session_string": "enc:v1:3n13Asz362aQGoR8VkW+/2Hf6G+JtyIqwUVKQ5KxvS+uaPgcy9IKJDCiJsXhOcn0g8lCrskTjllt5nAKLAkjwjhoZNaKBBP7zy64Pc05yRqtlIpsz9oQj6nNUCR04PFX1UwP9ILXi7tCrKRlK7XRu+uZRCkEcs2SgHGXBhqFNoPGtce04BSmxkUHCg68QlF8d0AyDRJB60q7WTK9oIPzK1EIKC7VOm1vDJo8LUP+pQhS+uuP1N4WEhhNFvEKiGn9McSwISnIfhmNynwgQ4o4sUZRIQhj76a7hDjKwZG6QsRfpbE5Zpc1glAstzlQ7fh4ADWTB0KaTdhLWVL5rkut5iNdENINGR5/Pb31KF+divdGe2ZS3sajKu3SNkKXaLxxbYO9p6NX7g4QZJan8Ln1sZikfCKUEzoHUKFllU5shTmHYv4VtM/kmttJsgYlslQQOpp43UqHtvg8hu+3XSOVfRPpf2ffwdyH4fxCWDmfs3dx3qWLomlN3dNeMCQe+GkRhBpBnqLmdHiPZT3pxQ==",
           "status": "AKTIF",
           "created_at": 1798027009,
           "expired": 1800619009,
@@ -794,8 +794,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 62,
-      "pkSeq": 62,
+      "ridSeq": 63,
+      "pkSeq": 63,
       "rows": [
         {
           "id": 44,
@@ -850,6 +850,15 @@
           "reason": "via .addbl",
           "added_at": 1797830285,
           "$rid": 62
+        },
+        {
+          "id": 63,
+          "owner_id": "9263536600",
+          "group_id": "-1005861014019",
+          "group_title": "Userbot • Bawzh",
+          "reason": "via .addbl",
+          "added_at": 1798043630,
+          "$rid": 63
         }
       ]
     },
