@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-23T19:27:57.972Z"
+    "updatedAt": "2026-12-23T19:29:26.755Z"
   },
   "tables": {
     "users": {
@@ -503,7 +503,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:TuARwMGTe/E5PuFTJub0cpVQh6wMdR62TwZfAVDVyNL8ik9TYzv7Fv+M+uiU9OXLdm9DPB3DSvWyAcTxgfx/XQhaK8fwf69uZXaLEvhNW/g7sXm+Wo03CBCBEdyu9dn+jEqHO5CKxR4B1w4qypMiqmEZ+Hl30lNFXwj7WHOFYA5eZl4CrotGO23eGcN4ZjfJfGzeEMJ3Pj7mspM1/nI4xCzCalJ/Fr2iZKMGW+8PqAgT9YDbB2A7PpeQgES4ey2mz8nVgxV+W1nFy4SCZE7Vcs+0htgT2mi88I7XKxgbVHbxbDpJsC/xn0UMWRZyPwffKPsHslO/QVLnKTYHdKQPk0W7UUbOUVXEp6QjyHQBy8Kg+oGhRN6d5+saosb7iBbFX3jA25BKg/QTIk/tQBHAXhr33B3kp8viT3cgCH6U4EF9jy7eqZyMFMqi6i6DahmX+5mefV8OOfCaYc3MTbJMLbm+xBn9oWkg3LxCWsF+fC5hawLHB+1sJwuRBIDUSg1LNNQ96HWJDBaCZeo2Kw==",
+          "session_string": "enc:v1:rsNm1cec0Elb+ciow/eznMQWnU9eXF3nNymJog1lTI+02wPXionjR2P4RwszN9ckXbsdZrjpffHg8hIFXS55M6JNWiu0K9y65sHD54vsTNQGHK2S43r6XyHJDd+vPz+9UtpeH8zgoDkfqPezgMniFYRm0OD+UvlOVKC9m4r4pspOwSpcKqvURhq4l465I74lE5aD5QbiqPbp9L6CA7Jr3ht3LwkY4KJH0aSuBAtxHl26i4uPOj8OP5K/zymDzfK9bErT9dZNm6GsAgJaN5joK3Hkv0Y9RBJUzUcRgTvLbaEwdDEbcteHbRI5UTHsoYUonQq1QPr6kOZN/c324qN0WbIXiJ/yaHloV4J8DLCPHhlVnZNQhTWoaveNuU3JVznn9Ma3W31g4Krd+d1Yo60pgtV1glqezBHPJ9TU5Ru9UYpbdnW14HfYglKwgT3ypgdZPkGvxIm2EsXFs/8Cg4M4nSvZqNPKTzR/VLIvrn108bEHMfTNv1Z+QZHKEAK7+hlGbhHO5B5aJ2sBTpswMg==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -516,7 +516,7 @@
           "ubot_id": "2039033208",
           "owner_id": "2039033208",
           "phone": "+6283109191259",
-          "session_string": "enc:v1:1xvEkiefAGTA2g2qUofGUl4Fu+z/VGhePgMUWvT8gvjaq+5WfYUcuuMy2kUREh4BmeO45LqGzcJaM+xrgR06lKRm77J3xHeX/fphNL5G43gjqwhWwSx2TQ5WxRSAe5saxahyp1KkF/CWdNW9xFOz4dYjOJRqheQturR3Ql39KB7PmCkA7GYcy9Y42r6dylYfbfeRMEoSJHyHqFRWBhouw+kQEEAjSwWQoFl5e8lovSBi0h2Bd8bELRm6bh57phqR4WRsNxKmDNPnJOqpkSmL+MoA4T/FReEUji0YB7soD8eG08mKC8gNBm6nW2PXAz9HzwqlwfWIATnA15zWsD9Ihdum+H9dLZ4Y4tMuGGFRbglFmtdWJkun/AsgStLqr9wGOLqfo6WSbpUgMBP7GYHoYLQ+Ns9QXScoDbxNFmceXzJ6UgwylF7P9+hqa2zCIlIrBgqskN2F0XzafxWfP9cgjikm5riht7G1E01TmxVJT/RkLQb/guUHOXFxnlRqJyeMRJfaync/8HPCTj+22w==",
+          "session_string": "enc:v1:0i2aJzCdtPoDW7hkiomeUgCvn4I1188t6naAzV4zTidoCWF40h2+foCpWiWWxM3kJ3wy2YJPeQE6uyM0UeyOiOeui3EkVCHcdAXZRo0nrHj6yW0/aBx16cZ1Zuzl1gRLyEmjTSotqXpgxxyDJB/RyGsfzpnbsRuAwJDpZVDg2GrbsC2eMszneNmKJTN5AvtRMQGMVOqb69Tie1GiJl6OCaOf5IrjDnJZjw8ajwVabaX0NKh353v61PEoEHTN1W//BSzqsMn8R/7wSmMbUEPxbNJFNrqgrCpFEDzyZks9lR09EZbBEYyPsn39QDiSYj7Vqzsrw1Vx5AUSMWg37bgyuwrEGDdNnW4Rssmc15aF3deL4ccH1hzypC1vFGblmmdhJGJycmSUmV1ORq9TUlc18i8SojE3c9hJpSNoYxbXMRSxLdCjcVWGUO8NGbDHzkTeAcIulfnq3Wv8QPEaZvxpxWqYhY6rR12y8dIK8CPy9xyGal8vQoC1msMrN6+/CaIPx0DrxPaFrZEvypk3pw==",
           "status": "AKTIF",
           "created_at": 1797325329,
           "expired": 1799917329,
@@ -529,7 +529,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:5Gyau95+2+75ZFDY9wJnaI/3CZJ7bDSV0zle9+j4ucERfWnj1ayDGM1gZ8HyIGYBS5oLpfKft6E8bOlTWLicZFCNlreydOKwksqJF0U1MS/J9inlpj+MzAeTDIs1xsCYQrZLg2uscBgdAlVaAq8XWqjqhdfdGXkX/Gux1mFp2Do917IUlO+b7KARlzq5ZEkjFWxmiBj4S8xh/fFFSvMJOiMZ/eFQleYYtmSGlJBAq0Kat8a19w5Mk4mxRYwnjOxU4MOW6EUVJHrZGyKuxygqKjG9Fkss3v660r4gsioAftZaetnDkZ/Lq/NvKkXusaKuL33+8vVU3goNYAWo9highxoKVyytLE5ZPg39zNMDccIf0ITOHGAJ98IQCUZ2D9PubF1Eo5dumJ54fIABEFEWBAbzBUogYXn21ue3c0sXmcc62/XmJEEQGeA138hUK7hU6dlhZ4kWvH01jZnO4tVK6hLJxf3mDyg3ulRYGrWAbQY6hXpZ0SuZxNQHhJ/xor/O6QxSqYaI1iJtdq2UFw==",
+          "session_string": "enc:v1:fRlBnSacS/6488uht+ZT9Y04oisQ7LxQtXUXbuAwnyEWU2isYMdtk6sgH735mlnViqYQUOvOtxVu/Jku9rg6mGu72AeYUeKbC1/LMFUCBaRDB3GbUQfXaQF7BEYwvsHqblB8CXI1AqCUvXeJi0gaGkoBBMIAjW0EFdLXLiYu4p69SHZrw8LGLGiIizR1zoT+reeNT08KaULLt+WWkCd8Le8N6gDBxUZXmMHxV83frLxIrNF4KTIRGPmlTJBuOVSLtr02fJvescFfYRZe/gmqQaSJmSJX9/9wjO1qHmp86ME82CPGWpCB8S1GQYQ7HnI52eGv+PyehVHY6ulY48o0oi+xslE3pTFjnI12A0GX8OlD53nvE8fy5lnGGXm/s1dxTSI8GowsyZj9Pvm2ZyOrIp8VlWaUwRYd2Kz2R9VCZjD3uX/DfPN+HH++O+8TCco0XyugvZ7LHerN8No/QWzjau5Dr7aTSrX9TObX/V3N31cpQ6tTY/lCesLPfVZvJMLknwEAHjwdksih60DCBw==",
           "status": "AKTIF",
           "created_at": 1798027009,
           "expired": 1800619009,
@@ -794,8 +794,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 63,
-      "pkSeq": 63,
+      "ridSeq": 64,
+      "pkSeq": 64,
       "rows": [
         {
           "id": 44,
@@ -859,6 +859,15 @@
           "reason": "via .addbl",
           "added_at": 1798043630,
           "$rid": 63
+        },
+        {
+          "id": 64,
+          "owner_id": "9263536600",
+          "group_id": "-1005917597831",
+          "group_title": "𝙲𝙾𝚂𝙼𝙸𝙲 𝚇 𝚅𝙾𝙸𝙳 (UTAMA)",
+          "reason": "via .addbl",
+          "added_at": 1798054166,
+          "$rid": 64
         }
       ]
     },
