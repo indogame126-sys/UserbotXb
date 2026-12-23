@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-23T14:46:53.796Z"
+    "updatedAt": "2026-12-23T14:47:27.882Z"
   },
   "tables": {
     "users": {
@@ -503,7 +503,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:19qpSnWKlT0GpJg+mrGrYr2mcHmIJXIteN3wJWfBNx7wmhf2xMSGchRGLLtNcXqGC10sB1gmFhIqkWN2d1b92iGd/YXVucdkBxw37DQ2uPi1uXslj2HiLgp4kgbdP2pi+/mtWWcEhEpaj45hY1992JSAx6WAn6KrfT397qwMebnWTFhmy5NCw+dGnNk1N+vfVUugnzAMT1v0AqD3U35s5KOn1PQlar1F77cDrZBA3gu7p+Fz/0vRA88t5eStfu2m2qmqEe4laDvz6cpPT5CPxLGzf7KmS0DyESYzQ8/D9zasA7Dz/CzRZcxtwBg1E+JX1FEv0FcJhyFcekJ/R7U163mWpaPJdtT6gVaFCmYFgBGS96rWW4KTTnD7npjRXIKl6S8ZSnJ+vEElftCONI978Hhq/gbXF5Lo6vuisFjAVX6aF368Kjark8enT1lPrKi6+VnhXQ5ZYsAM/QleIz3ObEFk+3wE+b6Yiii9ptNSs1Hw8cFlm5Qht5Cz5UevJ8j1yc+iiiDsKBk2DGZ67Q==",
+          "session_string": "enc:v1:hSH2pj1wVwGGptP3NEflypfRh1wpjWIaj1ZXIwN5XGJZ6I4WLffvKgnLDAUpA9tecXLSbmcXD52j3/6MZM1EfHqj7clbMaOCkphlGOmfltU6KmVSo4HuVPIH+gtDC9rZ6FJ/VDt/4pYKeA6u9akgwhKGke5f3IRsUUHFJ6TwZPZN0aX8eX7q+qubtFRz2iS6Zh6THgim6QM+b+gEO5r2QIiKk5avTYG//S++w0OYaGZHWT5hrP/k6lG6+iJW7NU4b1ZGUSt6wlcYnkJQSri3JuKOQb8+I/6XipSlKxAE2rQyMScB7MXelllmNP9Av7g2L2R+EqdUa7JfGOeXZal6F/rBB2Oo+Tz4Gm/dobwZnE4kq8AQi+o5HVw3TkMBTpBVo8fxXAutLhuzMWe0aZxhRrAAV1nH11WcWvzKMCT/AcmS793QZGA9Lt1zBE6lNbW9YoQ3Z5TOTDR4TZ040lmS3EaKcExEvsFeNUIAwNGtyN3iVtKmJ4TISs14mz8SOUcnTLT/gVnxNWMJ+HXFXg==",
           "status": "AKTIF",
           "created_at": 1796913029,
           "expired": 1799505029,
@@ -516,7 +516,7 @@
           "ubot_id": "2039033208",
           "owner_id": "2039033208",
           "phone": "+6283109191259",
-          "session_string": "enc:v1:ZGUzNe7WO6g/KsGaF2np4sdvTISvjG0Qx8TclliCcb8wV8BFSJr5+BUK8dUfflAj4TR1nsT7MIWAaptxrukPHr8gcDLiLz2yResN0mDRhxmzL53arYwrl308ACxL12+5J32CoQymM1iU6c3sHsBi8Kw94B9Wa0o/p4dJLjRDU2C3VGr+o9vgi1NeB2w2z+GDeT7nO9/LDGC6vgAL4wrdZw4IN7lmY4J5TeOTL/D8pXPKGkpIPcUbsUSJSaY1mDLSXMaLq61thbD/npGp1201BzJCjvmZMvtZEtLAUYw6CDVsIydYC1+v+UKTTgnjNPBotMEAIxKzkMBsWSguBRbjY7dFto98D5osoCwtWrJVH6oedb4E2FPGqa2/7zv/Il1YqUI8yD0oLx9Ser9Slwd0zWEQmfeeQe2feG4kpEmOx9+ggo8yZSuhRBPcO1yPf8ydtytKw2YTZnDvFUtbQTVvtESHaxB3BsRjnD5z1gE8oVaOWwg297YrotrMNilseFrwus1tr8cq8+17lcWmAA==",
+          "session_string": "enc:v1:ySeLFtd37UgxD3anR6C8gqLj0l1eM01kGA5K4Okp7lD34Xy2ujvQyuBqiuAzNSUNB4LmKx1TuaH166CBFLKEPYKfoEI6QK91aah6bqEiP5cS1l9ACmXNgAiU4s5r6PwRyMNzv5Isqih6mJwCiBM8BMVQY8Xwz0WTCFTPvwH9xE13QYiLbnpZodZ1fB3/AKhRigOpj9YP9ZTTUq962V8Qlos48tHUU7TgQHIydNek6bAVweHTiOknx5mMCerysvZgE2YYDdNi9Gjzs3LsSlRoTeNYD+UXjHzsLuIeupsLp2yzUHaVMjUIO/b8Qpqv/Dtq/xuIoUFEpWfAcMsJBJNciG/gbTGibEi4oJKx8s/m29h7pe4bToNtJek/aEJo1Q/nv8HqQcwKbZjApcpab/D3/JwmlCxJAnGIHz/QgJ3u/md0dvzHOq93TqTSSGmAWaLw4v935gQFae8oBmFJf61azLj7ws4xatnR4HAabV1MKSNlLsVXwk3Fqp3cU0yJX3pc7GhP562CEuwKNyOZlg==",
           "status": "AKTIF",
           "created_at": 1797325329,
           "expired": 1799917329,
@@ -529,7 +529,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:RWGrE/10Cu18dg86BZz31B4k4jYKKYK27Wi8kmESinU0XB13PcrU705qAzLNgBLM42WLW5tXQ7b5Dqzb4r8LJViQ1bj4UqgfMAzXe7i7XUWOLilJ2PACWtB1/8dahbkZhNrITuUTiYhX4siQkHe7ZxTjjsCE7tuUdrYT0XexWvon3ZPeamPKQgZd4PaX5m0yIBGUVjQVGZhi9MbFC3lncbSwF1lvyN+QB98CDS9m+qNayCp5uVo4GDtry0sTnrI/AqROC5WsYO53Aqjj5m7uFQ0pvFqrZHsJsgtAenuRI1kLukN+p0i5JzgDcoAodhVFuJSeh6bY7jhz1IEccyNYdfrbpxFihhEg3LkC/wBq90rtHN7cUGSt4sQAHKVsJwOghiqYy9lSdj+xmO6NSJcdkre/EhHZjnltm1Kn7EqRbar2eBpKRRD87mFBi9pndqpUKxWsQUwNERKD0PQZJdP5NjMDN0uvamiHEcTplqwgwAx9ETKpffi3IJI4WDAPwX7yIZy2YzjrkUdnW4Rg3A==",
+          "session_string": "enc:v1:pL79rrWPgYUNdX4sB9ZjeUcUDUaTnOJUHBB/nwWwG6o0ZzXN8ybtTmktLzbzstRZG1a+LF82lh/VVDkQrq/NLi9VmdtryiIUSdBOfNT8wHbEQCc3Cv/0E2bWOHzlAAHbo7B8t90tenMCqutw9061ZJNT4t12sgHzI76coydckJgTVtrm0/3HyBhvXResKKskY8g11NMzbhA5ttbLhpi03AB5mS0b15HrT8PV359+wUcE0NofzXDAiscYJfph3+tVn8bLztIo0kJqYelyj1UnsbVbRGor8h/hC1sDj+3cvjoGTLTKEPF/Dz5voRWPZvIniy0xFlhRytJradFqF8AntNQeBe7JH7vrazut52bDp/M+1yf7FOR/NCCUUpHKOqMC16KCAHSLpfedpmMGRNYlbn3luolnAVy7h+bvw/f4ubAFV1InOOpM6Q/w3VOU3g1DtGtu2yawO60H2FhBMHOJwvzAGg/RI9GmlNx9XGUCGVmeCBmo9MnU6ISJNmB4XmIOLFaA8OrllVi7KxQPzg==",
           "status": "AKTIF",
           "created_at": 1798027009,
           "expired": 1800619009,
@@ -5611,6 +5611,116 @@
       ],
       "pk": [
         "owner_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "cp_config": {
+      "name": "cp_config",
+      "columns": [
+        {
+          "name": "owner",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": true,
+          "autoinc": false
+        },
+        {
+          "name": "data",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "cp_roles": {
+      "name": "cp_roles",
+      "columns": [
+        {
+          "name": "owner",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "user_id",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "name",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner",
+        "user_id"
+      ],
+      "uniques": [],
+      "ridSeq": 0,
+      "pkSeq": 0,
+      "rows": []
+    },
+    "cp_servers": {
+      "name": "cp_servers",
+      "columns": [
+        {
+          "name": "owner",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "server_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        },
+        {
+          "name": "creator",
+          "type": "TEXT",
+          "notnull": false,
+          "hasDefault": false,
+          "dflt": null,
+          "pk": false,
+          "autoinc": false
+        }
+      ],
+      "pk": [
+        "owner",
+        "server_id"
       ],
       "uniques": [],
       "ridSeq": 0,
