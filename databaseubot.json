@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-24T13:46:59.630Z"
+    "updatedAt": "2026-12-24T13:48:37.505Z"
   },
   "tables": {
     "users": {
@@ -503,7 +503,7 @@
           "ubot_id": "2039033208",
           "owner_id": "2039033208",
           "phone": "+6283109191259",
-          "session_string": "enc:v1:6WKjMmNBIsFDdvjwgrkmkmPkHuRIzUX+4wWoT3pU52f+3cPIjE+GRfvYA5gcJkrcnBz2Jn4D8VkTAkX+Xu78VPmQULvSZ8eJXAFZZGFF1B9KJgjiv4gTANNHGCWIVvFZhJTVjkoYo74e66sFnysNhK/ZWTb4Z9V4XU08Yr3kDLCqtZsAr3MSDf9xePdgdttNpk8A0nAtieJdqFJ9rO34RSAuEwwBPvvwGGZeTRfDquKc0zkzUceBOvHVfsuhj9qCrVkrxT0wfqTziFlNYSViBjJRCstytV7bcH+pbwlXM5sR1BnuhiA9jTmHuE7eYUa0Az7SYKieVmYSKk6G+0r+Yp8G5G8kmL++qrqqXb8GVujze5vFodcowmH6BqrY67ziEKUaK4E2Z7CnwqlhprC55OzVvJIraASoSEqiST31pRZUXreNVfGWmLx2GalkvI6+wm7ayT1nV87usMHhkbPTkp8ikwZ/sm7S86IjealV55iZyP1zqNKW3z8V5UpJ2Jjrc6eUVG88CSlinRB6eA==",
+          "session_string": "enc:v1:57F4tjxYa8iOb4vMfaRK1q6c7lSSozPwi9ORzJAhOIPTzao1t5IZjsCkzpEWWLqT/RfGCSnlh9w/iNmUer5Zu4+6HMkaPo0WCQO+MqOALCCma215R/JY0mBDhDqQ0wDDinPIu66iARlv1u+rfm9iNcJPPqqIu0EjCgU4wNjr7YMg3loBZMvTz9JsZH35TgaeFVOMmqNT9kOSAQD0hCaP/6MzgT8/L+wWu2qYsUVeCuE0MTorP6QrS4C9a827Tu4Q9+1gpt5k0uBPUKQReysEypf5uz45kJluGDVBSBfCvYHdcrl3WWCX7X6ngGbSo7TD5CTxEAOuON79jGbM6Gf0koukKpdKKJFokUDGg1kIFAxd8nbj/ECNkg1n3Q6unp2QjPPe+bVJGVWfL7uleKrYUW+CijWbyok1E9/AhFz5YiGUJIPj8OgvIeufPgHSNKYIemxH6ZwjkuKR/nlWOncPB2mLp8FM/ZpBytnXHzfjx7RvOCO+Rs5BR7OlTjfxcEfNXlY3Eh5u94RZOtFt2g==",
           "status": "AKTIF",
           "created_at": 1797325329,
           "expired": 1799917329,
@@ -516,7 +516,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:HdkvURbQR76K/HbThp+o/hUc8PSl/KBAC95blTKmjBK684tWdgsDm3eyC1VA+XcZ6HJx9Y9NRIhdTWdzWcj/a8ab22Naxy0uoAMo+HGlPqokvuoGT+Yjxps0iS6B1xrAH6oAI01p7cLyWNVfM31Ozy8LzYvQjHHsgS94lCzNIux46kf3TWYA0GThsQlwB6Pap4HWrXvsOv9cAF1pf/S7MJq/xjqprLUtxXtT9AKJfY2JE3gdQ2K6iQtHU3SQ6h/AE19HJnDE9wpkw5ro/111zs4Sl898GBDSKtwYIJOlQ3NDXCfMnkNqO5PiPu7M+AD+EMmHynP8lvZ/VXgGimEC5+YJmA29JoxbyfhFH71yn11+FdOkS0jT7nT361wDXjRb2HKeAPJwp7dGFKYG1axJ+Z1ha1Y98TUcTdKyGhztEf7P4po3XP8FzLrC40ScOeqavahT4jJDbn5J8hv7owSS1PXMWObNoBUM/BCR1nZWaHBIq1P2BgJbx4ccabzQsM2Vv383SrjTr1hOhXUkKQ==",
+          "session_string": "enc:v1:4ndaj/4yjWTDf/E5nMvek+GTHV2uAdLdnSwOpK06iLyMlJYLlI6mfN2KEvx0ND4ptJwcAq0YQGfiks7v6NxF+VjOf9/Ifvx6X1Bn+SLX/yMBXrjvZJnjSXTGyObdBW912q1KgwCu10gHtlPJfgKL+DVUoS+txN0AnSy4wd2OL2ae62JTJho0/WlnCdnYWOJKivaiaICxq9fxcAhmkUygPMJmcJAeI+AlwrQWziHt+ZphLHmn7c1me37kkyMXX5iIRrVoP8yg7q4jw75qkWTIVR0AKvydON71gY1vICdXsKp6CSM4Lac+YcL73N8XGfnU9cS1yWQsWVYqExWmCEZt5m3vwRUAAUFJkSMTDQsC6/9khktCHyKZBscWFW0zt4tP4fEmiV2PwFPd642zHCRpqUerHFYJHd6as3+egAvSHaXczClPd3Z608jeib6a07lKF1ULBSpZITobbwBKKj6E7cV7XqVkY3tEH+1LHP8QpvvR8X7589gerRZT3ZVqx6QRptZN91h/UGI5HpWOjw==",
           "status": "AKTIF",
           "created_at": 1798027009,
           "expired": 1800619009,
@@ -529,7 +529,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:E8l3e9bk3i5GgY2hGVmOt261CZRPvdBHzaKBfTA9e8+UrE1TYYJpLyUuV+pmW3MLASwLyikUGIEtZPmSKlh2a4AakorghR8Yf4+7VmAtK3IHwQBaHIGQgCQ9ooOjLaCt0P+jkShHzMIxg4c/uKd0KXXLsu/e6objVar6yKmVEqMFmfwy30edcIBEo9nszu5uPzzyVUEPLvTxJIhHuoltKFGgEtHEFGicjgQv1xEk4k4oHPs26yliaKksFl49cTZoKejDvqOqvNzZQzSEbYCYZmW+4AG3/Vw/4rp5stM0paSqeXfBDRn1s7GVr9kEGc/u4DSk3UEBtaXfahZEgzuRrrUATqjBKotJEQU6JWajZqzkhWKBqTAFQY7q1iIyrDC/wOQoVGpYGPyvuuhSovv7dFiK0ulHxiXY4BQeGAmHc03g92CN6qfKT9S47AGh/m4hW0kvRNLhj0MCkHcYPnF21/5rTWmLyu8qPZSc3Ld4dULDeRtLI7D2ElHcMf5M8UsxyeF3nCzyOag5mh1+sA==",
+          "session_string": "enc:v1:5jK0MbKLbDABZ/ZJX2wjacwOZu7O+DV3uDjn1iXS7gIOA0f0Mbprp2u1J8WC5u9eLEX5OrUkLzp67mtIWxk6SCw+pMGuUutZ3QhipmYwzobED5qqGm46WtY8ddU83ITDZDXwSew+2ZHVx4sM2z+H0eWcF7l9hBRcr7DGljtis6OEkNn9I9OaImiVEbDq5nMp4/A590kvMSZmu6ACnsG/jLYY1bXJGTYTj8xgJN15fvdXnWcJIHqynD3O4uMTsyUFxQt6Qg7N70Wi4tBgHqzGMcqYfv4Yyqje9QjUhhYfItnGlmw/NtukXWpOwasHHSt6kHDOcC0/0VYSnM3tyOPytc87R6hx+MWQk1yRwqdRZfWbAQXw3BISt7Dh+1BC1QrBac2MUcHPrptfVsl8zhtGEk8fLr7ETH673BA79QqYJzGomo/tFlQidCyxdBn1oVtddjqddIgMkc5SM1F+VxTsxImFP9lFN/XIkhw8iKe4nUwKPgcIGQvikJUYoIog5s2KI+az45WetDgah9gVOg==",
           "status": "AKTIF",
           "created_at": 1798102985,
           "expired": 1800694985,
@@ -3184,7 +3184,7 @@
         "owner_id"
       ],
       "uniques": [],
-      "ridSeq": 10,
+      "ridSeq": 11,
       "pkSeq": 0,
       "rows": [
         {
@@ -3198,6 +3198,12 @@
           "reason": "istrirahat dulu",
           "since": 1797296585,
           "$rid": 9
+        },
+        {
+          "owner_id": "8063567723",
+          "reason": "Jangan Jadikan Manusia Hanya Sebatas Tempat Pelampiasan, Jadikan Lah Dia Tempat Dimana Kamu Bisa Mempercayai Nya Agar Selalu Bersama Mu",
+          "since": 1798120117,
+          "$rid": 11
         }
       ]
     },
