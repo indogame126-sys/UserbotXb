@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-24T17:11:58.081Z"
+    "updatedAt": "2026-12-24T17:19:28.091Z"
   },
   "tables": {
     "users": {
@@ -503,7 +503,7 @@
           "ubot_id": "2039033208",
           "owner_id": "2039033208",
           "phone": "+6283109191259",
-          "session_string": "enc:v1:YCJPkyxpt5wo/BKefL/NUQcyOuzoWaz9EGLyLUxvXO7+hBu2b4THx3NvO7u+WBUiHlqp2YNg4SfJskunomjb8fftsEN8w46XolmhO2NIlKcRIAsnEDEX6XgbPiihNS55DFX+VDJOitnFkxK1eKlwcv/rKdYB71ZGVZY9FYuGQg2eo8kCiHMGF9QZAuhZI8nKAsMLEn2rvlQF/ZXZsLM+Ewo2jsZWp2bxwjyZQ0W9ZqE4WJ49p+Ie+eO59cRPr4ThvrH7G7iWshPrw6Dps1jWH8H5DIdLcJw1pxK+BJN/EW5MR73MoEoylTRuFOkZFZ1G+TJjwy2SA6c/luCxPq9jvKH++rfY6bagnw9N1EbdPXpwVT4IrEmuBWZ6GywMHX1A+3/E5g7rP9igsp4OO1dv5B/GPI7rYQsjQxcxZb+I9DTcdYfhJ4/kET7+b9KB/KQvLxS7q0kur1vmqMABPzSwf+M6z6gjE7zrlqIYUl3OXnDdY3tly9Sv25GNNMwaCYVcFRrRMKMOvkntHw/DJQ==",
+          "session_string": "enc:v1:RH3gPzmKwShFMIdzdIaE9nPoubajK43giSvw68K2tq7kWJKgIdcSURmBZxwLuYO5+zi3PWq3VeDSrnkGPNzlK9ewKvyiziGV1pKVTycQmlVceXdsWlDdYgE95ErR0pARDIlOo/Kr7dyfQY6AKGpnE/AUhlBc0PZR3gRUAA0sxbsy6KvZDD7vuEkiNam3ZpdfzHQmIE8SXyJuXRDZcl2Joa5bmSSy70zAQnTou/aPfQyYxAQfuzY+zvf0a2qjMv+Z90wu0nLnzjIsoZB0z9fAdgV4zYse66cWsnHIrzd71JUON6p1sm232+vaaBD/tYRW7HWv/mkUAXLhW0iwbQUPZigPDeGQM7jVbXGWruE/pIW3quUe6acH1FqX9aSg8TDzJ6jdcgoNCWWWRnWiWps1V1uxZ6YRCP9LCP+1K+hiLeS//KxrfiyuT+7TW6DMBvXzr9o99dDAgszhSRgYAybwZw26Qm3TlLjelwLYSKFKUr5XRoshcuTh0Jks5AJEUt1bsSUTexgzMKRmdCTg5Q==",
           "status": "AKTIF",
           "created_at": 1797325329,
           "expired": 1799917329,
@@ -516,7 +516,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:OOztdZihEAmHz0BDy8pNHnJWdh36NKXflRHbgKxWLHcA9+opZW//w9JLfW556pGdliv6PbeqKaDsXW0NH1MzsQJgIBGr0B+jtbFnWyAzVJ1C0BCcPOyTbSOW1aO4/x+q8A9jeESWBjLmQYCvpoatGvoqEZcFv7mTIUjByf+dpv8GecZy/+EvYk5XCMe6NxXOOCOITeme/enCHE4wEOLpm5HhKrCdHB2JC35vAUimZ6DqdsvIXeRrAqEEsEOw7jtYvGTNjMVcI9M+y8tMJd/tNugX/YgwSf76NzFV3yyuYhWEgZKCXihqovbuq3c8TpThHDFe4JTYiZ+1k5hlTOKDmDJN3Ijc3veQPREfO1Vee8V5l3629v5Ka0m/ddGiKDFay+qb/AU0Jz6+d7aGBmXZY+blbCS+XFSs5sE9MIxl992E60iM9KMmJVFicSJ9Izh/an4De8jxlNTgivjCiO+R+xCh8IiOOYSdqorORX4Aa0htUdnVPFaO+RjUyQs1IGQ+oKEh2rzk/zGbYp7i8Q==",
+          "session_string": "enc:v1:NGlWqPE7WT3dzqILFhFi1SPzcdbXZYScSL0yNuXYQD8HCFi11ajpb3Gx04YEgCvoi5CYzdOMHC45rRcZfC2qfTIWLaWT/p049ywy7wNot9W3I+IPzqNZt8uJ1JOikBTu5XNL0vVx2MPXjZmfBrr8L23g7mqV3XSmaSg3Zq4JGGPv3XHYqliWuMjwbiNh5ORqLeECHaVfu90kocMigKijK+SFxGKGFu/OlBPVBfgxpmLW+jGfqXRyqPQN5TOeXMPOuHVBrrghYuBNa35z3ibAwsqcSBorpR5yZOov/HxyEfUDyFzhHfXwXwIHgiUByJaZnpghO/wxYxb4bbqzzepJ3X6oeOlJPhy3JiCeiqJ/VPWBeEfBUmHWc+6Ob1PmyooIK/y8Wxn0Unu/ejD97Jqx2VVDHnfLM8S8sJoUNXCuuhi7vWOXlbpbu9sXMzlCrgISeOoCMMBJl4CC/rzQwXtS6CAy/lBFoKdMng4P8FkAxkxsp/UGHhRHId+0cq9GgfwKgtO0OLEm/1jwo71/Sw==",
           "status": "AKTIF",
           "created_at": 1798027009,
           "expired": 1800619009,
@@ -529,7 +529,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:sJbaWkMfV+2VN+T+38wPuGbSVhVsYDcs1d3Fut6/aaCBgBFPdeUExzs2Woq9OKKB+eaTwxqeaNrg6pXCkcl772RR83CoalWkaLZaaSWEMb0g/yQxbz97yDfTTlfv96ynbis+H/PslFAI+FcFVc9MzwZ253QNl1iy66t6y4/VtC+Q+Qvccb366nHrbEU0IyMUH8JOQVmEqJ/E9JnnX9bZRoIjrgKPNGagAnf+dIJWyVi8Ci2nA5psaXzC/YNZ6Jre0BYhQFSU83P38IsZK2eU/nuY38d6SjDVANDjnoHp1cuggbWaU1avJFI+3tq9UTduQtuE6+NiYirogwcdy+ROfXmbur7FmYo+ysqy1Pkl1os7n5TQK22RZGO1/vH37Wy9B65WdqXk6kfx/MBcREq7TSUVqeIry0+n1CYmeG9hWRZ8Ra3MPxFSru1IS3+3IuMHwUM7DLBESQCI0Mi1uUBcuSYjH8v7GpSk2LHR9hCTgUv/BCibajWybTqmO/ATbvWG5lfCRUztwTAhVsHQmw==",
+          "session_string": "enc:v1:51zfEPJXRMGSAshwRjYrOiQnNWxw5Uz+xVvaDOIVxG2PelTIxVRaGFkzGkGBTMV2lclQgJTt+BZvdVw3vIX1PQWrkjHgxmda7U0kpzPiDdOKZObY0+5HndFYtlirBxE0RilHOa6SvuY18etMaX0Z0QvpP7gVhuoqugnNvTPgPJL3J3GPsq4cm8uZ4iU1bso4CgizriwzMCXziwVNGvMkxyCWr3gxXZkbjui4lLX7cv/BaDZ2h/CErFTlXJKX8t//gjP4mXt8SSCprQ18eGVlAt8sZK5hQWyEf2xaZ6HhlXa/SoR5q1jtrHPHR/9NZnc/1+zWr9HfcgxyTwiSOaGiH9+RbL45ZXCdYXd1q5mCogoaeNjqLlg/3fVT3jekm6xYqcSgxQke3BOSwFcCV+RFuPXPdaeABPggfLvP0Ide226UH5Vv82IFHd8tfdMIN1v6U7wPwLDq6hkfoBhjSEjwRHd0G17jc/JfXi6J9Ky4IVC+nWtwfxc64tPmkufJrO6bqNywLOZ5fRcH1fIiPg==",
           "status": "AKTIF",
           "created_at": 1798102985,
           "expired": 1800694985,
@@ -794,8 +794,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 66,
-      "pkSeq": 66,
+      "ridSeq": 67,
+      "pkSeq": 67,
       "rows": [
         {
           "id": 63,
@@ -832,6 +832,15 @@
           "reason": "via .addbl",
           "added_at": 1798056362,
           "$rid": 66
+        },
+        {
+          "id": 67,
+          "owner_id": "8063567723",
+          "group_id": "-1005767761484",
+          "group_title": "GB CPANEL LEGAL PRIVAT",
+          "reason": "via .addbl",
+          "added_at": 1798132767,
+          "$rid": 67
         }
       ]
     },
