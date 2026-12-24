@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-23T21:28:00.297Z"
+    "updatedAt": "2026-12-24T03:51:09.759Z"
   },
   "tables": {
     "users": {
@@ -204,9 +204,9 @@
           "user_id": "8063567723",
           "username": "@brucenxy",
           "full_name": "𝐄𝐕𝐑 || 𝐑𝐲𝐮𝐮𝐮𝐓𝐳𝐲𝐲 [ 𝐎𝐩𝐞𝐧 𝐏𝐚𝐧𝐞𝐥 𝐋𝐞𝐠𝐚𝐥 & 𝐒𝐜𝐫𝐢𝐩𝐭 𝐁𝐮𝐠𝐬 ]",
-          "role": "PREMIUM_WM",
-          "expired": 1799505029,
-          "has_userbot": 1,
+          "role": "FREE",
+          "expired": null,
+          "has_userbot": 0,
           "phone": "+6289519842006",
           "created_at": 1796912815,
           "last_active": 1798057850,
@@ -500,23 +500,10 @@
       "pkSeq": 0,
       "rows": [
         {
-          "ubot_id": "8063567723",
-          "owner_id": "8063567723",
-          "phone": "+6289519842006",
-          "session_string": "enc:v1:A/bCphB/eN78NEh3U2xV4FmXm0kMpHoavdwlFXPR7xjnIzz6VQOJ945tVB2lELM3V4vb6itBRI1WM6qyihO8UJXPeNi5DpxaWKxcrSPT9fRkZLnxToXRpnQEasC42+fUGXQkXFK294NwLcLjfryST+t3+HXlLv0560WDLBc/f0Bwp5zoYvXP/eUo6vyYO8dxDXBZTcIgZVck6MiTm3MxAnTjX7e+V2vuczpvBHPGlLS5lLtvLmvRKiXNrkNl8PE0IAL/svxELznpNdiT2e8qUGKmKDCBqyYKYmqdZi5XMIwaiS5I2J3+ikSRvZJLHC3ITUu0twMltn8PaKHVEGuBnftEjctjlAZyBzGjDGzxr9s9YXqvYMLrr6TJpmhc3mXQe3v00ZiJQ5+1nmgvljCLj8OD3872f8O9UNpT6aK6vxMl+2D39+o1r8c0K8xVCbCoRrO3w6H+DZBk+tjRykl4VRovOT4jmNkL+dj1MC5XWM5jompfTK7cwdqcU33swAtqWivOztalSiKSpotalw==",
-          "status": "AKTIF",
-          "created_at": 1796913029,
-          "expired": 1799505029,
-          "last_active": null,
-          "total_sent": 0,
-          "session_key": "a36605e14932e7db10e3f78379484fcbe5d878f3cd4b2707fcef48cce465e5cb",
-          "$rid": 6
-        },
-        {
           "ubot_id": "2039033208",
           "owner_id": "2039033208",
           "phone": "+6283109191259",
-          "session_string": "enc:v1:XcZ9l8mfAIt2bQ76gBamtyucUXtZrzAKNqVlXSKsej+4+AhAebz22Sd/TRehnmJXqJhKSrWn03biPtUTcllSwG38cOtJjX6tPhqgnS0F23QDrEUpausES7m1EKQGtXqIFZ7ZWUd+73x15ZDo5R+4mBNW1vqVg5L9aJtbuOvR+2jRlylQE5Vqe+/PS45L2K9g2TZcxUksdXlq/DjosgEJMgTD+dQF4qQY8gn1OTOJm5RA4JpakQMrgyJQ1WzyvWMUBxX4xxWxvwjEloBOGz8uwJ6dvLK7qRYslb+c4K2pqUEP7KH92BnOUcBj4Se31z76fpSzqV0AfyZduIGVkexkPBKXHimixlDVDuq/TGsLDklWKKsgnwstFAERgidXp6zqTFExV9ktw8OBItVxk4PZkish+FKMpbgBj9EtHY3NZ3EerT2qQPR0zZEWqnsoNRys7DImtozbKCCdao40hs1sXTj+7SyXDQS8JHZZRXHQY5StJFcT3px1uHIrYeRhab0h5NPd61AtYuuUnYgjDA==",
+          "session_string": "enc:v1:gvTrUwjB860A/weRzRxlPA5qDDbY5I4JNIeJUX4f5Y0fVhEcLsbIei02EMB4F+x979Ua0PPzy6TIZ11jWNnBs8M6fhmneEbf0HdLTThqbHGB2SbaCerzj42RcYobUfZBSSwiudngcBtnVeO+GoqxZZxDMBu6es5JPav6E0NsqOoPQulrdJl2HKTbevA1iqvMGfUzyJoV3Yl7SxrsZ8uWaaj7L1AS67wpZwavIJ4Y31cBZzVwg7dGcctggNpRn8gFCbVLPRqpKEKrVCEQyav/+Es4Qor3ic3N8kW7LnXvv4lpw4OcJ/ep99dqm4dcHC+irA8ENsNpVY0DJ8JXFFi9OFUX6jphI7d1HjIO4j4xX2cqaOi2ICeM0y+dtzODEMZHtDmovXefHYdbhkf9O04VFmmbpDVGxEkJyUI7hOIfCFL46JdK/ONGAyi2AtQ3ECpc+OrNMlTm+YWAf5cX1yzG6a/rmulnod8R9dQ2cm0kQvnrArripBsCLm5n+WEPybkM87kzhu3pHQK0oqO/MQ==",
           "status": "AKTIF",
           "created_at": 1797325329,
           "expired": 1799917329,
@@ -529,7 +516,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:OhULSu0rSA0/+83VdO5nwD/Nlwpa3IjkSVf/2ntGsRg03nUduj93yAJWzEFGDXPUtd+bYxdeSFtqEg3F6zdk6H4t+PiErMjI6BvDW0Rz3pYhE5Z+xI6r02T7V5i1iGs4EcvWolvoWb6GukeN6b7B8oROoUZTswSNO1//ZOMzqccXRmFv3Bzj9Wpf9ZTzn1Zkys/Hk3evCIJEXrcJm+gKtfRgcY4jKbQ8lON00DLSfmohKQfebLEcob5gyB3aq1LqbtL+KPvCfIG/BDl+1naUzgcx8srKvI/OWv3KeXWTKWyK5jggk57ZsHJ/bQgNlpIquApBBEJ9xWJnscmcBCxVM/fjYN1TjzPXsJDjuxwsZcce2zhBwhSf60wmDGebu2MeCd5PkV+wAmV/YNp88yPPRIgNiY9dOfc7GK4sfufbYa5SYhkkSQF7CN+CU9o5qHobFqVIlISo5KIMMF3Oje8WL5ID7OhWwEiAJE4S/BYRtesG0qKxMSBlA5NjWpIC6hbHzH6uYoYu9Y8ZYDP3LQ==",
+          "session_string": "enc:v1:OC1lDUAiQstZIJDGGwq9QPRhINQkM4R91CjWjFLXYdHgcik1LRlNommVtXiqdxgqWlP5XUKT/umhFwnInrRIwUggihVt5nwhsSxlX2X40dvH5xiQTGHtJGYKx9N5UF2vzzagC9ykFDcY5zM/lSaXMoA45sAZUW4W0lCov7zP9vxznxpITNWgaMf6xq7PBadqRip/ZGe0uw3YngnOrG0XmlbFrmvCwF8SpkTZM9XvReXUy0TPMr8QCH/R91laQOZtrOAa7Pv3KOXX0LenssdVWjUqCtwfvNaAszGQYSdOiaV4zeMg1+0gETJ/yK1yazSefJ+KKevkKZ6biehgZBmLhBoIFX6qTGY5ciVZxUPl13NwLcdI2zAmJeQLtnyV2gZAdyQVBsvZpw1GT6ir/ZQ9P+2BjQ6YjBmlftRVNV/IsUDA59djlEoR0mRdDt4dd/SiLuzJmCiXJy3L1py5rOTSh0pfxNFmGX0L1y0g4AA51TeOQqYTLQkkJhbdfdClrGtTPBNQRPRmDprbQB1PCA==",
           "status": "AKTIF",
           "created_at": 1798027009,
           "expired": 1800619009,
@@ -797,60 +784,6 @@
       "ridSeq": 66,
       "pkSeq": 66,
       "rows": [
-        {
-          "id": 44,
-          "owner_id": "8063567723",
-          "group_id": "-1004383421898",
-          "group_title": "𝖦'𝖧𝗈𝗌𝗍𝗂𝗇𝗀 [ υтαмα ]",
-          "reason": "via .addbl",
-          "added_at": 1797149038,
-          "$rid": 44
-        },
-        {
-          "id": 53,
-          "owner_id": "8063567723",
-          "group_id": "-1003950023767",
-          "group_title": "Swe Execution | Chat",
-          "reason": "via .addbl",
-          "added_at": 1797240231,
-          "$rid": 53
-        },
-        {
-          "id": 58,
-          "owner_id": "8063567723",
-          "group_id": "-1005793301015",
-          "group_title": "𝗙𝗟𝗢𝗪𝗘𝗥 𝗚𝗛𝗢𝗦𝗧 [ 𝗦𝗔𝗠𝗕𝗨𝗧 𝗧𝗔𝗛𝗨𝗡 𝗕𝗔𝗥𝗨 ]",
-          "reason": "via .addbl",
-          "added_at": 1797708345,
-          "$rid": 58
-        },
-        {
-          "id": 59,
-          "owner_id": "8063567723",
-          "group_id": "-1005886041790",
-          "group_title": "5 4 3 — HardCore Satanic",
-          "reason": "via .addbl",
-          "added_at": 1797708945,
-          "$rid": 59
-        },
-        {
-          "id": 60,
-          "owner_id": "8063567723",
-          "group_id": "-1005713418443",
-          "group_title": "𝐏𝐑𝐈𝐍𝐂𝐈𝐏𝐋𝐄 [ 𝐔𝐓𝐀𝐌𝐀 ]",
-          "reason": "via .addbl",
-          "added_at": 1797709708,
-          "$rid": 60
-        },
-        {
-          "id": 62,
-          "owner_id": "8063567723",
-          "group_id": "-1005756381931",
-          "group_title": "𝐄𝐕𝐄𝐑𝐋𝐄𝐈𝐆𝐇 𝐓𝐄𝐀𝐌",
-          "reason": "via .addbl",
-          "added_at": 1797830285,
-          "$rid": 62
-        },
         {
           "id": 63,
           "owner_id": "9263536600",
@@ -1141,7 +1074,7 @@
         "type"
       ],
       "uniques": [],
-      "ridSeq": 1086,
+      "ridSeq": 1089,
       "pkSeq": 0,
       "rows": [
         {
@@ -1151,7 +1084,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 1084
+          "$rid": 1087
         },
         {
           "type": "nowm",
@@ -1160,7 +1093,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 1085
+          "$rid": 1088
         },
         {
           "type": "reseller",
@@ -1169,7 +1102,7 @@
           "price_3": 0,
           "price_4": 0,
           "price_5": 0,
-          "$rid": 1086
+          "$rid": 1089
         }
       ]
     },
@@ -1319,24 +1252,6 @@
       "ridSeq": 12,
       "pkSeq": 0,
       "rows": [
-        {
-          "owner_id": "8063567723",
-          "delay": 300,
-          "jeda": 20,
-          "promosi_status": "OFF",
-          "timer_status": "OFF",
-          "timer_start": "08:00",
-          "timer_end": "22:00",
-          "watermark": "",
-          "watermark_status": "OFF",
-          "selected_message_id": null,
-          "safemode": 1,
-          "notifikasi": "all",
-          "total_rounds": 0,
-          "promosi_active": 0,
-          "promosi_round_data": null,
-          "$rid": 6
-        },
         {
           "owner_id": "2039033208",
           "delay": 300,
@@ -1527,13 +1442,6 @@
       "pkSeq": 0,
       "rows": [
         {
-          "user_id": "8063567723",
-          "added_by": "9263536600",
-          "added_at": 1796912895,
-          "expired": null,
-          "$rid": 2
-        },
-        {
           "user_id": "2039033208",
           "added_by": "9263536600",
           "added_at": 1797325231,
@@ -1705,18 +1613,6 @@
       "ridSeq": 9,
       "pkSeq": 0,
       "rows": [
-        {
-          "token": "Kzx-50f0709ed1368680",
-          "owner_id": "8063567723",
-          "ubot_id": "8063567723",
-          "role": "PREMIUM_WM",
-          "created_at": 1796913063,
-          "expired_at": 1799505029,
-          "used": 0,
-          "used_by": null,
-          "used_at": null,
-          "$rid": 6
-        },
         {
           "token": "Kzx-7c276dacb7df8828",
           "owner_id": "2039033208",
@@ -2220,8 +2116,8 @@
         "id"
       ],
       "uniques": [],
-      "ridSeq": 21,
-      "pkSeq": 21,
+      "ridSeq": 22,
+      "pkSeq": 22,
       "rows": [
         {
           "id": 1,
@@ -2390,6 +2286,14 @@
           "details": "Userbot: 9263536600",
           "timestamp": 1798027044,
           "$rid": 21
+        },
+        {
+          "id": 22,
+          "user_id": "8063567723",
+          "action": "CLEANUP",
+          "details": "Userbot dihapus karena: invalid_session | ID Userbot: 8063567723",
+          "timestamp": 1798084269,
+          "$rid": 22
         }
       ]
     },
