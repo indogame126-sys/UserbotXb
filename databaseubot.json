@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-24T08:44:19.789Z"
+    "updatedAt": "2026-12-24T08:44:38.952Z"
   },
   "tables": {
     "users": {
@@ -203,13 +203,13 @@
         {
           "user_id": "8063567723",
           "username": "@brucenxy",
-          "full_name": "𝐄𝐕𝐑 || 𝐑𝐲𝐮𝐮𝐮𝐓𝐳𝐲𝐲 [ 𝐎𝐩𝐞𝐧 𝐏𝐚𝐧𝐞𝐥 𝐋𝐞𝐠𝐚𝐥 & 𝐒𝐜𝐫𝐢𝐩𝐭 𝐁𝐮𝐠𝐬 ]",
+          "full_name": "𝐄𝐕𝐑 || 𝐑𝐲𝐮𝐮𝐮𝐓𝐳𝐲𝐲",
           "role": "FREE",
           "expired": null,
           "has_userbot": 0,
           "phone": "+6289519842006",
           "created_at": 1796912815,
-          "last_active": 1798086065,
+          "last_active": 1798101878,
           "trial_used": 0,
           "added_by": null,
           "$rid": 7
@@ -503,7 +503,7 @@
           "ubot_id": "2039033208",
           "owner_id": "2039033208",
           "phone": "+6283109191259",
-          "session_string": "enc:v1:y6on0SnJVx0OBp9AFR51qei0X037mcLkYAgGwku8bSNuyTbzmWFh+JOqyM8DyIsOxT2frkSv4sqzmEJNJqEt7COSAeNFNn+0EWJ+6D4gLyVng1UkfSpgbVjv0dBb4bWOUg715HkjK5TRIo91zhd0Yixa5pI4NqHLSaleMELsUBQuermmSuwB/nYO/BsN6ewnAj+YDnuaAkWZ8EnAqYa60LSCWa9uAD+pEtkRDyw3WCjBSbDQZl9u5QZXs/ohQbUGauRHts/QllRUupahseIosWuc7g3/zWS9+O1BS92hSO6NP0SAGuyk686LBGH9qsS9X0RJQN9jTaXmAeFw5hjw3/kDyICejyMuW3u04eTodJEh9rLV0f6yAV+tnUTPzR+756UPNvIzhFYaTKVFvzdb1ZgR307ybr1L+oikWdhgJfbqmT6WsPPxc4kxAnghz8Hw3NSK24IiA6xchdhJFMNnmWdNEtxYZYZHlDo0QF5g0Fb0Y9a7O5NsJ/x0bNR7Skp3E8QGb03QsJAPVwYVrg==",
+          "session_string": "enc:v1:HsvWXKGesmpVhHeTvi91OrdPMzjBxe94EcYDW1XKjrK59PiSb3XmnGmUsi1hbUuXICQXlFow9B/Yi1waMOAgptk+YF4UrGol2Gf8nghbPR9Y8AAms1AHJMFw2QeQmx9s6zsY3Q+XjJiQdyTSzZOlMhm8qIVAsKLMEVQVfyec96psGWG9h1e9M98m6SFcNCpGc3tgV3ZhoONoXuLs4LNlp2l15z2LAeihltnyWzGFMTEJgKl6P1xWN6ED79+WhP/SBmrgk4tH5lBEbfYGNZB8UlSpXrp2QKG8MPfEFI2JFPWR4mUiFp80e9hTLHbjL3uWr2+yGu+yiSXinzB0p6cRTR3Hzm2SOQYnZS4Yc6WIqN4q8ymsSq+aCv4XXbQwQsoA4MZQsR76M/UbJXZJBndOwU8WD2bJyh+SHKUtH3a6JVzjIiN/MCWaWpAzM6O2ljZM6ftLPzalNcEimKrwKIQX+uJxxqGz8FLL2GysGeEacZhUfwAFp0FAfhicynOk3do+52dlnJLmUbIxaD6sNA==",
           "status": "AKTIF",
           "created_at": 1797325329,
           "expired": 1799917329,
@@ -516,7 +516,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:/fnzPq+FIu76xY2571WVz2UsjCe1xwRhjwBa9mrfknakcrb61z/nLSNEjNDhvPEgbYvDTL4L8afBvXrMWB/UY11mMCjHpsuQXrO7o919faAlavC6Dlp0XwC/QPKljcP9bWmucRDYLIs5QtN0e75GjN8Y/DKYdh5IG/0HrMNXPwsvlAa3A+YCdFjQzy+KeoZfPPMaQxNgbF2te2WH5zZYk6IKP4iQ0uxceg9aMUgM91ACDM3ZZCl6MOUOPKCDgx4dnVzvog0WFNEVDIVfYQDfLujDEqTQIVaNXR0x8Q1gi3Ex2B+X4H+C3sq1/PN816iykLBPokye/FCG3yi+i2sgl5wf6w3ybmZSnqR0LS4YpMOmCL8Q+WFGXAw8J9Oj+FOrNLXP2LhfvtrQpV7vsowjROay9DAKqV2uNHP+tSOb45I1B+DB/KDO39UKhXUGn1ah2eIZ7PK9/14CeimJDwXqm6hbCOfF6ePj+1lgBsBsawebGqVr0v9ft2MQ1X0Dr70GMy09h+bmcQ68Jed8Jw==",
+          "session_string": "enc:v1:WeJ9mtRiZnrPLiBoHuIFTRCL0n7baMzqIN1Ec5c9UiwJKn3Xg8M66Xt2Zesq3agWa/YV9/b6uuUsWRLnNKHYC8Y8UXDLThr8GS5+66VKo4nV18366YNECQ+RoDseE2UkVVrJUGpidwANT+ZcTtXYVsd1f1hAfWdJFhgQlpAUknSPisVpoqbmchBMqnxd+advrN1KcZUQMxDB+fXTLDfpFX/w0ZJgsCc8sgZaLNO3Ds+RsNY0nzWEXQiZpl5ZJnc2f1DlHDTlcYvXcwKqG0k8s2WfkNJw7qOrl1zreb3TJ/6M4Ha2hwIJlvyHPzv13ogcoTrkyvsRl87VjXiVIQD6/i6lUvz7KU/8dgcAr/563crTRoNGx/eQmJ3TOLB8P4qcZz7Tk3IkEAZ4PupKdpZAK+4hLZhYOrW2JSci3YMeilvAbv8fPjlgXs4ENxc4LNbcB1MPzWK8H52+yCry9VR88spiTQHt2ZYLlUxpBmKCfasBSlaVtXgxyQfmn67ss4hrCbw3VZJKkEdobWwF/g==",
           "status": "AKTIF",
           "created_at": 1798027009,
           "expired": 1800619009,
