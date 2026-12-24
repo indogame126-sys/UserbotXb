@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-24T09:03:45.893Z"
+    "updatedAt": "2026-12-24T09:06:37.407Z"
   },
   "tables": {
     "users": {
@@ -503,7 +503,7 @@
           "ubot_id": "2039033208",
           "owner_id": "2039033208",
           "phone": "+6283109191259",
-          "session_string": "enc:v1:Kl3ke8Pu85e4LM5ACXCNgMyCnwDuWr8AhsPWfJ+SnHXEHBNXw29oWOc2LVHXKLzo31R+ygw3ROE04ZUQntCWSjyXGKG5i7S/PorzKwHCGhfHUjyjZIVr9JdrK4dMwtTpyscY4QmRJBzMnHu+ZZ3hxjO6S8FvOPHkF1an/M+uaOR9Ozw+kWirRuIyFQjXGfINSm86cT/dsdrvajPUDjh+Bg2H+2bAVjl9AjL5owe7z8ZDgZsKJ5NfbYhm8DND82vXud/HORocJVCv9fw0kTrzUU7mCqv55SLXts4k/3hBVvCFWRWhdU7MFZJRU1u695pT9Gz/KbV2S3FPmz8MP7t0njRBv5bIDG4srzGqOrPY/8cy2V4Lr9TeegBB0CV26WsjSxTSfG6FrY1Z3j3sdx6+EGb8gpxfdMUyxMCbdrWhKNEPWg5ux9exzYaKg6urleQ1bXrrhVw559At44Mwfq4l3QYPFLJ0Fnsmwni9lvljH+LKZqhoNdeoQAUwczDTDwaL/AmZ3Dh25XfJsjN+MQ==",
+          "session_string": "enc:v1:ym47IX+P5I5/TeshOdCve7patvh+sGesvWLBU7jPh9li/uYZawpOhAYjoBZO2DZFpusxU2msBWd4kXGOfWONbjobrm4Vj6U/+ioRScVy/6fi/AB3cvEDQhVmB2amUCKF8zw3kQFjDywU9DYXrDdlzNbgeamWCqmcHUStEKQ4xArS9v3HeC+ML5Y5l+vKlEynLtSXbkyHTsWJAsFPpx/Jen3PZ3jMDwl5jyoOTTCAC8Bxo7fl8/1ESJycsvomx768zxMaO3cxj8R0ugZ4RxR1Wxr9KIRs3V6KM9kWVeo2YhpFgWE1JAksNUFCj4ehyS3pshRT2dFp16+mAcYKoB8JbziMXrwRjEpmYD8p70VA9UgBDav6IPmLZAY4DbfCtHrO3TDq3S8STrV682saAIWKX2w/ODWRcb6I+ysyDObwgkemkrSjcVHmVzn+ItqOt82LAIRhCJYej8e5wNhkNXTjhB/TlYd7PesBRRWLwF1vD9MEySv96PukpbUb4VQRATgJzSZ28AF4deW7ea/Jtg==",
           "status": "AKTIF",
           "created_at": 1797325329,
           "expired": 1799917329,
@@ -516,7 +516,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:rRpVyrU1WFuVNDVE7jRDZUD0TzZZ13SQda6cuujrt3dHyJBWSWdZoqYzA0GBwQb9yk95e/DYpbMFa+RytVrHLzefhLzZ4xR489W3Ql7CQYgGC1V4m6R2aJ4RmAtHvyeT1J/Ufb8TEd4NOMnqB/sQTgagBXcjN4H2pM9bnqWRkrkrYqObusRh6mNHjVbbEvhOdzEsctJVaoECpDpenDAZ+kTBNAQ5t1YMZq+jN1N3FOWI5F1Fp6DGyMmCwXRfM+iavtvpfLXuKmlxKqZBrFFQJ4QRX2oZVaic8VSF0wMMFsOfhIOpXuteR6Ta4D4e6kcLKeZqUVdjclP/O0jhsSk2QzEqAAy836TEShM+hGJuRWQK+zUMNpcHJ+bqhWT5IvV3CBIgbQJxT/3H1C+gatWM0i188uTzGqsCBQTvI2z81ZLLdVTFGX0FOTlHSRbBe/B9IBQjQNnF3w6TjyjGdeKLLTEKdi03ZID/9xTb8j7HkiFv9is+gzTYJO9F57tbrlfcFdpSg8DrI+h/o67m+A==",
+          "session_string": "enc:v1:B86qmbGF7WYO+raCCkZJqHsdCKTloqL/zxj+Vgx/PcFIoiib2AlFUZwEsxgdLcWlcgT2PKqkItUaG0UB+CJoDz/y/X+8IVMBhW3vVo1+MAYFrkX5b+jtotpGgylyFuUi8l4yFgRyK445oRt2gZ6SPc4xq8gw47SRSbOoH2Fd/xxpr22q1whBUCGhnjBYSpv+GSm7+NhArpQ5lH3gYqmF2fTD1Wr1BmX+02dN0kc06DVh4ozyItgreV1gUKEDcoOVGyOGosimFTq5+o0Bz77QZz8Pos7n/FJ7IrHHpP/LCcN6aoKrQfvEwWEHU/ZVOOhSgszmE5uyBEGo1IhcV1i85tWhXzP4EZ4S4nJWQId9hOUiGRCE+Jedeo7rffzQCdUyu3nJgGuDPtnXUAqIwwU8v57VRPhliPuFI9d2x4LOHbY5FNWPclNPB7DsTJQnrzIVlsVaDvI89yUVNFzvUH/CxTV/xYwchFdsgYONfAmTh0Ibhzinyt/rhrXodK602A0joFeQo0OTDAWZUXptDg==",
           "status": "AKTIF",
           "created_at": 1798027009,
           "expired": 1800619009,
@@ -529,7 +529,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:hDgAXs42siiKPixvrjuQvIjgLOKYuy69TfW6jcsxh3XvCVe4TGbwoCCjFxl5+gPLeivjKXrTs0I41QutQY6zi7QcUFjANWEiF++io+9FeJaHghDSS2fkiNKFKx9fbnAcEGOnPh+7puiF4gxJLTX4wtZvL/6hgpjjJSsnOtbNpZX372+MphkvxXSFnAhhL5Yr9M9CG/VP2IlQDYbWXA/3MCBxgE9bc92nWx9qKycsMsja31oWRFAoi6V7nFHmetFrxYySkOdFrohsvKtpXoSSXMs0oucnd8IjuoTfsi9K9eqgI/f4QHmIkpU869rdn/QKMvdFkq6dSFEpzjpbpguf1CAOHP+WeBn7AITno/PD5WDyyRWzBnMjbpmCaVjSKG6Rhyvkr1MBSAhLMQlMBKuVC0f6syMBCLnupoWJpaGG340I9FrthqqG6bwWFjIeIZ+1ZAMgRutquwTgigBIcCD/r13MyXlmXK2nMnFYA9K3mfQONGoJ5YLdpM/p00bgp2QpP5J/QpeArVwTBD5kXw==",
+          "session_string": "enc:v1:YAhGn306r1ZXjFGzgUxYndvon6YewH1bmfyLA2t5KbMcy4hMZn76KqrRG0A3OAyMazaWsDpm8EpWUuNzODzlWPTEu74pBIwPkEqj7jpSlqvddt5p7bibhJVgMTIOOUo6B1fM+sPVue7vjmHWHt3gOTKyrEYNenuM6oL8/44FOW1gEXMilow3f/+gfd6ZzypkL+fDTesHPOcIbqjPjKxynvgAGsNVUbr4W44vXboXaqJ8uoqQtkkbOnxn0F198XdrCSmn/eu11VxC6E7dOSsmD11YJAFrRwOfD5jmoVDcFtnYmhKuS35dKMTwIpLInlg2a8+iM7BGWgKwvI3XHS+AEQoY4Qmxr5QoKK5J0/sOCjXoJX3HE+k+wlRmtGsGU40uyoUskoLfXx1xfQ5Stjo7wqau64nkkb5TvROnTRgULFl47wNK2S68jgikSP7yYx03L/WO0mkjDLbSXbrrw5xPRtFcqoSLUIVMA4unx3ICiH+HktVOAeBZiFCb2wr2d5VVZLlFTFX8PdPQh0G9rA==",
           "status": "AKTIF",
           "created_at": 1798102985,
           "expired": 1800694985,
@@ -3184,7 +3184,7 @@
         "owner_id"
       ],
       "uniques": [],
-      "ridSeq": 9,
+      "ridSeq": 10,
       "pkSeq": 0,
       "rows": [
         {
@@ -3194,16 +3194,16 @@
           "$rid": 6
         },
         {
-          "owner_id": "8063567723",
-          "reason": "biarlah semua berlalu dengan sendiri nya, karna setiap hal yang buruk akan datang juga hal yang baik kepada kita",
-          "since": 1797041079,
-          "$rid": 8
-        },
-        {
           "owner_id": "8640564067",
           "reason": "istrirahat dulu",
           "since": 1797296585,
           "$rid": 9
+        },
+        {
+          "owner_id": "8063567723",
+          "reason": "Jangan Jadikan Hal Sepele Sebagai Sebuah Permasalahan Kecil, Karena Hal Itu Bisa Saja Terasa Besar Bagi Segelintiran Cowo Yang Kamu Anggap Baik Baik Saja",
+          "since": 1798103197,
+          "$rid": 10
         }
       ]
     },
