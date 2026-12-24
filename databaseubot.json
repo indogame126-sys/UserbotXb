@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-24T13:46:09.238Z"
+    "updatedAt": "2026-12-24T13:46:59.630Z"
   },
   "tables": {
     "users": {
@@ -503,7 +503,7 @@
           "ubot_id": "2039033208",
           "owner_id": "2039033208",
           "phone": "+6283109191259",
-          "session_string": "enc:v1:SISIELQpa592q5UprQFnwfgdeYWFsBbj8pMNhZvXi8gntmHomCoAgdCrqnXNFPBb16di2/gwmPQLS+VuMX1eB0t7NoIQo1QBsCOPaX7APtOozvLkf6Y+G91FgeSQVJWHbU8W6FsCeciON4xNyGyUzKw+CKIUjTpnpbnf9IgPn02bLCiY5yKfLw4qmKyex7IP7qe0GFdOruZ9zSTpTrDdHN/pz4qcHxNH3gdpixhaf6UW39KX9DRLuL+T3F9Jiiy+urSPUOyZMpjxcf1UdhBVkEOB+UL211RWNUQv/1sgVO06W8Bhhywu2HZ46Hbncyahem5Q/Bb+4O4z8LQDizUUFiWkfN2N6zVK2EPccCk0S7gnIGUh6Dnfp1LcjfmPS+6fGjmT+e1Wk2LO6U6oOsTMuVryZwqA/huXftuxQsR5NuWzoce5Dxc8kN/009f359kztU37Ek/hCjBTCJEjZqFQXHzv5PipQjeBinjMlRMyTDYQ34CwhPslGtoVfTaQBbiPPRwprNShFhK6pEC3nA==",
+          "session_string": "enc:v1:6WKjMmNBIsFDdvjwgrkmkmPkHuRIzUX+4wWoT3pU52f+3cPIjE+GRfvYA5gcJkrcnBz2Jn4D8VkTAkX+Xu78VPmQULvSZ8eJXAFZZGFF1B9KJgjiv4gTANNHGCWIVvFZhJTVjkoYo74e66sFnysNhK/ZWTb4Z9V4XU08Yr3kDLCqtZsAr3MSDf9xePdgdttNpk8A0nAtieJdqFJ9rO34RSAuEwwBPvvwGGZeTRfDquKc0zkzUceBOvHVfsuhj9qCrVkrxT0wfqTziFlNYSViBjJRCstytV7bcH+pbwlXM5sR1BnuhiA9jTmHuE7eYUa0Az7SYKieVmYSKk6G+0r+Yp8G5G8kmL++qrqqXb8GVujze5vFodcowmH6BqrY67ziEKUaK4E2Z7CnwqlhprC55OzVvJIraASoSEqiST31pRZUXreNVfGWmLx2GalkvI6+wm7ayT1nV87usMHhkbPTkp8ikwZ/sm7S86IjealV55iZyP1zqNKW3z8V5UpJ2Jjrc6eUVG88CSlinRB6eA==",
           "status": "AKTIF",
           "created_at": 1797325329,
           "expired": 1799917329,
@@ -516,7 +516,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:jzws4+lRci9naGFCgD8zMFHYdDAlEMD/RCq5+QqHue62I5Mt4TBgmV50vxnVYfyGBLQCevCbs/z6GakUCB/ctPJml+4l4WHnK0D5HTbBp7BOZ2o0mjm3dmRZEdrYfhh/npygcxjJHmXN8I3Sn90YSWfixd+bFqlWo3qdU8hUmwI38N41ZrTlZ7JBZuQcJAs+kIiiYNznpUS/G7koE4Z+EKXGiMCesClrHfSl1RNK4ybIHAvsnWFXWdskW61wPLu0sAwXpBgLH+lc1MmMwEbv/M1gnPHfTaxI3T6NfxhXmJPzpwvvf7TwUR603R773b23IeSiQG/5Z3aobQ4vgeQrV8n8w6rFqzSve7l5L9Ry2h1B5DskO2ol+bE1xv5yF331iuPrIH6XSzWC+zUYjGHvrBOftxZFVH0XAxp3w9uOduu2wLHlxyzhnpVgORcdefgE+qKLJq2xJhZGndtTdbsYGiJ6Qnx85Jumzo4XrHuJFWqEajhFtAwyQl8jDhG8CaC9G+cT6UmtrQmgyXGlPA==",
+          "session_string": "enc:v1:HdkvURbQR76K/HbThp+o/hUc8PSl/KBAC95blTKmjBK684tWdgsDm3eyC1VA+XcZ6HJx9Y9NRIhdTWdzWcj/a8ab22Naxy0uoAMo+HGlPqokvuoGT+Yjxps0iS6B1xrAH6oAI01p7cLyWNVfM31Ozy8LzYvQjHHsgS94lCzNIux46kf3TWYA0GThsQlwB6Pap4HWrXvsOv9cAF1pf/S7MJq/xjqprLUtxXtT9AKJfY2JE3gdQ2K6iQtHU3SQ6h/AE19HJnDE9wpkw5ro/111zs4Sl898GBDSKtwYIJOlQ3NDXCfMnkNqO5PiPu7M+AD+EMmHynP8lvZ/VXgGimEC5+YJmA29JoxbyfhFH71yn11+FdOkS0jT7nT361wDXjRb2HKeAPJwp7dGFKYG1axJ+Z1ha1Y98TUcTdKyGhztEf7P4po3XP8FzLrC40ScOeqavahT4jJDbn5J8hv7owSS1PXMWObNoBUM/BCR1nZWaHBIq1P2BgJbx4ccabzQsM2Vv383SrjTr1hOhXUkKQ==",
           "status": "AKTIF",
           "created_at": 1798027009,
           "expired": 1800619009,
@@ -529,7 +529,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:MNy/lL0CAxMvD57hpLVriTFFxi3DLg+gJ99J3v8CdFwtJihWJa6iC20rS3Hyud3R2qUaZ5eZUixJyxhZ2mSdZmM3jEpAB5jE21rWszoS6sdaJX21g3I9HpCgcB4H10Zsdf6Qtccs5ABjH4wivnA8zyUr4GHaKXhvCnYSXkb62M98S0lu4TQUNPJtVr+AXSLbWt7ACAIjnKbkAUlMm8SP7ZCTQfK2q0Ly5kxXM679cc2t6Kuxw25k99c1D6mLTmHPq9A7Dyx8c552qGmeL4G6YQFR5KKadZGIPaRFoewE7HTPMSlqFZzCGz22zI3fA/vFP3s/gKMJP5dHdag04Y9cizNvPQFtRqewGulBdu3qshIkvHWYPB5lb6sVF2fKBiJD57MH8LPihGLopb/9dWkmatEtU023LTGWG5OLNSdXxFhWPViz9jppKMzdc5xoJfKtY2WKxHBy82y017FtaaeIqV9gNcCxxvc4SYk9tC5UKtP5iRPy7MY34pyY0tzXulbGwKM7AL5rIKUiaTRnYQ==",
+          "session_string": "enc:v1:E8l3e9bk3i5GgY2hGVmOt261CZRPvdBHzaKBfTA9e8+UrE1TYYJpLyUuV+pmW3MLASwLyikUGIEtZPmSKlh2a4AakorghR8Yf4+7VmAtK3IHwQBaHIGQgCQ9ooOjLaCt0P+jkShHzMIxg4c/uKd0KXXLsu/e6objVar6yKmVEqMFmfwy30edcIBEo9nszu5uPzzyVUEPLvTxJIhHuoltKFGgEtHEFGicjgQv1xEk4k4oHPs26yliaKksFl49cTZoKejDvqOqvNzZQzSEbYCYZmW+4AG3/Vw/4rp5stM0paSqeXfBDRn1s7GVr9kEGc/u4DSk3UEBtaXfahZEgzuRrrUATqjBKotJEQU6JWajZqzkhWKBqTAFQY7q1iIyrDC/wOQoVGpYGPyvuuhSovv7dFiK0ulHxiXY4BQeGAmHc03g92CN6qfKT9S47AGh/m4hW0kvRNLhj0MCkHcYPnF21/5rTWmLyu8qPZSc3Ld4dULDeRtLI7D2ElHcMf5M8UsxyeF3nCzyOag5mh1+sA==",
           "status": "AKTIF",
           "created_at": 1798102985,
           "expired": 1800694985,
@@ -3198,12 +3198,6 @@
           "reason": "istrirahat dulu",
           "since": 1797296585,
           "$rid": 9
-        },
-        {
-          "owner_id": "8063567723",
-          "reason": "Jangan Jadikan Hal Sepele Sebagai Sebuah Permasalahan Kecil, Karena Hal Itu Bisa Saja Terasa Besar Bagi Segelintiran Cowo Yang Kamu Anggap Baik Baik Saja",
-          "since": 1798103197,
-          "$rid": 10
         }
       ]
     },
