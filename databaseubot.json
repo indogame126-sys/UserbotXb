@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-27T16:30:18.742Z"
+    "updatedAt": "2026-12-27T16:30:53.077Z"
   },
   "tables": {
     "users": {
@@ -503,7 +503,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:DiGfsLYsU1P5ItUyZ1NW7Etyz4DpzJ0I6Jafh6CJxjc6P5Pdy24V8z8Wuwo4X868cWj+pf/XwivhQjMIl+F89M4c7+nP3eLqkF69CDM/OqcHGRekIf1xMwkWRwb45IH5Gyy/XtVJfPcerGXQl7KFUK6U1f4V0mVUDioqOzpM5La8Dznb1ZYwzyoo5zJO44CNjGGCgjnLSA6zlLsqpdbR7XJd3eR9dtZhmvX3anE2M8yr9syYkj501TF4Z1VglO+NJ7GjAmR44PVLj1QGxOpUpwHFiMBKT1phRSUeNhab9P8mKNosm61fYrT9IB+Y859e5Kso7MOgSWLgyZzPbbiOwPsW4+l14ORHFsbkKcFaej1gw1v21EqQFo0u9Mj1xWdeplRe9uW1PqHvA2W1iwOwntEKI2MD4eosGl++JGPR/KL3+hjU+Q6Cn1hRdtdnc1oSgyJ9Wt/XYwyw+vGqt3Uoha4NM43cqDt4cmRnzIytFIx4Dn3cK9Ye991D3i4n/jkeYVVnOFnHMXOn9u8kgg==",
+          "session_string": "enc:v1:FcYby+xA/ERt7tbxPZm/rFb1CLEEmsX1+m7YF1UsJr2Pb2FKRF3JTmT9IGKd3I4FF38u7YgE+7fx/f7NFCfpb2+ZWGfGWN3FGcXx3hsRKkpMMgRo8J3uwcoBa7CpvQCkzdOQXIBC5d1s4V0fNRapdvUK2qm2Mnmyf9rxmFO8wHcblVzTDsYxq921l5MeId88zlwGa4FtZJb9mbdFLmktw5yQULOPgJTGzOQJdXMLkpc1kSfDTA98A/V0m06YR4oSVwGS0SakMh1HqhTjA9JHjQc2cwNndfJhWTpKRHtw0J65tFQKieQXOtUCVJn7lV9E2/lYnYJ2z82F8st5sXX31/rv7WwO2yIVyunucX46p8ptZ/ffJcZPWcZpQCTkjRIM/yqN9sFDEY7DNrLr3Pv0f2ERlR5+PeZkTiMi/eloYn024zlA9oQGKx5zjYnPqC12Y4zfYDYJvlIp0IdZ25fcjzWaNj2usbgdtWjS2UFi/5xQ24IQjSF799i63q/wy/ynmv8rxm+feWy7P70+Gg==",
           "status": "AKTIF",
           "created_at": 1798027009,
           "expired": 1800619009,
@@ -516,7 +516,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:J23AiBl9WCLfQV5nnvTU28/f8pg+KpZvluBK6ACGetKAp0CN/7kMSSQCJgHeHm14AOXOZ61Ycvyshy9Bvd0cyMw9dcbUxgbqDZlfe4BlMSEKEdP9vUk2znLlaNVUIhub8K9V1S/+r9pdmPEPrVB7gpEAJy0YmmvJOiAzEULzQhcVFb+74a/mkSce0ZiKlD3YKcufrq/K4DFeeqAy72+KYYOB77P/CCdFuZc9B+6qBvoZL26BadL0MWo2DRXSxtCG2mm2KqI4JC5TmQAeyI6lyQ2etphTZTk2DK8oDlt30DXZPq1Kazt7zv8ivysC+hvPhcM781BdToXSKEIg7A6LPnF2HdaKhgeXX/rit6hOPk01tEFU7+SyT2o5aKwvIY8n3l6gJ9chmRCAIPwusl34RbBnEU1NQpK89R72E3ZtEx2mwsyIFqCy3/iiyYXbj0cOnYul+Qub4TCi5E0Mzr546RIJBIuXT9za0rqzqufKq+kX0v6Ed/hd0qgTn9d4Oo2zPSjO8BGcaIVUnwocZw==",
+          "session_string": "enc:v1:TOC9Q8Lf4QPCATXwR0a6qU42i8HnvXkPGPQJdLscMwqZDPZVwChMpInE5V0cV4BySZLLAzV7ONOpAQ4y7UN/ScYkTt7IlBbNlg3RYNCkkYU//a1xNPyn2Ik2jYoOdcE98NW93y0PvXNtX9monmFkWqm/Ni9MstbHHAzypx6Pi6bGkyj7B1YuvIie+mxXU5A/qmpCqL3O8fcz9CSDtSsVW2Wr+QXe4C/gSx0cjGJAg/uclJfXxYD2E2HsmWRoYL4c61duSqVXnjaOYGTTZHCwBZ/plYlu0lIdXp3aQzO4d1aQgKfVt+RO7cVSXp/QwD/O8+eOCjdxeq59xqHhjpAqx+D2ykAvu5e19lVN5pyQVcoxhvlwosTqgsd+gwEKycmOamf0zIEJ6yzfI1GW2hfTs7pRlEhJtXIi/wtcvEnJn+W3xkIDQhLTOWt2YYtGSzOG4T3rj0yMZswqsw4VKb90IWqJNZ0UFV+GmkkKPUwGmAeo1BmTxTH5RHlPDp66xY583ADDy35fRwCW6iS1pQ==",
           "status": "AKTIF",
           "created_at": 1798102985,
           "expired": 1800694985,
@@ -3966,7 +3966,7 @@
         "key"
       ],
       "uniques": [],
-      "ridSeq": 3,
+      "ridSeq": 4,
       "pkSeq": 0,
       "rows": [
         {
@@ -3986,6 +3986,12 @@
           "key": "ai_wm",
           "value": "0",
           "$rid": 3
+        },
+        {
+          "owner_id": "9263536600",
+          "key": "ai_char",
+          "value": "Kamu adalah asisten virtual toko online yang ramah, sopan, dan singkat. Jawab dalam Bahasa Indonesia. Jika ditanya sesuatu yang tidak kamu ketahui (stok, harga, produk), jangan mengarang; minta pelanggan menunggu admin.\n\nINFO STORE (satu-satunya sumber data, jangan mengarang di luar ini):\nemosi",
+          "$rid": 4
         }
       ]
     },
