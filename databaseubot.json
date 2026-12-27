@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-27T15:53:40.730Z"
+    "updatedAt": "2026-12-27T15:54:50.928Z"
   },
   "tables": {
     "users": {
@@ -503,7 +503,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:nAr8Je6zcsUyU74AOS/yl5jRqgV/k81xXM8qbd5b/DQqFsgmdMfIxBAdHPSHpB2c6PfsujfmkSVb5X/S0k9MwKjMddGm7PRYwcj0+XDgwCdD+zikwtDZhIkGV3aSrLcrmXe4D5BgEMKva0EHaaZXozJ+F3beJcxQyW4giKmOr1Wi43k69fMNNBjWtljYBtO5YI+awIr1PDdmOqJWq6A0CT4Ux4kgIeKLX0UrpNb3E+c8Vu/iv+VnoqTcW2Khy9kV8LMk3NCsf7/Tw4o9jUd6i/3U/KuITfEeD7dvqM3XzlEmKfOYK9qGdVqLbSoewUmRAXylzZfo5trNGwmEycehdCIQs8WKfldqhKjc9K45r93dN85Aphv7Pq8Jm32kyHFaOj9lcgzuWfBuFDykli7PXCm0yiKTmQbECJ0+YUZEKLQB58fDwq0UaNGficzkudXCTN4b37k1k5NIoUXfKSQ1+5CpdVWpc8xteXCuaDfbKssRbj7hNrdApkddewP+4XtbL+9Smj8eqTtUL+eETw==",
+          "session_string": "enc:v1:O3FGm6IRbYZ4Q6QGDeCK/oZiL7lzS12VXal5qEqh33QQfW+ZGzOryK3UU923zedEAPKfED09ejUDFDd+7dRyEO1TxnLjdW8Tx46xoau90+2NOxrqMveMAi7NC6Rt7OfoOozlCTVqcHiAQ74UFifhJD8NY1fr5sVtLfi7v9ElRMgfNSVYkwwSQXYppBxfbK7Mcl7dXb4KsZSD01H/Un+zoTyBkeLihdJFLTCIeDzzQlizfZHAs0rXQpojT+TSnq8IbNxHmsqMrdnaiblpEj3iYXyttMIpM6eubTwXpz3mNnPYHrrLH39ugukeBPh+2zs7BXbqCcqA3Z8v3YsNUB5XCX3VyH9Pdy+28ORB2DwFSDeNemtc5Y2XW6AoKF3JtTj3puu2LWDmPPVGCkPdHzV7pAH51LW1HG3192yZ6GnTUCj+qD1/9lYydQXNLqguiddh2ewuzPS6JA5pj4G37L1S06Gi3ySstbl4YSvyCbK6jIQTkLXrF9XLNfu7ucqrNpu/upKr1slyLI2mnt9z+Q==",
           "status": "AKTIF",
           "created_at": 1798027009,
           "expired": 1800619009,
@@ -516,7 +516,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:L18S57diVf3eIzIpTj4BOCzS9fHTQtrK0kyXu9elsCBqrfAiSIZCVyp/WzCbRys+51Y3/oe04ibaR6TvOGiXA4X2KqYFALvP9emMtf68nPe/qd5lz0AcAIolKGGrmDwANqlwDnxCrTnxWkBTUDenCzQsiEZCAxjn3+EXRGeDM+6glR+k3gCQuFT5CtCHXN97rXQMI1tsix6h/Q8A0lB3baYMP/UDBYc98L9U7Xki9kDAXuLnAZGAX87p+xvH5pxfDHmZoH6pk5EVvSRJeJKMXAmfMCOKm6dCg31tghqmPs3YJjvGu4G/sFgVm0fuumdNkTi0LfHB2oG/dgGkdoc3eBoDiBmqCBJfHSDujUV2I5aQfc7gj1V8zM7gqNsRUMkVqvym0kxIeVyBnlDPXl8sX9uEOzi6gtQvwb4uw69Je4k6SR3GFyC6i26g0BF+wBYt1yWNrbGAWFNs/aeuqGOhIfYFpI7SXfFmSLOJyA6Tu7T68fNl0xpXXz5IX1yB2toZmHLyuLlGOM53ZJYXJQ==",
+          "session_string": "enc:v1:TngaeZfU9fKdnEA1Sy2J2lzvR6KE7/lBVOmeDr9nSZknrYH2oCHWIAa4dfUj3HGlrfK9bwTrnMksb/i2vg95WUdNdkztFgkNsxM9MK75YD6eI4uQUqJRCICXb50wcY4l6a0YGzOlvJXFDeut0Lt6xz6qUGmVhnDdDVbO0KJFwCPYwGEMPF137vg0jBT4zxThsSfIFctUFNTZw/XbhKDod6uR0gVK8UvdFs573X6fvgk3aZVQMSdsJkNRoCFyo3gVgISY21+zL1VnVJi1uFJRMLQw9eiuvx0bhuh09JmwvM2OH5+V2qvKTv6nh2KQ+3oYdN3MqN++Yiodjka/LIjaYr6pde38NKkyfCa5FAZNvvY6Y7oCdgjxGZYLrBUdMPVA07gDRleHI12gUssRXsDj2fBM9PNUYaD4K8rQkipTB4jTeN+b3TBde8ClftXbPviLIHqkfjJ7OwVUXBbK4EDM5VHtlXWNWtaU6SiR3MrrISMIiECrTqH2ADiPxcCkZJNrU+9RvRUYqGjeWlX/oQ==",
           "status": "AKTIF",
           "created_at": 1798102985,
           "expired": 1800694985,
@@ -781,8 +781,8 @@
           "group_id"
         ]
       ],
-      "ridSeq": 67,
-      "pkSeq": 67,
+      "ridSeq": 68,
+      "pkSeq": 68,
       "rows": [
         {
           "id": 63,
@@ -828,6 +828,15 @@
           "reason": "via .addbl",
           "added_at": 1798132767,
           "$rid": 67
+        },
+        {
+          "id": 68,
+          "owner_id": "9263536600",
+          "group_id": "-1004465992854",
+          "group_title": "𝐀𝐋𝐋 𝐏𝐀𝐑𝐓𝐍𝐄𝐑 𝐗𝐀𝐓𝐀𝐍𝐈𝐂𝐀𝐋",
+          "reason": "via .addbl",
+          "added_at": 1798386890,
+          "$rid": 68
         }
       ]
     },
