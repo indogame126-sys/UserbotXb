@@ -3,7 +3,7 @@
     "format": "jsondb",
     "version": 1,
     "keyId": "760634d03862e54f",
-    "updatedAt": "2026-12-29T17:49:34.990Z"
+    "updatedAt": "2026-12-29T17:51:43.659Z"
   },
   "tables": {
     "users": {
@@ -503,7 +503,7 @@
           "ubot_id": "9263536600",
           "owner_id": "9263536600",
           "phone": "+628881370078",
-          "session_string": "enc:v1:z166dTpqyznEjbwlxRLM5z3WgZnYv4Tm1mraWOK+gtV4ytG3iJmhiPdTTaFnQzs5zaJUPCAOxxo2RnsAXGIf39AhMsEA4rgJTBbcmnWsAdr1ovhGtacNmmG57nwtnGr4iZUtqGGAPzxDJJ7o0+albpZuYGGYvJ1ASYVJJA6qBXIiL93vJCOPcEkmsvFwPgmgm3bp8ndQWsY9YU6n1OFW/dDgMKdtrageWtkMzOnQIUjO88Cp5F5HPaJ/Apw5mAzfhuobe32iHxwQMfgBqq/z4mv5TvK19WuhbpGpGO9IkYT8IGFoEdAUslN1+cNwZznhoGYlAWc+/EKJiqrAMjkX6HE+CdSXqhHq5aajcp2BPqd9H7/KQ5sVVuT+fxGpAdsxtZMiDvGzpZxAfmPlkpIQvV4EezPKNZdi2wTMtkDo5NZts1Z6WPjdJpMsJIbv3zo88+zQI9BrsMe+/VAnBt/WfqdxF5R1dp00ifIbf72f7o4XKd6aswmq976Tt2aJNBkzT9Pn0eQKFYPBoV9Uhg==",
+          "session_string": "enc:v1:dVxqGRrWMNKprp0GHWAL/thGUJagDYG+Hh0EDcro6OwCti9twviesmY2KS4YiiZbwiugXPBejbEUQi3K6495TuoJnKFI+a2m+qR3fhomFVJUAr5WKFRfGtdgGwVzk7f9QvpyO0LLecTIeVGbzxN9825Kh4ejB8rk+TG7aTm/v8OV04xZvxIFyiMxEl2jeJDN/z1fKqNnOY8+978r0wOQsOXxjtjkQgmUsURAR2rJFx9oXl2uM0Caew5yf+OIyMTmdi3ILXC0B47x3fHNdt1qZJ1w32b+oaPGYJoRsf4eXCZi9AczqFJCHnezMk9lNi/zYeBsKHq+ql5mMzFfaobp3N2fMzvHwxpZAiBMxWKaXlYXcvMydu+cZZB5ywfdaoGMABUOsHfJff5pdMkA5Z3uFvwPPcja2vZibWhXaKZBo1og1FdVg54hYMnkbdjuO3eYOFCCDA23/vuc9kQeSvpm1zWPMIXf1aHTs3DM8xKwV7HfZ3c6vXsXxPxWGxTZb3BtBuucK+UCAGfsG9OilQ==",
           "status": "AKTIF",
           "created_at": 1798027009,
           "expired": 1800619009,
@@ -516,7 +516,7 @@
           "ubot_id": "8063567723",
           "owner_id": "8063567723",
           "phone": "+6289519842006",
-          "session_string": "enc:v1:EdVuPUhzZKe4DzAINEE3zyOdXg3bGzPRGpjw0yEnFz1RSnV4/Mw6W2QIf/R1Jq5ylleMx1lOH/siYqij37AP5mcqUBp0qSI2yHStwPlyzuOO8bKW2QO0uzjkLpnEwcE6N+B7Ga3YIHhdMyYATFNa57aN5obpdS/MHAqlske9McSwrxVBfOAvQSQR4uQSwYWnEAZA9zH8NnVSAdVthzVXjGm4lvk8zdPviLG+PoMmHwvZuop95r89UgTgJa2qAgAb/laafTuiUcOlAOIlmloWC1pXO2n2qZce2Nsc8VyWcWBknF1q4hJyEhaCZYuQ/f2aDXAfXC30moSKP4evHwIFewQ5SDFlDnJZCJXYk1C1iykQKPhOZj2DOhKX88a4ufPCWnccVzfw49SpbTrBhLikMRfQ9SEt+/Jh2vD0WW8UOHaKocmEPr7HUVZuOKLr1w+KjZ+qYrX9TRhQM+kgMFV3SFpSiVdWfjyadhiP0SuH6+JhFJUPAi9AlbUGBuRacSGKHKCQbTYzOdbzrL6GWg==",
+          "session_string": "enc:v1:1tpRCCmTbYhGiYqtTyUJAxNI12s3uEsq3M7+hEeP2qr0eOr55nJkGbLqPlBE8Ewhj5zWS0PbBbNHdTqNWS+koDAQ89Fgl6ZLZGdmnCi9ibnjnPfKF6a3VoyhLL4+bc+uScY0CYgKbBOe/XkIX3+0Ci/3qHEX7cIRw56PKSpYw76Dt19MYyohb0gPw4XR4JO6JGaVysnpT9734KwrXxagPYNeJKEKP8Btv/ruG7l6jLC/G9WuoWEmMfksl3dduUJzFR43mhoCPmBZoi72b+nqvwwITLM8LK2CLolnxx7yyEZre6V4m6CQATdY8HbeBWU+WdVGFWTK9kNZwFczkE9RUB2eK1EWXSsgA49Q0IuKdRP3/gjCCKMFB4pXuAIvWRb/saAGe6ZbLI6/vAbL3AVM8djfT8IWTVj3YlSotplozKiz62jj6CUN2difT5fSe10P5zQ/hoegITgTN3+yhlxa3K2xMZBMcsMxL0e+rzdizCWUSkuSvCtdBVPIbS/Cz0nQRoMN+WuLsL3yNSqI5Q==",
           "status": "AKTIF",
           "created_at": 1798102985,
           "expired": 1800694985,
@@ -3459,7 +3459,7 @@
         {
           "owner_id": "9263536600",
           "cmd": "claude",
-          "count": 28,
+          "count": 29,
           "$rid": 8
         },
         {
